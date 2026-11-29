@@ -1,0 +1,78 @@
+{
+ "results": {
+  "challenge": {
+   "before": {
+    "first_accepted_solutions": 696674,
+    "distinct_solvers": 34425,
+    "language_share": {
+     "C/C++": 0.7701,
+     "Java": 0.0941,
+     "Python": 0.0832,
+     "other": 0.0525
+    },
+    "prior_problems_solved": {
+     "q1": 18.0,
+     "median": 66.0,
+     "q3": 196.0,
+     "n": 696674
+    },
+    "share_solvers_active_before_cut": null
+   },
+   "after": {
+    "first_accepted_solutions": 103535,
+    "distinct_solvers": 9927,
+    "language_share": {
+     "C/C++": 0.6148,
+     "Java": 0.0578,
+     "Python": 0.2927,
+     "other": 0.0347
+    },
+    "prior_problems_solved": {
+     "q1": 10.0,
+     "median": 45.0,
+     "q3": 173.0,
+     "n": 103535
+    },
+    "share_solvers_active_before_cut": 0.1795
+   }
+  },
+  "course": {
+   "before": {
+    "first_accepted_solutions": 1167251,
+    "distinct_solvers": 70437,
+    "language_share": {
+     "C/C++": 0.5849,
+     "Java": 0.1063,
+     "Python": 0.2419,
+     "other": 0.0669
+    },
+    "prior_problems_solved": {
+     "q1": 6.0,
+     "median": 16.0,
+     "q3": 33.0,
+     "n": 1167251
+    },
+    "share_solvers_active_before_cut": null
+   },
+   "after": {
+    "first_accepted_solutions": 692623,
+    "distinct_solvers": 48911,
+    "language_share": {
+     "C/C++": 0.4142,
+     "Java": 0.098,
+     "Python": 0.4548,
+     "other": 0.0329
+    },
+    "prior_problems_solved": {
+     "q1": 5.0,
+     "median": 15.0,
+     "q3": 33.0,
+     "n": 692623
+    },
+    "share_solvers_active_before_cut": 0.0871
+   }
+  }
+ },
+ "cut": "2022-11-30 UTC",
+ "note": "First accepted solution per user and problem, over the 2,504 queried problems (>= 40 solvers); all policies (public and private); prior_problems_solved = the solver's first accepted solutions to other queried problems before this one. Metadata only, aggregates only."
+}

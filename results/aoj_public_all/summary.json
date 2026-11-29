@@ -1,0 +1,46 @@
+{
+ "problems_listed": 3576,
+ "problems_queried": 2504,
+ "cut": "2022-11-30 UTC",
+ "totals": {
+  "after|private|C/C++": 122864,
+  "after|private|Java": 32336,
+  "after|private|Python": 126360,
+  "after|private|other": 11667,
+  "after|public|C/C++": 255060,
+  "after|public|Java": 48561,
+  "after|public|Python": 237308,
+  "after|public|other": 21039,
+  "before|none|C/C++": 7442,
+  "before|none|Java": 1039,
+  "before|none|Python": 595,
+  "before|none|other": 337,
+  "before|private|C/C++": 470225,
+  "before|private|Java": 89894,
+  "before|private|Python": 132799,
+  "before|private|other": 44570,
+  "before|public|C/C++": 796166,
+  "before|public|Java": 110537,
+  "before|public|Python": 231982,
+  "before|public|other": 86684
+ },
+ "problems_with_public_solvers_both_periods": {
+  ">=20": {
+   "cpp": 667,
+   "all_languages": 861
+  },
+  ">=50": {
+   "cpp": 359,
+   "all_languages": 540
+  },
+  ">=100": {
+   "cpp": 226,
+   "all_languages": 346
+  }
+ },
+ "public_solvers_after_total": {
+  "cpp": 247895,
+  "all_languages": 536566
+ },
+ "note": "Accepted solutions (AOJ /solutions endpoint) by policy, period and language family; metadata only."
+}

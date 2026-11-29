@@ -1,0 +1,109 @@
+{
+ "results": {
+  "base|anon|none": {
+   "auc_problem_over_person": 0.545,
+   "auc_users_unseen_in_training": 0.545,
+   "map_at_r": 0.1019,
+   "same_problem_other_user": 0.7339,
+   "same_user_other_problem": 0.7111,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "base|anon|own": {
+   "auc_problem_over_person": 0.5223,
+   "auc_users_unseen_in_training": 0.5223,
+   "map_at_r": 0.1058,
+   "same_problem_other_user": 0.2532,
+   "same_user_other_problem": 0.2384,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "base|anon_stripped|none": {
+   "auc_problem_over_person": 0.6061,
+   "auc_users_unseen_in_training": 0.6061,
+   "map_at_r": 0.1297,
+   "same_problem_other_user": 0.7385,
+   "same_user_other_problem": 0.6897,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "base|anon_stripped|own": {
+   "auc_problem_over_person": 0.6045,
+   "auc_users_unseen_in_training": 0.6045,
+   "map_at_r": 0.1347,
+   "same_problem_other_user": 0.2988,
+   "same_user_other_problem": 0.2023,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "tuned|anon|none": {
+   "auc_problem_over_person": 0.9334,
+   "auc_users_unseen_in_training": 0.9334,
+   "map_at_r": 0.59,
+   "same_problem_other_user": 0.7384,
+   "same_user_other_problem": 0.4068,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "tuned|anon|own": {
+   "auc_problem_over_person": 0.931,
+   "auc_users_unseen_in_training": 0.931,
+   "map_at_r": 0.5952,
+   "same_problem_other_user": 0.5752,
+   "same_user_other_problem": 0.0635,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "tuned|anon_stripped|none": {
+   "auc_problem_over_person": 0.9605,
+   "auc_users_unseen_in_training": 0.9605,
+   "map_at_r": 0.6534,
+   "same_problem_other_user": 0.752,
+   "same_user_other_problem": 0.3814,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "tuned|anon_stripped|own": {
+   "auc_problem_over_person": 0.9602,
+   "auc_users_unseen_in_training": 0.9602,
+   "map_at_r": 0.6551,
+   "same_problem_other_user": 0.6125,
+   "same_user_other_problem": 0.0457,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  }
+ },
+ "note": "UniXcoder base / fine-tuned x anon / anon+stripped x centring none / own (pool mean); validation pool of finetune (held-out problems and users). Aggregates only."
+}

@@ -1,0 +1,11 @@
+{
+ "pck2026_median_measure1": 0.8643,
+ "aoj_course": {
+  "problems": 241,
+  "before_median": 0.8024,
+  "after_median": 0.7963,
+  "share_before_below_pck2026": 0.8299,
+  "share_after_below_pck2026": 0.8382
+ },
+ "note": "Plan \u00a77, descriptive only, no test; as for the challenge set. Aggregates only."
+}

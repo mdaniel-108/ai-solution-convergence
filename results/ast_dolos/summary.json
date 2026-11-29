@@ -1,0 +1,290 @@
+{
+ "c1_pck_vs_codenet": {
+  "ast_tfidf": {
+   "pck_median": 0.5417,
+   "codenet_median": 0.2988,
+   "diff": 0.2429,
+   "perm_p": 0.0,
+   "pck_above_codenet_max": 1,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "length_adjusted_pck_effect": 0.2248,
+   "length_adjusted_perm_p": 5e-05
+  },
+  "ast_shapes": {
+   "pck_median": 0.4089,
+   "codenet_median": 0.2469,
+   "diff": 0.162,
+   "perm_p": 0.0001,
+   "pck_above_codenet_max": 0,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "length_adjusted_pck_effect": 0.1746,
+   "length_adjusted_perm_p": 5e-05
+  },
+  "dolos": {
+   "pck_median": 0.2692,
+   "codenet_median": 0.1057,
+   "diff": 0.1635,
+   "perm_p": 0.0003,
+   "pck_above_codenet_max": 0,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "length_adjusted_pck_effect": 0.1771,
+   "length_adjusted_perm_p": 5e-05
+  }
+ },
+ "c1_error_free_parses_only": {
+  "ast_tfidf": {
+   "pck_median": 0.5422,
+   "codenet_median": 0.3196,
+   "diff": 0.2226,
+   "perm_p": 0.0,
+   "pck_above_codenet_max": 1,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "length_adjusted_pck_effect": 0.2033,
+   "length_adjusted_perm_p": 5e-05
+  },
+  "ast_shapes": {
+   "pck_median": 0.4089,
+   "codenet_median": 0.2668,
+   "diff": 0.1421,
+   "perm_p": 0.0001,
+   "pck_above_codenet_max": 0,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "length_adjusted_pck_effect": 0.1631,
+   "length_adjusted_perm_p": 5e-05
+  },
+  "dolos": {
+   "pck_median": 0.2692,
+   "codenet_median": 0.1242,
+   "diff": 0.145,
+   "perm_p": 0.0005,
+   "pck_above_codenet_max": 0,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "length_adjusted_pck_effect": 0.158,
+   "length_adjusted_perm_p": 5e-05
+  }
+ },
+ "placebo": {
+  "ast_tfidf": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0056,
+    "ci95": [
+     -0.0103,
+     0.0023
+    ],
+    "share_positive": 0.4467,
+    "abs_p95": 0.081
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.0048,
+    "ci95": [
+     -0.0124,
+     0.0014
+    ],
+    "share_positive": 0.4333,
+    "abs_p95": 0.081
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.014,
+    "ci95": [
+     -0.0194,
+     -0.0109
+    ],
+    "share_positive": 0.3067,
+    "abs_p95": 0.0791
+   }
+  },
+  "ast_shapes": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0004,
+    "ci95": [
+     -0.007,
+     0.0038
+    ],
+    "share_positive": 0.4933,
+    "abs_p95": 0.0554
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": 0.0001,
+    "ci95": [
+     -0.0071,
+     0.0031
+    ],
+    "share_positive": 0.5,
+    "abs_p95": 0.0501
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.011,
+    "ci95": [
+     -0.0158,
+     -0.0079
+    ],
+    "share_positive": 0.3467,
+    "abs_p95": 0.06
+   }
+  },
+  "dolos": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0144,
+    "ci95": [
+     -0.0193,
+     -0.0082
+    ],
+    "share_positive": 0.34,
+    "abs_p95": 0.065
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.0095,
+    "ci95": [
+     -0.0157,
+     -0.0047
+    ],
+    "share_positive": 0.34,
+    "abs_p95": 0.0583
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.0057,
+    "ci95": [
+     -0.0092,
+     0.0014
+    ],
+    "share_positive": 0.44,
+    "abs_p95": 0.0766
+   }
+  }
+ },
+ "validation": {
+  "ast_tfidf": {
+   "map_at_r": 0.1248,
+   "same_problem_other_user": 0.3049,
+   "same_user_other_problem": 0.2953,
+   "other_user_other_problem": 0.1724,
+   "auc_problem_over_person": 0.5522,
+   "pairs": {
+    "sp": 7196,
+    "su": 13578,
+    "nn": 650287
+   }
+  },
+  "ast_shapes": {
+   "map_at_r": 0.17,
+   "same_problem_other_user": 0.2641,
+   "same_user_other_problem": 0.2311,
+   "other_user_other_problem": 0.1527,
+   "auc_problem_over_person": 0.6247,
+   "pairs": {
+    "sp": 7196,
+    "su": 13578,
+    "nn": 650287
+   }
+  },
+  "dolos": {
+   "map_at_r": 0.1173,
+   "same_problem_other_user": 0.1167,
+   "same_user_other_problem": 0.1366,
+   "other_user_other_problem": 0.0291,
+   "auc_problem_over_person": 0.5153,
+   "pairs": {
+    "sp": 7196,
+    "su": 13578,
+    "nn": 650287
+   }
+  }
+ },
+ "validation_pool": {
+  "solutions": 1159,
+  "users": 60,
+  "problems": 100
+ },
+ "parse_empty": [
+  {
+   "study": "C1",
+   "source": "CodeNet_PCK_origin_preAI",
+   "empty": false,
+   "n": 777
+  },
+  {
+   "study": "C1",
+   "source": "PCK2026_AI",
+   "empty": false,
+   "n": 217
+  },
+  {
+   "study": "PL",
+   "source": "",
+   "empty": false,
+   "n": 18900
+  },
+  {
+   "study": "VAL",
+   "source": "",
+   "empty": false,
+   "n": 1159
+  }
+ ],
+ "parse_with_error_nodes": [
+  {
+   "study": "C1",
+   "source": "CodeNet_PCK_origin_preAI",
+   "has_error": false,
+   "n": 644
+  },
+  {
+   "study": "C1",
+   "source": "CodeNet_PCK_origin_preAI",
+   "has_error": true,
+   "n": 133
+  },
+  {
+   "study": "C1",
+   "source": "PCK2026_AI",
+   "has_error": false,
+   "n": 216
+  },
+  {
+   "study": "C1",
+   "source": "PCK2026_AI",
+   "has_error": true,
+   "n": 1
+  },
+  {
+   "study": "PL",
+   "source": "",
+   "has_error": false,
+   "n": 14300
+  },
+  {
+   "study": "PL",
+   "source": "",
+   "has_error": true,
+   "n": 4600
+  },
+  {
+   "study": "VAL",
+   "source": "",
+   "has_error": false,
+   "n": 902
+  },
+  {
+   "study": "VAL",
+   "source": "",
+   "has_error": true,
+   "n": 257
+  }
+ ],
+ "note": "Syntax trees by tree-sitter (Dolos 3.6 grammars); ast_tfidf = TF-IDF 1-4-grams of node types; ast_shapes = Jaccard of depth-2/3 subtree shapes; dolos = Dolos pair similarity (k = 23, window 17). C1: same-language mean pairwise similarity per problem, permutation over problems (20,000) and OLS length adjustment on log median node count. Placebo: late minus early per problem (C++). Validation: 60 users' C++ solutions. Aggregates only."
+}

@@ -1,0 +1,331 @@
+{
+ "c1_grid": [
+  {
+   "measure": 1,
+   "name": "UniXcoder tuned | anon_stripped | none",
+   "auc": 0.9605,
+   "pck_median": 0.8643,
+   "codenet_median": 0.766,
+   "diff": 0.0983,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.1121,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": true
+  },
+  {
+   "measure": 2,
+   "name": "UniXcoder tuned | anon_stripped | own",
+   "auc": 0.9602,
+   "pck_median": 0.7229,
+   "codenet_median": 0.6307,
+   "diff": 0.0922,
+   "perm_p": 0.0065,
+   "length_adjusted_pck_effect": 0.1389,
+   "length_adjusted_perm_p": 0.0001,
+   "validated": true
+  },
+  {
+   "measure": 3,
+   "name": "UniXcoder tuned | anon | none",
+   "auc": 0.9334,
+   "pck_median": 0.8648,
+   "codenet_median": 0.7444,
+   "diff": 0.1204,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.1155,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": true
+  },
+  {
+   "measure": 4,
+   "name": "UniXcoder tuned | anon | own",
+   "auc": 0.931,
+   "pck_median": 0.7229,
+   "codenet_median": 0.6052,
+   "diff": 0.1177,
+   "perm_p": 0.0013,
+   "length_adjusted_pck_effect": 0.1585,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": true
+  },
+  {
+   "measure": 5,
+   "name": "UniXcoder base | anon_stripped | none",
+   "auc": 0.6061,
+   "pck_median": 0.9229,
+   "codenet_median": 0.7534,
+   "diff": 0.1695,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.0935,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 6,
+   "name": "UniXcoder base | anon_stripped | own",
+   "auc": 0.6045,
+   "pck_median": 0.6083,
+   "codenet_median": 0.2865,
+   "diff": 0.3219,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.3028,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 7,
+   "name": "UniXcoder base | anon | none",
+   "auc": 0.545,
+   "pck_median": 0.9229,
+   "codenet_median": 0.7513,
+   "diff": 0.1716,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.0984,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 8,
+   "name": "UniXcoder base | anon | own",
+   "auc": 0.5223,
+   "pck_median": 0.6073,
+   "codenet_median": 0.2486,
+   "diff": 0.3587,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.3263,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 9,
+   "name": "token TF-IDF | anon | none",
+   "auc": 0.6012,
+   "pck_median": 0.527,
+   "codenet_median": 0.3326,
+   "diff": 0.1944,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.2264,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 10,
+   "name": "token TF-IDF | anon | own",
+   "auc": 0.6095,
+   "pck_median": 0.3958,
+   "codenet_median": 0.2168,
+   "diff": 0.179,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.2381,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 11,
+   "name": "ast_tfidf",
+   "auc": 0.5522,
+   "pck_median": 0.5417,
+   "codenet_median": 0.2988,
+   "diff": 0.2429,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.2248,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 12,
+   "name": "ast_shapes",
+   "auc": 0.6247,
+   "pck_median": 0.4089,
+   "codenet_median": 0.2469,
+   "diff": 0.162,
+   "perm_p": 0.0001,
+   "length_adjusted_pck_effect": 0.1746,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 13,
+   "name": "dolos",
+   "auc": 0.5153,
+   "pck_median": 0.2692,
+   "codenet_median": 0.1057,
+   "diff": 0.1635,
+   "perm_p": 0.0003,
+   "length_adjusted_pck_effect": 0.1771,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": false
+  },
+  {
+   "measure": 14,
+   "name": "token TF-IDF | anon_stripped | none",
+   "auc": 0.7026,
+   "pck_median": 0.5345,
+   "codenet_median": 0.3435,
+   "diff": 0.1909,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.2205,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": true
+  },
+  {
+   "measure": 15,
+   "name": "token TF-IDF | anon_stripped | own",
+   "auc": 0.7104,
+   "pck_median": 0.4042,
+   "codenet_median": 0.2378,
+   "diff": 0.1664,
+   "perm_p": 0.0,
+   "length_adjusted_pck_effect": 0.2307,
+   "length_adjusted_perm_p": 5e-05,
+   "validated": true
+  }
+ ],
+ "mechanism_and_source": {
+  "#1 tuned|anon_stripped|none": {
+   "mechanism": {
+    "problems": 13,
+    "submissions_same_people_median": 0.8537,
+    "answers_median": 0.8082,
+    "answers_minus_submissions_median": -0.0489,
+    "problems_answers_more_alike": 1,
+    "signflip_p": 0.01525
+   },
+   "provider": {
+    "same_minus_different": -0.0071,
+    "same_pairs": 383,
+    "different_pairs": 164,
+    "perm_p": 0.58988
+   },
+   "model_alias": {
+    "same_minus_different": -0.0042,
+    "same_pairs": 348,
+    "different_pairs": 199,
+    "perm_p": 0.75345
+   }
+  },
+  "#1 tuned|anon_stripped|own": {
+   "mechanism": {
+    "problems": 13,
+    "submissions_same_people_median": 0.7076,
+    "answers_median": 0.6472,
+    "answers_minus_submissions_median": -0.1034,
+    "problems_answers_more_alike": 1,
+    "signflip_p": 0.01525
+   },
+   "provider": {
+    "same_minus_different": -0.0061,
+    "same_pairs": 383,
+    "different_pairs": 164,
+    "perm_p": 0.79324
+   },
+   "model_alias": {
+    "same_minus_different": -0.0021,
+    "same_pairs": 348,
+    "different_pairs": 199,
+    "perm_p": 0.92202
+   }
+  },
+  "#3 tuned|anon|none": {
+   "mechanism": {
+    "problems": 13,
+    "submissions_same_people_median": 0.8544,
+    "answers_median": 0.8082,
+    "answers_minus_submissions_median": -0.0489,
+    "problems_answers_more_alike": 1,
+    "signflip_p": 0.01525
+   },
+   "provider": {
+    "same_minus_different": -0.0072,
+    "same_pairs": 383,
+    "different_pairs": 164,
+    "perm_p": 0.58708
+   },
+   "model_alias": {
+    "same_minus_different": -0.0043,
+    "same_pairs": 348,
+    "different_pairs": 199,
+    "perm_p": 0.75005
+   }
+  },
+  "#3 tuned|anon|own": {
+   "mechanism": {
+    "problems": 13,
+    "submissions_same_people_median": 0.7077,
+    "answers_median": 0.6459,
+    "answers_minus_submissions_median": -0.1012,
+    "problems_answers_more_alike": 1,
+    "signflip_p": 0.01525
+   },
+   "provider": {
+    "same_minus_different": -0.0062,
+    "same_pairs": 383,
+    "different_pairs": 164,
+    "perm_p": 0.78904
+   },
+   "model_alias": {
+    "same_minus_different": -0.0022,
+    "same_pairs": 348,
+    "different_pairs": 199,
+    "perm_p": 0.92182
+   }
+  },
+  "#5 base|anon_stripped|none": {
+   "mechanism": {
+    "problems": 13,
+    "submissions_same_people_median": 0.9136,
+    "answers_median": 0.8692,
+    "answers_minus_submissions_median": -0.0398,
+    "problems_answers_more_alike": 2,
+    "signflip_p": 0.01555
+   },
+   "provider": {
+    "same_minus_different": -0.0062,
+    "same_pairs": 383,
+    "different_pairs": 164,
+    "perm_p": 0.64487
+   },
+   "model_alias": {
+    "same_minus_different": 0.0145,
+    "same_pairs": 348,
+    "different_pairs": 199,
+    "perm_p": 0.11838
+   }
+  },
+  "#5 base|anon_stripped|own": {
+   "mechanism": {
+    "problems": 13,
+    "submissions_same_people_median": 0.5941,
+    "answers_median": 0.5001,
+    "answers_minus_submissions_median": -0.1043,
+    "problems_answers_more_alike": 2,
+    "signflip_p": 0.01465
+   },
+   "provider": {
+    "same_minus_different": -0.032,
+    "same_pairs": 383,
+    "different_pairs": 164,
+    "perm_p": 0.4875
+   },
+   "model_alias": {
+    "same_minus_different": 0.0189,
+    "same_pairs": 348,
+    "different_pairs": 199,
+    "perm_p": 0.67626
+   }
+  }
+ },
+ "units": {
+  "PCK2026_submission": 217,
+  "PCK2026_AI_answer": 173
+ },
+ "participants_with_answer_in_hand": 21,
+ "providers_seen": [
+  "anthropic",
+  "google",
+  "none",
+  "openai"
+ ],
+ "model_aliases_seen": 10,
+ "note": "Field study with validated measures. c1_grid: PCK 2026 vs pre-AI CodeNet over the 15 measures (validated = AUC >= 0.7). Mechanism: AI answers in hand vs the same people's accepted submissions, per problem, sign-flip over problems. Source: same vs different dominant provider / model alias among pairs of accepted submissions, label permutation within problem (5,000). Aggregates only."
+}

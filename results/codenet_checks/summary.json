@@ -1,0 +1,132 @@
+{
+ "problems_usable": 376,
+ "problems_in_codenet": 320,
+ "codenet_policy": {
+  "counts": {
+   "matched_public": 37046,
+   "unmatched": 75929,
+   "matched_private": 813,
+   "matched_none": 347
+  },
+  "share_public_of_matched": 0.9696
+ },
+ "placebo_same_problems": {
+  "#1 tuned|anon_stripped": {
+   "2014": {
+    "problems": 134,
+    "median_late_minus_early": -0.0115,
+    "ci95": [
+     -0.0159,
+     -0.0049
+    ],
+    "signflip_p": 0.00025,
+    "share_positive": 0.3657,
+    "abs_p95": 0.0892
+   },
+   "2016": {
+    "problems": 136,
+    "median_late_minus_early": -0.0064,
+    "ci95": [
+     -0.0127,
+     0.0064
+    ],
+    "signflip_p": 0.33048,
+    "share_positive": 0.4559,
+    "abs_p95": 0.068
+   },
+   "2018": {
+    "problems": 134,
+    "median_late_minus_early": -0.0036,
+    "ci95": [
+     -0.0092,
+     0.0042
+    ],
+    "signflip_p": 0.34518,
+    "share_positive": 0.4552,
+    "abs_p95": 0.067
+   }
+  },
+  "#3 tuned|anon": {
+   "2014": {
+    "problems": 134,
+    "median_late_minus_early": -0.0157,
+    "ci95": [
+     -0.0239,
+     -0.0069
+    ],
+    "signflip_p": 0.00015,
+    "share_positive": 0.3358,
+    "abs_p95": 0.0836
+   },
+   "2016": {
+    "problems": 136,
+    "median_late_minus_early": -0.0031,
+    "ci95": [
+     -0.0113,
+     0.0045
+    ],
+    "signflip_p": 0.43343,
+    "share_positive": 0.4779,
+    "abs_p95": 0.0707
+   },
+   "2018": {
+    "problems": 134,
+    "median_late_minus_early": -0.0083,
+    "ci95": [
+     -0.0166,
+     -0.0013
+    ],
+    "signflip_p": 0.00945,
+    "share_positive": 0.3881,
+    "abs_p95": 0.0775
+   }
+  },
+  "#5 base|anon_stripped": {
+   "2014": {
+    "problems": 134,
+    "median_late_minus_early": -0.0033,
+    "ci95": [
+     -0.0089,
+     0.0
+    ],
+    "signflip_p": 0.0829,
+    "share_positive": 0.4179,
+    "abs_p95": 0.0719
+   },
+   "2016": {
+    "problems": 136,
+    "median_late_minus_early": -0.0106,
+    "ci95": [
+     -0.0146,
+     -0.0046
+    ],
+    "signflip_p": 0.00035,
+    "share_positive": 0.3456,
+    "abs_p95": 0.0606
+   },
+   "2018": {
+    "problems": 134,
+    "median_late_minus_early": 0.0023,
+    "ci95": [
+     -0.0014,
+     0.007
+    ],
+    "signflip_p": 0.16234,
+    "share_positive": 0.5597,
+    "abs_p95": 0.0837
+   }
+  }
+ },
+ "design": {
+  "cuts": [
+   2014,
+   2016,
+   2018
+  ],
+  "window_years": 3,
+  "cap_per_side": 25,
+  "min_n": 15,
+  "unit": "first accepted C/C++ per user"
+ },
+ "note": "Pre-AI CodeNet AOJ only. Policy: CodeNet submissions matched to AOJ listings by problem and second. Placebo on the AOJ before/after challenge problems; frozen measures from finetune. Aggregates only."
+}

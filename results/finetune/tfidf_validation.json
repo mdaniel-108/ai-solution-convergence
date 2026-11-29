@@ -1,0 +1,57 @@
+{
+ "results": {
+  "token_tfidf|anon|none": {
+   "auc_problem_over_person": 0.6012,
+   "auc_users_unseen_in_training": 0.6012,
+   "map_at_r": 0.2327,
+   "same_problem_other_user": 0.3921,
+   "same_user_other_problem": 0.3495,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "token_tfidf|anon|own": {
+   "auc_problem_over_person": 0.6095,
+   "auc_users_unseen_in_training": 0.6095,
+   "map_at_r": 0.2358,
+   "same_problem_other_user": 0.2516,
+   "same_user_other_problem": 0.2053,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "token_tfidf|anon_stripped|none": {
+   "auc_problem_over_person": 0.7026,
+   "auc_users_unseen_in_training": 0.7026,
+   "map_at_r": 0.2983,
+   "same_problem_other_user": 0.4207,
+   "same_user_other_problem": 0.3047,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  },
+  "token_tfidf|anon_stripped|own": {
+   "auc_problem_over_person": 0.7104,
+   "auc_users_unseen_in_training": 0.7104,
+   "map_at_r": 0.3004,
+   "same_problem_other_user": 0.2886,
+   "same_user_other_problem": 0.1543,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "sp_unseen": 188212,
+    "su_unseen": 71368
+   }
+  }
+ },
+ "note": "Token TF-IDF 1-3-grams, truncated SVD 256, validation pool of finetune (held-out problems and users); AUC = same problem/other user over same user/other problem. Aggregates only."
+}

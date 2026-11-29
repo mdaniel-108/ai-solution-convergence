@@ -1,0 +1,67 @@
+{
+ "results": {
+  "tfidf": {
+   "pck_median": 0.4162,
+   "codenet_median": 0.2939,
+   "diff": 0.1223,
+   "perm_p": 0.008,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "pck_above_codenet_max": 0
+  },
+  "ncd": {
+   "pck_median": 0.4565,
+   "codenet_median": 0.4815,
+   "diff": -0.025,
+   "perm_p": 0.6875,
+   "pck_problems": 13,
+   "codenet_problems": 37,
+   "pck_above_codenet_max": 0
+  }
+ },
+ "compile_failures": [
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "lang": "C",
+   "failed": false,
+   "n": 63
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "lang": "C++",
+   "failed": false,
+   "n": 665
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "lang": "C++",
+   "failed": true,
+   "n": 2
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "lang": "Java",
+   "failed": false,
+   "n": 47
+  },
+  {
+   "source": "PCK2026_AI",
+   "lang": "C",
+   "failed": false,
+   "n": 26
+  },
+  {
+   "source": "PCK2026_AI",
+   "lang": "C++",
+   "failed": false,
+   "n": 129
+  },
+  {
+   "source": "PCK2026_AI",
+   "lang": "Java",
+   "failed": false,
+   "n": 62
+  }
+ ],
+ "note": "gcc/g++ -O2 machine-code mnemonics (objdump) and javac/javap JVM opcodes; same-language pairs; permutation over problems, 20,000 shuffles. Aggregates only."
+}

@@ -1,0 +1,61 @@
+{
+ "views": [
+  {
+   "view": "raw",
+   "cos_pck_median": 0.8333,
+   "cos_codenet_median": 0.7149,
+   "cos_diff": 0.1184,
+   "cos_perm_p": 0.0,
+   "pck_problems_above_codenet_max": 12,
+   "vendi_pck_median": 0.1479,
+   "vendi_codenet_median": 0.179,
+   "vendi_diff": -0.0311,
+   "vendi_perm_p": 0.0008,
+   "vendi_codenet_size_matched_median": 0.215,
+   "vendi_codenet_size_matched_range": [
+    0.1904,
+    0.2425
+   ]
+  },
+  {
+   "view": "nocomment",
+   "cos_pck_median": 0.8347,
+   "cos_codenet_median": 0.7134,
+   "cos_diff": 0.1213,
+   "cos_perm_p": 0.0,
+   "pck_problems_above_codenet_max": 11,
+   "vendi_pck_median": 0.1687,
+   "vendi_codenet_median": 0.1858,
+   "vendi_diff": -0.0171,
+   "vendi_perm_p": 0.1982,
+   "vendi_codenet_size_matched_median": 0.219,
+   "vendi_codenet_size_matched_range": [
+    0.1912,
+    0.2475
+   ]
+  },
+  {
+   "view": "anon",
+   "cos_pck_median": 0.9163,
+   "cos_codenet_median": 0.7545,
+   "cos_diff": 0.1618,
+   "cos_perm_p": 0.0,
+   "pck_problems_above_codenet_max": 12,
+   "vendi_pck_median": 0.127,
+   "vendi_codenet_median": 0.147,
+   "vendi_diff": -0.02,
+   "vendi_perm_p": 0.1372,
+   "vendi_codenet_size_matched_median": 0.1886,
+   "vendi_codenet_size_matched_range": [
+    0.1642,
+    0.2157
+   ]
+  }
+ ],
+ "whitelist_sizes": {
+  "C++": 139,
+  "Java": 138,
+  "C": 55
+ },
+ "note": "UniXcoder embeddings; permutation over problems (13 PCK vs 37 CodeNet), 20,000 shuffles. Aggregates only."
+}

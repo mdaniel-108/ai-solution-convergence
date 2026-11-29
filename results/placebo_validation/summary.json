@@ -1,0 +1,400 @@
+{
+ "placebo": {
+  "unixcoder_raw|none": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0022,
+    "ci95": [
+     -0.0068,
+     0.0052
+    ],
+    "share_positive": 0.48,
+    "abs_p95": 0.0559,
+    "vendi_median_late_minus_early": 0.001
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": 0.0014,
+    "ci95": [
+     -0.0045,
+     0.0077
+    ],
+    "share_positive": 0.52,
+    "abs_p95": 0.0541,
+    "vendi_median_late_minus_early": -0.0008
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": 0.0103,
+    "ci95": [
+     0.0063,
+     0.0156
+    ],
+    "share_positive": 0.6667,
+    "abs_p95": 0.0665,
+    "vendi_median_late_minus_early": -0.0059
+   }
+  },
+  "unixcoder_raw|own": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.015,
+    "ci95": [
+     -0.0282,
+     -0.0068
+    ],
+    "share_positive": 0.3533,
+    "abs_p95": 0.1236,
+    "vendi_median_late_minus_early": 0.0137
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": 0.0002,
+    "ci95": [
+     -0.0076,
+     0.0097
+    ],
+    "share_positive": 0.5,
+    "abs_p95": 0.1044,
+    "vendi_median_late_minus_early": 0.008
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.0203,
+    "ci95": [
+     -0.033,
+     -0.0107
+    ],
+    "share_positive": 0.3467,
+    "abs_p95": 0.1102,
+    "vendi_median_late_minus_early": 0.0163
+   }
+  },
+  "unixcoder_anon|none": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0029,
+    "ci95": [
+     -0.0085,
+     0.0039
+    ],
+    "share_positive": 0.4667,
+    "abs_p95": 0.0614,
+    "vendi_median_late_minus_early": 0.0009
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.0012,
+    "ci95": [
+     -0.0079,
+     0.0039
+    ],
+    "share_positive": 0.48,
+    "abs_p95": 0.0623,
+    "vendi_median_late_minus_early": 0.0014
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": 0.002,
+    "ci95": [
+     -0.0022,
+     0.0061
+    ],
+    "share_positive": 0.5467,
+    "abs_p95": 0.0576,
+    "vendi_median_late_minus_early": -0.0004
+   }
+  },
+  "unixcoder_anon|own": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0263,
+    "ci95": [
+     -0.0424,
+     -0.0145
+    ],
+    "share_positive": 0.3067,
+    "abs_p95": 0.1296,
+    "vendi_median_late_minus_early": 0.0137
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.0141,
+    "ci95": [
+     -0.024,
+     0.0019
+    ],
+    "share_positive": 0.4267,
+    "abs_p95": 0.1203,
+    "vendi_median_late_minus_early": 0.0151
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.0139,
+    "ci95": [
+     -0.0262,
+     -0.0057
+    ],
+    "share_positive": 0.38,
+    "abs_p95": 0.1345,
+    "vendi_median_late_minus_early": 0.0172
+   }
+  },
+  "qwen_last_anon|none": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0013,
+    "ci95": [
+     -0.0017,
+     -0.0004
+    ],
+    "share_positive": 0.38,
+    "abs_p95": 0.0081,
+    "vendi_median_late_minus_early": 0.0003
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.001,
+    "ci95": [
+     -0.0015,
+     -0.0005
+    ],
+    "share_positive": 0.3867,
+    "abs_p95": 0.0103,
+    "vendi_median_late_minus_early": 0.0003
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": 0.0004,
+    "ci95": [
+     -0.0008,
+     0.0014
+    ],
+    "share_positive": 0.5333,
+    "abs_p95": 0.0078,
+    "vendi_median_late_minus_early": -0.0001
+   }
+  },
+  "qwen_last_anon|own": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0276,
+    "ci95": [
+     -0.0398,
+     -0.0123
+    ],
+    "share_positive": 0.3133,
+    "abs_p95": 0.1233,
+    "vendi_median_late_minus_early": 0.0027
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.005,
+    "ci95": [
+     -0.0155,
+     0.0017
+    ],
+    "share_positive": 0.4333,
+    "abs_p95": 0.1154,
+    "vendi_median_late_minus_early": 0.0041
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.0204,
+    "ci95": [
+     -0.0317,
+     -0.008
+    ],
+    "share_positive": 0.3333,
+    "abs_p95": 0.1353,
+    "vendi_median_late_minus_early": 0.0229
+   }
+  },
+  "tfidf_anon_svd256|none": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0199,
+    "ci95": [
+     -0.0278,
+     -0.01
+    ],
+    "share_positive": 0.34,
+    "abs_p95": 0.0905,
+    "vendi_median_late_minus_early": 0.0183
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": -0.0033,
+    "ci95": [
+     -0.0116,
+     0.0031
+    ],
+    "share_positive": 0.46,
+    "abs_p95": 0.0772,
+    "vendi_median_late_minus_early": 0.0097
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.0129,
+    "ci95": [
+     -0.0209,
+     -0.003
+    ],
+    "share_positive": 0.4067,
+    "abs_p95": 0.092,
+    "vendi_median_late_minus_early": 0.0153
+   }
+  },
+  "tfidf_anon_svd256|own": {
+   "2014": {
+    "problems": 150,
+    "median_late_minus_early": -0.0246,
+    "ci95": [
+     -0.0333,
+     -0.0139
+    ],
+    "share_positive": 0.32,
+    "abs_p95": 0.1132,
+    "vendi_median_late_minus_early": 0.0243
+   },
+   "2016": {
+    "problems": 150,
+    "median_late_minus_early": 0.0006,
+    "ci95": [
+     -0.0136,
+     0.0086
+    ],
+    "share_positive": 0.5133,
+    "abs_p95": 0.0957,
+    "vendi_median_late_minus_early": 0.0097
+   },
+   "2018": {
+    "problems": 150,
+    "median_late_minus_early": -0.0186,
+    "ci95": [
+     -0.0291,
+     -0.0052
+    ],
+    "share_positive": 0.3933,
+    "abs_p95": 0.1135,
+    "vendi_median_late_minus_early": 0.0182
+   }
+  }
+ },
+ "validation": {
+  "unixcoder_raw|none": {
+   "map_at_r": 0.0911,
+   "same_problem_other_user": 0.724,
+   "same_user_other_problem": 0.7171,
+   "other_user_other_problem": 0.633,
+   "auc_problem_over_person": 0.516,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "unixcoder_raw|own": {
+   "map_at_r": 0.1037,
+   "same_problem_other_user": 0.217,
+   "same_user_other_problem": 0.2508,
+   "other_user_other_problem": -0.0022,
+   "auc_problem_over_person": 0.4803,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "unixcoder_anon|none": {
+   "map_at_r": 0.1012,
+   "same_problem_other_user": 0.7323,
+   "same_user_other_problem": 0.71,
+   "other_user_other_problem": 0.6283,
+   "auc_problem_over_person": 0.5438,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "unixcoder_anon|own": {
+   "map_at_r": 0.105,
+   "same_problem_other_user": 0.252,
+   "same_user_other_problem": 0.2385,
+   "other_user_other_problem": -0.0008,
+   "auc_problem_over_person": 0.5208,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "qwen_last_anon|none": {
+   "map_at_r": 0.0631,
+   "same_problem_other_user": 0.9718,
+   "same_user_other_problem": 0.9759,
+   "other_user_other_problem": 0.9628,
+   "auc_problem_over_person": 0.4205,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "qwen_last_anon|own": {
+   "map_at_r": 0.0649,
+   "same_problem_other_user": 0.2172,
+   "same_user_other_problem": 0.3597,
+   "other_user_other_problem": -0.0031,
+   "auc_problem_over_person": 0.38,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "tfidf_anon_svd256|none": {
+   "map_at_r": 0.199,
+   "same_problem_other_user": 0.4022,
+   "same_user_other_problem": 0.3634,
+   "other_user_other_problem": 0.1959,
+   "auc_problem_over_person": 0.5982,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  },
+  "tfidf_anon_svd256|own": {
+   "map_at_r": 0.1996,
+   "same_problem_other_user": 0.2471,
+   "same_user_other_problem": 0.2058,
+   "other_user_other_problem": -0.0038,
+   "auc_problem_over_person": 0.5996,
+   "pairs": {
+    "sp": 188212,
+    "su": 71368,
+    "nn": 200000
+   }
+  }
+ },
+ "validation_pool": {
+  "solutions": 5916,
+  "users": 300,
+  "problems": 100
+ },
+ "placebo_design": {
+  "cuts": [
+   2014,
+   2016,
+   2018
+  ],
+  "window_years": 3,
+  "solvers_per_side": 21,
+  "max_problems_per_cut": 150,
+  "language": "C++",
+  "unit": "first accepted solution per user and problem"
+ },
+ "note": "Pre-AI CodeNet AOJ only. Placebo: per-problem late minus early mean pairwise cosine (median over problems, bootstrap 95% CI). Validation: MAP@R of same-problem retrieval; mean cosine by pair type; AUC of same-problem/other-user over same-user/other-problem pairs. TF-IDF reduced by truncated SVD (256). Aggregates only."
+}

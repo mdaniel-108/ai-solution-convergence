@@ -1,0 +1,69 @@
+{
+ "bands": [
+  {
+   "source": "PCK2026_AI",
+   "band": "all",
+   "problems": 13,
+   "median_mean_cos": 0.8333,
+   "median_vendi_per_solver": 0.1479,
+   "median_surprise": 0.6981
+  },
+  {
+   "source": "PCK2026_AI",
+   "band": "<150",
+   "problems": 2,
+   "median_mean_cos": 0.7412,
+   "median_vendi_per_solver": 0.1855,
+   "median_surprise": 0.8233
+  },
+  {
+   "source": "PCK2026_AI",
+   "band": "150-299",
+   "problems": 2,
+   "median_mean_cos": 0.8401,
+   "median_vendi_per_solver": 0.1234,
+   "median_surprise": 0.6816
+  },
+  {
+   "source": "PCK2026_AI",
+   "band": ">=300",
+   "problems": 9,
+   "median_mean_cos": 0.8479,
+   "median_vendi_per_solver": 0.157,
+   "median_surprise": 0.7395
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": "all",
+   "problems": 37,
+   "median_mean_cos": 0.7149,
+   "median_vendi_per_solver": 0.179,
+   "median_surprise": 0.737
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": "<150",
+   "problems": 7,
+   "median_mean_cos": 0.6811,
+   "median_vendi_per_solver": 0.2045,
+   "median_surprise": 0.9818
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": "150-299",
+   "problems": 12,
+   "median_mean_cos": 0.7174,
+   "median_vendi_per_solver": 0.1707,
+   "median_surprise": 0.76
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": ">=300",
+   "problems": 18,
+   "median_mean_cos": 0.7261,
+   "median_vendi_per_solver": 0.1752,
+   "median_surprise": 0.6693
+  }
+ ],
+ "note": "UniXcoder mean-pooled cosine (same-language pairs); Vendi with cosine kernel, divided by group size (1 = all distinct, 1/n = identical); Qwen2.5-Coder-1.5B mean token NLL. Aggregates only."
+}

@@ -1,0 +1,60 @@
+{
+ "codenet_pck_origin_problems": 37,
+ "codenet_problems_with_21_plus_solvers": 37,
+ "pck2026_problems": 13,
+ "bands": [
+  {
+   "source": "PCK2026_AI",
+   "band": "<150",
+   "problems": 2,
+   "median_of_problem_medians": 0.66,
+   "median_share_ge_08": 0.202
+  },
+  {
+   "source": "PCK2026_AI",
+   "band": "150-299",
+   "problems": 2,
+   "median_of_problem_medians": 0.45,
+   "median_share_ge_08": 0.011
+  },
+  {
+   "source": "PCK2026_AI",
+   "band": ">=300",
+   "problems": 9,
+   "median_of_problem_medians": 0.302,
+   "median_share_ge_08": 0.0
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": "<150",
+   "problems": 7,
+   "median_of_problem_medians": 0.502,
+   "median_share_ge_08": 0.104
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": "150-299",
+   "problems": 12,
+   "median_of_problem_medians": 0.333,
+   "median_share_ge_08": 0.0
+  },
+  {
+   "source": "CodeNet_PCK_origin_preAI",
+   "band": ">=300",
+   "problems": 18,
+   "median_of_problem_medians": 0.272,
+   "median_share_ge_08": 0.0
+  }
+ ],
+ "rq2_same_provider_pairs": {
+  "pairs": 383,
+  "median": 0.451,
+  "share_ge_08": 0.063
+ },
+ "rq2_different_provider_pairs": {
+  "pairs": 164,
+  "median": 0.435,
+  "share_ge_08": 0.098
+ },
+ "note": "Similarity = difflib ratio on tokens, same-language pairs. Aggregates only."
+}

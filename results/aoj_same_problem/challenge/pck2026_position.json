@@ -1,0 +1,29 @@
+{
+ "pck2026_median_measure1": 0.8643,
+ "codenet_pck_origin_median": 0.766,
+ "aoj": {
+  "all": {
+   "problems": 348,
+   "before_median": 0.7608,
+   "after_median": 0.7574,
+   "before_q90": 0.8328,
+   "after_q90": 0.8238,
+   "before_max": 0.9315,
+   "after_max": 0.9138,
+   "share_before_below_pck2026": 0.9684,
+   "share_after_below_pck2026": 0.9569
+  },
+  "PCK": {
+   "problems": 105,
+   "before_median": 0.7609,
+   "after_median": 0.7552,
+   "before_q90": 0.8328,
+   "after_q90": 0.8315,
+   "before_max": 0.9315,
+   "after_max": 0.9007,
+   "share_before_below_pck2026": 0.9524,
+   "share_after_below_pck2026": 0.9524
+  }
+ },
+ "note": "Plan \u00a77, descriptive only, no test. PCK 2026 median of measure #1 (field_validated, groups of up to 21) placed on the AOJ challenge per-problem distributions (groups of up to 25 per side). Different problems; group sizes differ. Aggregates only."
+}

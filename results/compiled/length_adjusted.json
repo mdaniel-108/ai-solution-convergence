@@ -1,0 +1,15 @@
+{
+ "model": "per-problem similarity ~ PCK2026 + log(median tokens), OLS over 50 problems; permutation of the corpus label (20,000)",
+ "results": {
+  "tfidf": {
+   "ai_coef_length_adjusted": 0.161,
+   "log_length_coef": -0.0943,
+   "perm_p": 0.0
+  },
+  "ncd": {
+   "ai_coef_length_adjusted": 0.0726,
+   "log_length_coef": -0.1624,
+   "perm_p": 0.0
+  }
+ }
+}

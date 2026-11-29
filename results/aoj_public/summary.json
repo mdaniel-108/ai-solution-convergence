@@ -1,0 +1,29 @@
+{
+ "problems": 37,
+ "cut": "2022-11-30 UTC",
+ "totals": {
+  "after|private|C/C++": 486,
+  "after|private|Java": 54,
+  "after|private|Python": 142,
+  "after|private|other": 7,
+  "after|public|C/C++": 1133,
+  "after|public|Java": 79,
+  "after|public|Python": 601,
+  "after|public|other": 73,
+  "before|none|C/C++": 67,
+  "before|none|Java": 7,
+  "before|none|Python": 6,
+  "before|none|other": 4,
+  "before|private|C/C++": 3489,
+  "before|private|Java": 412,
+  "before|private|Python": 519,
+  "before|private|other": 143,
+  "before|public|C/C++": 8256,
+  "before|public|Java": 627,
+  "before|public|Python": 1336,
+  "before|public|other": 555
+ },
+ "problems_with_ge20_public_users_after_cpp": 12,
+ "problems_with_ge20_public_users_both_cpp": 12,
+ "note": "Accepted solutions (AOJ /solutions endpoint) by policy, period and language family; metadata only."
+}

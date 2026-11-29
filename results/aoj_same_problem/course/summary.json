@@ -1,0 +1,228 @@
+{
+ "study": "course",
+ "exclusions": {
+  "after_no_main": 38,
+  "after_too_short": 184,
+  "before_too_short": 188,
+  "before_no_main": 20,
+  "problems_dropped_n_lt_15": 3
+ },
+ "problems_analysed": 241,
+ "primary": {
+  "problems": 241,
+  "median_delta": 0.0014,
+  "ci95": [
+   -0.0028,
+   0.0057
+  ],
+  "p": 0.50302,
+  "share_positive": 0.5187
+ },
+ "primary_sets": {
+  "all|>=21": {
+   "problems": 241,
+   "median_delta": 0.0014,
+   "ci95": [
+    -0.0028,
+    0.0057
+   ],
+   "p": 0.50302,
+   "share_positive": 0.5187
+  },
+  "all|>=50": {
+   "problems": 225,
+   "median_delta": 0.0017,
+   "ci95": [
+    -0.0024,
+    0.0071
+   ],
+   "p": 0.41263,
+   "share_positive": 0.5289
+  }
+ },
+ "population_shift": {
+  "experience_reweighted": {
+   "problems": 241,
+   "median_delta": 0.0022,
+   "ci95": [
+    -0.0045,
+    0.0063
+   ],
+   "p": 0.41848,
+   "share_positive": 0.5104
+  },
+  "returning_solvers": {
+   "problems": 27,
+   "median_delta": -0.0107,
+   "ci95": [
+    -0.0297,
+    0.0089
+   ],
+   "p": 0.19439,
+   "share_positive": 0.4444
+  }
+ },
+ "mixed_model": {
+  "pairs": 106431,
+  "problems": 241,
+  "coef_after": -0.0024,
+  "se_after": 0.0024,
+  "p_after": 0.30535933457035785,
+  "coef_loglen": -0.0358,
+  "coef_logexp": -0.0014,
+  "model": "problem fixed effects, CR1 cluster-robust SE by problem"
+ },
+ "length": {
+  "problems": 241,
+  "median_delta": 0.0009,
+  "ci95": [
+   -0.0035,
+   0.0061
+  ],
+  "p": 0.79116,
+  "share_positive": 0.5145,
+  "intercept": 0.0028
+ },
+ "duplicates_removed": {
+  "problems": 241,
+  "median_delta": 0.0014,
+  "ci95": [
+   -0.0028,
+   0.006
+  ],
+  "p": 0.59062,
+  "share_positive": 0.5145
+ },
+ "threshold_ge50": {
+  "problems": 225,
+  "median_delta": 0.0017,
+  "ci95": [
+   -0.0024,
+   0.0071
+  ],
+  "p": 0.41263,
+  "share_positive": 0.5289
+ },
+ "year_since_cut": {
+  "per_year": {
+   "2023": {
+    "problems": 208,
+    "median_delta": -0.0029,
+    "ci95": [
+     -0.0081,
+     0.0059
+    ],
+    "p": 0.44698,
+    "share_positive": 0.476
+   },
+   "2024": {
+    "problems": 195,
+    "median_delta": 0.0042,
+    "ci95": [
+     -0.0025,
+     0.0111
+    ],
+    "p": 0.23529,
+    "share_positive": 0.5538
+   },
+   "2025": {
+    "problems": 137,
+    "median_delta": 0.0084,
+    "ci95": [
+     -0.0007,
+     0.0194
+    ],
+    "p": 0.09805,
+    "share_positive": 0.5766
+   },
+   "2026": {
+    "problems": 111,
+    "median_delta": 0.016,
+    "ci95": [
+     -0.0039,
+     0.0285
+    ],
+    "p": 0.0483,
+    "share_positive": 0.5856
+   }
+  },
+  "spearman_rho": 0.09098275800746161
+ },
+ "vendi": {
+  "problems": 241,
+  "median_delta": 0.0016,
+  "ci95": [
+   -0.0012,
+   0.0034
+  ],
+  "p": 0.22229,
+  "share_positive": 0.5353
+ },
+ "heterogeneity": {
+  "kind=course": {
+   "problems": 241,
+   "median_delta": 0.0014,
+   "ci95": [
+    -0.0028,
+    0.0057
+   ],
+   "p": 0.50302,
+   "share_positive": 0.5187
+  },
+  "difficulty=hard": {
+   "problems": 80,
+   "median_delta": 0.0021,
+   "ci95": [
+    -0.0099,
+    0.0142
+   ],
+   "p": 0.54872,
+   "share_positive": 0.5375
+  },
+  "difficulty=medium": {
+   "problems": 80,
+   "median_delta": 0.0008,
+   "ci95": [
+    -0.0063,
+    0.009
+   ],
+   "p": 0.88441,
+   "share_positive": 0.5125
+  },
+  "difficulty=easy": {
+   "problems": 81,
+   "median_delta": 0.0008,
+   "ci95": [
+    -0.0108,
+    0.01
+   ],
+   "p": 0.81706,
+   "share_positive": 0.5062
+  }
+ },
+ "holm": {
+  "population": {
+   "1|all|>=21|experience_reweighted": 0.41848,
+   "1|all|>=21|returning_solvers": 0.38878
+  },
+  "other": {
+   "1|all|>=21|length": 1.0,
+   "1|all|>=21|duplicates_removed": 1.0,
+   "1|all|>=50|none": 1.0
+  }
+ },
+ "specification_curve": {
+  "runs": 78,
+  "validated_runs": 60,
+  "validated_same_sign_as_primary": 0.8,
+  "validated_median_effect": 0.0033
+ },
+ "experience_weights": {
+  "0": 0.8366,
+  "1": 0.9902,
+  "2": 0.9677,
+  "3": 1.1156,
+  "4": 1.1405
+ },
+ "note": "Implements the pre-specified analysis plan. Aggregates only."
+}

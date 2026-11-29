@@ -1,0 +1,53 @@
+{
+ "by_kind": {
+  "ICPC": {
+   "problems": 810,
+   "usable_ge21": 189,
+   "usable_ge50": 60
+  },
+  "JOI": {
+   "problems": 230,
+   "usable_ge21": 53,
+   "usable_ge50": 11
+  },
+  "PCK": {
+   "problems": 496,
+   "usable_ge21": 124,
+   "usable_ge50": 59
+  },
+  "university/other contest": {
+   "problems": 617,
+   "usable_ge21": 10,
+   "usable_ge50": 0
+  },
+  "unknown": {
+   "problems": 6,
+   "usable_ge21": 0,
+   "usable_ge50": 0
+  }
+ },
+ "kinds_rule": [
+  [
+   "PCK",
+   "PC Koshien|パソコン甲子園|PCK"
+  ],
+  [
+   "JOI",
+   "JOI|Japanese Olympiad in Informatics|日本情報オリンピック"
+  ],
+  [
+   "ICPC",
+   "ICPC|Collegiate|ACM"
+  ],
+  [
+   "JAG",
+   "JAG|Japanese Alumni Group"
+  ],
+  [
+   "university/other contest",
+   "Universit|大学|Contest|Camp|Cup|Festival|Programming"
+  ]
+ ],
+ "failed": 0,
+ "note": "AOJ challenge problems (>= 40 solvers); kind from the public `source` field; usable = distinct public C/C++ solvers on each side of 2022-11-30."
+}

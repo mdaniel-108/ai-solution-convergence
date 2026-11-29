@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+work/
+private/
+dolos/
+Project_CodeNet/
+*.tar.gz
+*.sqlite

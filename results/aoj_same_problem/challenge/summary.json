@@ -1,0 +1,308 @@
+{
+ "study": "challenge",
+ "exclusions": {
+  "after_too_short": 604,
+  "after_no_main": 23,
+  "before_too_short": 481,
+  "before_no_main": 14,
+  "problems_dropped_n_lt_15": 28
+ },
+ "problems_analysed": 348,
+ "primary": {
+  "problems": 348,
+  "median_delta": 0.0011,
+  "ci95": [
+   -0.0043,
+   0.0054
+  ],
+  "p": 0.76036,
+  "share_positive": 0.5144
+ },
+ "primary_sets": {
+  "all|>=21": {
+   "problems": 348,
+   "median_delta": 0.0011,
+   "ci95": [
+    -0.0043,
+    0.0054
+   ],
+   "p": 0.76036,
+   "share_positive": 0.5144
+  },
+  "all|>=50": {
+   "problems": 109,
+   "median_delta": 0.0029,
+   "ci95": [
+    -0.0058,
+    0.009
+   ],
+   "p": 0.48703,
+   "share_positive": 0.5413
+  },
+  "PCK|>=21": {
+   "problems": 105,
+   "median_delta": 0.0013,
+   "ci95": [
+    -0.0104,
+    0.009
+   ],
+   "p": 1.0,
+   "share_positive": 0.5048
+  },
+  "PCK|>=50": {
+   "problems": 42,
+   "median_delta": -0.0013,
+   "ci95": [
+    -0.0165,
+    0.009
+   ],
+   "p": 0.89566,
+   "share_positive": 0.5
+  },
+  "PCK+JOI|>=21": {
+   "problems": 153,
+   "median_delta": 0.0076,
+   "ci95": [
+    -0.0016,
+    0.0177
+   ],
+   "p": 0.067,
+   "share_positive": 0.5752
+  },
+  "PCK+JOI|>=50": {
+   "problems": 49,
+   "median_delta": 0.0021,
+   "ci95": [
+    -0.0085,
+    0.0109
+   ],
+   "p": 0.88541,
+   "share_positive": 0.5306
+  }
+ },
+ "population_shift": {
+  "experience_reweighted": {
+   "problems": 348,
+   "median_delta": -0.0027,
+   "ci95": [
+    -0.008,
+    0.002
+   ],
+   "p": 0.23574,
+   "share_positive": 0.4684
+  },
+  "returning_solvers": {
+   "problems": 164,
+   "median_delta": -0.0072,
+   "ci95": [
+    -0.0105,
+    -0.0013
+   ],
+   "p": 0.01215,
+   "share_positive": 0.4085
+  }
+ },
+ "mixed_model": {
+  "pairs": 168530,
+  "problems": 348,
+  "coef_after": -0.0012,
+  "se_after": 0.0017,
+  "p_after": 0.4690725432152271,
+  "coef_loglen": -0.0574,
+  "coef_logexp": -0.0056,
+  "model": "problem fixed effects, CR1 cluster-robust SE by problem"
+ },
+ "length": {
+  "problems": 348,
+  "median_delta": 0.002,
+  "ci95": [
+   -0.0037,
+   0.0067
+  ],
+  "p": 0.49668,
+  "share_positive": 0.523,
+  "intercept": 0.0004
+ },
+ "duplicates_removed": {
+  "problems": 348,
+  "median_delta": 0.0016,
+  "ci95": [
+   -0.0037,
+   0.0052
+  ],
+  "p": 0.63212,
+  "share_positive": 0.5172
+ },
+ "threshold_ge50": {
+  "problems": 109,
+  "median_delta": 0.0029,
+  "ci95": [
+   -0.0058,
+   0.009
+  ],
+  "p": 0.48703,
+  "share_positive": 0.5413
+ },
+ "year_since_cut": {
+  "per_year": {
+   "2022": {
+    "problems": 9,
+    "median_delta": 0.0275,
+    "ci95": [
+     -0.0387,
+     0.075
+    ],
+    "p": 0.45268,
+    "share_positive": 0.7778
+   },
+   "2023": {
+    "problems": 276,
+    "median_delta": 0.0071,
+    "ci95": [
+     0.0028,
+     0.0151
+    ],
+    "p": 0.00465,
+    "share_positive": 0.5833
+   },
+   "2024": {
+    "problems": 318,
+    "median_delta": -0.0097,
+    "ci95": [
+     -0.0163,
+     -0.0039
+    ],
+    "p": 0.0015,
+    "share_positive": 0.4214
+   },
+   "2025": {
+    "problems": 220,
+    "median_delta": 0.0033,
+    "ci95": [
+     -0.0056,
+     0.0137
+    ],
+    "p": 0.44788,
+    "share_positive": 0.5273
+   },
+   "2026": {
+    "problems": 64,
+    "median_delta": 0.0278,
+    "ci95": [
+     -0.0053,
+     0.0459
+    ],
+    "p": 0.0515,
+    "share_positive": 0.5938
+   }
+  },
+  "spearman_rho": -0.03127001912663695
+ },
+ "vendi": {
+  "problems": 348,
+  "median_delta": -0.0011,
+  "ci95": [
+   -0.0036,
+   0.0022
+  ],
+  "p": 0.71776,
+  "share_positive": 0.4943
+ },
+ "heterogeneity": {
+  "kind=ICPC": {
+   "problems": 186,
+   "median_delta": -0.0021,
+   "ci95": [
+    -0.0089,
+    0.0032
+   ],
+   "p": 0.38503,
+   "share_positive": 0.4731
+  },
+  "kind=JOI": {
+   "problems": 48,
+   "median_delta": 0.0244,
+   "ci95": [
+    0.0184,
+    0.0358
+   ],
+   "p": 0.0009,
+   "share_positive": 0.7292
+  },
+  "kind=PCK": {
+   "problems": 105,
+   "median_delta": 0.0013,
+   "ci95": [
+    -0.0104,
+    0.009
+   ],
+   "p": 1.0,
+   "share_positive": 0.5048
+  },
+  "kind=university/other contest": {
+   "problems": 9,
+   "median_delta": -0.0134,
+   "ci95": [
+    -0.0386,
+    0.0343
+   ],
+   "p": 0.72901,
+   "share_positive": 0.3333
+  },
+  "difficulty=hard": {
+   "problems": 116,
+   "median_delta": -0.0015,
+   "ci95": [
+    -0.0086,
+    0.0056
+   ],
+   "p": 0.82686,
+   "share_positive": 0.4914
+  },
+  "difficulty=medium": {
+   "problems": 116,
+   "median_delta": -0.0034,
+   "ci95": [
+    -0.0133,
+    0.0039
+   ],
+   "p": 0.35098,
+   "share_positive": 0.4569
+  },
+  "difficulty=easy": {
+   "problems": 116,
+   "median_delta": 0.0083,
+   "ci95": [
+    0.0001,
+    0.0137
+   ],
+   "p": 0.13854,
+   "share_positive": 0.5948
+  }
+ },
+ "holm": {
+  "population": {
+   "1|all|>=21|experience_reweighted": 0.23574,
+   "1|all|>=21|returning_solvers": 0.0243
+  },
+  "other": {
+   "1|all|>=21|length": 1.0,
+   "1|all|>=21|duplicates_removed": 1.0,
+   "1|all|>=50|none": 1.0
+  }
+ },
+ "specification_curve": {
+  "runs": 234,
+  "validated_runs": 168,
+  "validated_same_sign_as_primary": 0.5774,
+  "validated_median_effect": 0.0013
+ },
+ "experience_weights": {
+  "0": 0.7449,
+  "1": 0.7818,
+  "2": 1.1279,
+  "3": 1.2226,
+  "4": 1.4712
+ },
+ "note": "Implements the pre-specified analysis plan. Aggregates only."
+}

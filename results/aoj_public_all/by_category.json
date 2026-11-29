@@ -1,0 +1,1213 @@
+{
+ "rule": "challenge = numeric AOJ ID (volumes); course = ID with a course prefix (ITP, ALDS, DSL, GRL, CGL, DPL, NTL, INFO)",
+ "cut": "2022-11-30 UTC",
+ "by_category": {
+  "challenge": {
+   "accepted_listed": 834040,
+   "before_public": 443235,
+   "before_private": 273148,
+   "after_public": 76206,
+   "after_private": 33564,
+   "before_public_users_cpp": 329513,
+   "after_public_users_cpp": 47364,
+   "before_public_users_all": 426925,
+   "after_public_users_all": 73590,
+   "problems": 2159,
+   "before_public_share": 0.6187,
+   "after_public_share": 0.6942,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 394,
+     "all_languages": 561
+    },
+    ">=50": {
+     "cpp": 130,
+     "all_languages": 246
+    },
+    ">=100": {
+     "cpp": 44,
+     "all_languages": 93
+    }
+   }
+  },
+  "course": {
+   "accepted_listed": 1993425,
+   "before_public": 782134,
+   "before_private": 464340,
+   "after_public": 485762,
+   "after_private": 259663,
+   "before_public_users_cpp": 443343,
+   "after_public_users_cpp": 200531,
+   "before_public_users_all": 731556,
+   "after_public_users_all": 462976,
+   "problems": 345,
+   "before_public_share": 0.6275,
+   "after_public_share": 0.6517,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 273,
+     "all_languages": 300
+    },
+    ">=50": {
+     "cpp": 229,
+     "all_languages": 294
+    },
+    ">=100": {
+     "cpp": 182,
+     "all_languages": 253
+    }
+   }
+  }
+ },
+ "by_group": {
+  "challenge|volume_0": {
+   "accepted_listed": 216956,
+   "before_public": 102865,
+   "before_private": 105094,
+   "after_public": 3666,
+   "after_private": 2536,
+   "before_public_users_cpp": 63779,
+   "after_public_users_cpp": 1796,
+   "before_public_users_all": 96858,
+   "after_public_users_all": 3428,
+   "problems": 100,
+   "before_public_share": 0.4946,
+   "after_public_share": 0.5911,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 26,
+     "all_languages": 43
+    },
+    ">=50": {
+     "cpp": 7,
+     "all_languages": 22
+    },
+    ">=100": {
+     "cpp": 1,
+     "all_languages": 6
+    }
+   }
+  },
+  "challenge|volume_1": {
+   "accepted_listed": 63501,
+   "before_public": 33360,
+   "before_private": 26568,
+   "after_public": 1590,
+   "after_private": 816,
+   "before_public_users_cpp": 23970,
+   "after_public_users_cpp": 751,
+   "before_public_users_all": 32433,
+   "after_public_users_all": 1477,
+   "problems": 100,
+   "before_public_share": 0.5567,
+   "after_public_share": 0.6608,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 6,
+     "all_languages": 17
+    },
+    ">=50": {
+     "cpp": 3,
+     "all_languages": 6
+    },
+    ">=100": {
+     "cpp": 1,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_10": {
+   "accepted_listed": 21978,
+   "before_public": 11068,
+   "before_private": 9402,
+   "after_public": 628,
+   "after_private": 477,
+   "before_public_users_cpp": 8377,
+   "after_public_users_cpp": 318,
+   "before_public_users_all": 10780,
+   "after_public_users_all": 600,
+   "problems": 85,
+   "before_public_share": 0.5407,
+   "after_public_share": 0.5683,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 1,
+     "all_languages": 5
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 1
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_11": {
+   "accepted_listed": 74513,
+   "before_public": 43581,
+   "before_private": 23069,
+   "after_public": 5301,
+   "after_private": 1949,
+   "before_public_users_cpp": 33315,
+   "after_public_users_cpp": 3474,
+   "before_public_users_all": 41842,
+   "after_public_users_all": 5133,
+   "problems": 95,
+   "before_public_share": 0.6539,
+   "after_public_share": 0.7312,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 48,
+     "all_languages": 52
+    },
+    ">=50": {
+     "cpp": 16,
+     "all_languages": 31
+    },
+    ">=100": {
+     "cpp": 7,
+     "all_languages": 9
+    }
+   }
+  },
+  "challenge|volume_12": {
+   "accepted_listed": 16002,
+   "before_public": 9698,
+   "before_private": 4817,
+   "after_public": 789,
+   "after_private": 462,
+   "before_public_users_cpp": 8143,
+   "after_public_users_cpp": 528,
+   "before_public_users_all": 9518,
+   "after_public_users_all": 752,
+   "problems": 81,
+   "before_public_share": 0.6681,
+   "after_public_share": 0.6307,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 2,
+     "all_languages": 9
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_13": {
+   "accepted_listed": 16135,
+   "before_public": 9877,
+   "before_private": 4241,
+   "after_public": 1351,
+   "after_private": 565,
+   "before_public_users_cpp": 8643,
+   "after_public_users_cpp": 1020,
+   "before_public_users_all": 9567,
+   "after_public_users_all": 1302,
+   "problems": 79,
+   "before_public_share": 0.6996,
+   "after_public_share": 0.7051,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 15,
+     "all_languages": 23
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_14": {
+   "accepted_listed": 3034,
+   "before_public": 637,
+   "before_private": 190,
+   "after_public": 1677,
+   "after_private": 530,
+   "before_public_users_cpp": 552,
+   "after_public_users_cpp": 1348,
+   "before_public_users_all": 607,
+   "after_public_users_all": 1629,
+   "problems": 36,
+   "before_public_share": 0.7703,
+   "after_public_share": 0.7599,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 5,
+     "all_languages": 5
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_15": {
+   "accepted_listed": 4417,
+   "before_public": 2815,
+   "before_private": 1044,
+   "after_public": 362,
+   "after_private": 178,
+   "before_public_users_cpp": 2287,
+   "after_public_users_cpp": 215,
+   "before_public_users_all": 2742,
+   "after_public_users_all": 342,
+   "problems": 46,
+   "before_public_share": 0.7295,
+   "after_public_share": 0.6704,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 2,
+     "all_languages": 3
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 1
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_16": {
+   "accepted_listed": 27427,
+   "before_public": 12428,
+   "before_private": 3857,
+   "after_public": 8275,
+   "after_private": 2866,
+   "before_public_users_cpp": 9442,
+   "after_public_users_cpp": 5650,
+   "before_public_users_all": 11879,
+   "after_public_users_all": 7941,
+   "problems": 69,
+   "before_public_share": 0.7632,
+   "after_public_share": 0.7428,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 37,
+     "all_languages": 43
+    },
+    ">=50": {
+     "cpp": 22,
+     "all_languages": 23
+    },
+    ">=100": {
+     "cpp": 11,
+     "all_languages": 16
+    }
+   }
+  },
+  "challenge|volume_2": {
+   "accepted_listed": 44926,
+   "before_public": 26309,
+   "before_private": 15226,
+   "after_public": 2079,
+   "after_private": 787,
+   "before_public_users_cpp": 20079,
+   "after_public_users_cpp": 1118,
+   "before_public_users_all": 25477,
+   "after_public_users_all": 1988,
+   "problems": 91,
+   "before_public_share": 0.6334,
+   "after_public_share": 0.7254,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 15,
+     "all_languages": 23
+    },
+    ">=50": {
+     "cpp": 8,
+     "all_languages": 12
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 5
+    }
+   }
+  },
+  "challenge|volume_20": {
+   "accepted_listed": 20643,
+   "before_public": 12308,
+   "before_private": 6503,
+   "after_public": 1192,
+   "after_private": 424,
+   "before_public_users_cpp": 9883,
+   "after_public_users_cpp": 754,
+   "before_public_users_all": 11966,
+   "after_public_users_all": 1154,
+   "problems": 52,
+   "before_public_share": 0.6543,
+   "after_public_share": 0.7376,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 13,
+     "all_languages": 15
+    },
+    ">=50": {
+     "cpp": 2,
+     "all_languages": 8
+    },
+    ">=100": {
+     "cpp": 1,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_21": {
+   "accepted_listed": 19911,
+   "before_public": 11845,
+   "before_private": 6265,
+   "after_public": 1119,
+   "after_private": 441,
+   "before_public_users_cpp": 9676,
+   "after_public_users_cpp": 745,
+   "before_public_users_all": 11522,
+   "after_public_users_all": 1084,
+   "problems": 64,
+   "before_public_share": 0.6541,
+   "after_public_share": 0.7173,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 10,
+     "all_languages": 13
+    },
+    ">=50": {
+     "cpp": 2,
+     "all_languages": 6
+    },
+    ">=100": {
+     "cpp": 1,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_22": {
+   "accepted_listed": 17903,
+   "before_public": 10973,
+   "before_private": 5382,
+   "after_public": 936,
+   "after_private": 374,
+   "before_public_users_cpp": 9331,
+   "after_public_users_cpp": 659,
+   "before_public_users_all": 10746,
+   "after_public_users_all": 888,
+   "problems": 73,
+   "before_public_share": 0.6709,
+   "after_public_share": 0.7145,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 8,
+     "all_languages": 13
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 2
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_23": {
+   "accepted_listed": 13910,
+   "before_public": 8935,
+   "before_private": 3896,
+   "after_public": 678,
+   "after_private": 221,
+   "before_public_users_cpp": 7749,
+   "after_public_users_cpp": 503,
+   "before_public_users_all": 8703,
+   "after_public_users_all": 648,
+   "problems": 67,
+   "before_public_share": 0.6964,
+   "after_public_share": 0.7542,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 2,
+     "all_languages": 6
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 1
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_24": {
+   "accepted_listed": 12354,
+   "before_public": 7880,
+   "before_private": 3361,
+   "after_public": 719,
+   "after_private": 227,
+   "before_public_users_cpp": 6667,
+   "after_public_users_cpp": 529,
+   "before_public_users_all": 7653,
+   "after_public_users_all": 682,
+   "problems": 56,
+   "before_public_share": 0.701,
+   "after_public_share": 0.76,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 7,
+     "all_languages": 12
+    },
+    ">=50": {
+     "cpp": 1,
+     "all_languages": 2
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_25": {
+   "accepted_listed": 11762,
+   "before_public": 7724,
+   "before_private": 2797,
+   "after_public": 873,
+   "after_private": 296,
+   "before_public_users_cpp": 6540,
+   "after_public_users_cpp": 654,
+   "before_public_users_all": 7546,
+   "after_public_users_all": 832,
+   "problems": 68,
+   "before_public_share": 0.7342,
+   "after_public_share": 0.7468,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 7,
+     "all_languages": 9
+    },
+    ">=50": {
+     "cpp": 2,
+     "all_languages": 4
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_26": {
+   "accepted_listed": 9919,
+   "before_public": 6762,
+   "before_private": 2122,
+   "after_public": 752,
+   "after_private": 253,
+   "before_public_users_cpp": 5917,
+   "after_public_users_cpp": 565,
+   "before_public_users_all": 6555,
+   "after_public_users_all": 725,
+   "problems": 62,
+   "before_public_share": 0.7611,
+   "after_public_share": 0.7483,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 5,
+     "all_languages": 8
+    },
+    ">=50": {
+     "cpp": 1,
+     "all_languages": 1
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_27": {
+   "accepted_listed": 11793,
+   "before_public": 8118,
+   "before_private": 2047,
+   "after_public": 1269,
+   "after_private": 358,
+   "before_public_users_cpp": 6967,
+   "after_public_users_cpp": 920,
+   "before_public_users_all": 7866,
+   "after_public_users_all": 1239,
+   "problems": 69,
+   "before_public_share": 0.7986,
+   "after_public_share": 0.78,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 15,
+     "all_languages": 16
+    },
+    ">=50": {
+     "cpp": 4,
+     "all_languages": 6
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_28": {
+   "accepted_listed": 10705,
+   "before_public": 7100,
+   "before_private": 1528,
+   "after_public": 1563,
+   "after_private": 514,
+   "before_public_users_cpp": 6045,
+   "after_public_users_cpp": 1158,
+   "before_public_users_all": 6910,
+   "after_public_users_all": 1509,
+   "problems": 76,
+   "before_public_share": 0.8229,
+   "after_public_share": 0.7525,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 19,
+     "all_languages": 21
+    },
+    ">=50": {
+     "cpp": 6,
+     "all_languages": 9
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_29": {
+   "accepted_listed": 8144,
+   "before_public": 5346,
+   "before_private": 1173,
+   "after_public": 1167,
+   "after_private": 458,
+   "before_public_users_cpp": 4392,
+   "after_public_users_cpp": 888,
+   "before_public_users_all": 5254,
+   "after_public_users_all": 1142,
+   "problems": 75,
+   "before_public_share": 0.8201,
+   "after_public_share": 0.7182,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 9,
+     "all_languages": 15
+    },
+    ">=50": {
+     "cpp": 2,
+     "all_languages": 3
+    },
+    ">=100": {
+     "cpp": 1,
+     "all_languages": 1
+    }
+   }
+  },
+  "challenge|volume_3": {
+   "accepted_listed": 34850,
+   "before_public": 20611,
+   "before_private": 6809,
+   "after_public": 5381,
+   "after_private": 2049,
+   "before_public_users_cpp": 14962,
+   "after_public_users_cpp": 3075,
+   "before_public_users_all": 19728,
+   "after_public_users_all": 5161,
+   "problems": 87,
+   "before_public_share": 0.7517,
+   "after_public_share": 0.7242,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 34,
+     "all_languages": 46
+    },
+    ">=50": {
+     "cpp": 20,
+     "all_languages": 30
+    },
+    ">=100": {
+     "cpp": 9,
+     "all_languages": 17
+    }
+   }
+  },
+  "challenge|volume_30": {
+   "accepted_listed": 4035,
+   "before_public": 3060,
+   "before_private": 577,
+   "after_public": 227,
+   "after_private": 171,
+   "before_public_users_cpp": 2495,
+   "after_public_users_cpp": 117,
+   "before_public_users_all": 3032,
+   "after_public_users_all": 222,
+   "problems": 46,
+   "before_public_share": 0.8414,
+   "after_public_share": 0.5704,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_31": {
+   "accepted_listed": 9646,
+   "before_public": 7547,
+   "before_private": 1194,
+   "after_public": 490,
+   "after_private": 415,
+   "before_public_users_cpp": 6264,
+   "after_public_users_cpp": 306,
+   "before_public_users_all": 7499,
+   "after_public_users_all": 472,
+   "problems": 78,
+   "before_public_share": 0.8634,
+   "after_public_share": 0.5414,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 1
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_32": {
+   "accepted_listed": 6251,
+   "before_public": 3634,
+   "before_private": 455,
+   "after_public": 1659,
+   "after_private": 503,
+   "before_public_users_cpp": 2963,
+   "after_public_users_cpp": 1222,
+   "before_public_users_all": 3613,
+   "after_public_users_all": 1607,
+   "problems": 62,
+   "before_public_share": 0.8887,
+   "after_public_share": 0.7673,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 6,
+     "all_languages": 8
+    },
+    ">=50": {
+     "cpp": 2,
+     "all_languages": 2
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_33": {
+   "accepted_listed": 3150,
+   "before_public": 257,
+   "before_private": 26,
+   "after_public": 2413,
+   "after_private": 454,
+   "before_public_users_cpp": 220,
+   "after_public_users_cpp": 1862,
+   "before_public_users_all": 256,
+   "after_public_users_all": 2355,
+   "problems": 42,
+   "before_public_share": 0.9081,
+   "after_public_share": 0.8416,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 2
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_34": {
+   "accepted_listed": 1439,
+   "before_public": 0,
+   "before_private": 0,
+   "after_public": 1231,
+   "after_private": 208,
+   "before_public_users_cpp": 0,
+   "after_public_users_cpp": 888,
+   "before_public_users_all": 0,
+   "after_public_users_all": 1195,
+   "problems": 22,
+   "before_public_share": null,
+   "after_public_share": 0.8555,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_35": {
+   "accepted_listed": 3173,
+   "before_public": 2007,
+   "before_private": 249,
+   "after_public": 706,
+   "after_private": 211,
+   "before_public_users_cpp": 1689,
+   "after_public_users_cpp": 493,
+   "before_public_users_all": 1995,
+   "after_public_users_all": 686,
+   "problems": 39,
+   "before_public_share": 0.8896,
+   "after_public_share": 0.7699,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_4": {
+   "accepted_listed": 19324,
+   "before_public": 7057,
+   "before_private": 2318,
+   "after_public": 7142,
+   "after_private": 2807,
+   "before_public_users_cpp": 5016,
+   "after_public_users_cpp": 5346,
+   "before_public_users_all": 6877,
+   "after_public_users_all": 6948,
+   "problems": 66,
+   "before_public_share": 0.7527,
+   "after_public_share": 0.7179,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 45,
+     "all_languages": 48
+    },
+    ">=50": {
+     "cpp": 21,
+     "all_languages": 30
+    },
+    ">=100": {
+     "cpp": 10,
+     "all_languages": 16
+    }
+   }
+  },
+  "challenge|volume_40": {
+   "accepted_listed": 6509,
+   "before_public": 63,
+   "before_private": 0,
+   "after_public": 4741,
+   "after_private": 1705,
+   "before_public_users_cpp": 51,
+   "after_public_users_cpp": 3704,
+   "before_public_users_all": 63,
+   "after_public_users_all": 4569,
+   "problems": 43,
+   "before_public_share": 1.0,
+   "after_public_share": 0.7355,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "challenge|volume_5": {
+   "accepted_listed": 74718,
+   "before_public": 43007,
+   "before_private": 26690,
+   "after_public": 2653,
+   "after_private": 1487,
+   "before_public_users_cpp": 33222,
+   "after_public_users_cpp": 1322,
+   "before_public_users_all": 41495,
+   "after_public_users_all": 2546,
+   "problems": 100,
+   "before_public_share": 0.6171,
+   "after_public_share": 0.6408,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 21,
+     "all_languages": 47
+    },
+    ">=50": {
+     "cpp": 3,
+     "all_languages": 12
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 2
+    }
+   }
+  },
+  "challenge|volume_6": {
+   "accepted_listed": 24750,
+   "before_public": 14307,
+   "before_private": 5273,
+   "after_public": 3274,
+   "after_private": 1894,
+   "before_public_users_cpp": 9859,
+   "after_public_users_cpp": 1230,
+   "before_public_users_all": 13900,
+   "after_public_users_all": 3200,
+   "problems": 75,
+   "before_public_share": 0.7307,
+   "after_public_share": 0.6335,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 22,
+     "all_languages": 43
+    },
+    ">=50": {
+     "cpp": 1,
+     "all_languages": 22
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 4
+    }
+   }
+  },
+  "challenge|volume_7": {
+   "accepted_listed": 20214,
+   "before_public": 2056,
+   "before_private": 975,
+   "after_public": 10269,
+   "after_private": 6914,
+   "before_public_users_cpp": 1018,
+   "after_public_users_cpp": 4184,
+   "before_public_users_all": 2043,
+   "after_public_users_all": 10100,
+   "problems": 54,
+   "before_public_share": 0.6783,
+   "after_public_share": 0.5976,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 14,
+     "all_languages": 15
+    },
+    ">=50": {
+     "cpp": 7,
+     "all_languages": 12
+    },
+    ">=100": {
+     "cpp": 2,
+     "all_languages": 11
+    }
+   }
+  },
+  "challenge|volume_8": {
+   "accepted_listed": 48,
+   "before_public": 0,
+   "before_private": 0,
+   "after_public": 34,
+   "after_private": 14,
+   "before_public_users_cpp": 0,
+   "after_public_users_cpp": 22,
+   "before_public_users_all": 0,
+   "after_public_users_all": 34,
+   "problems": 1,
+   "before_public_share": null,
+   "after_public_share": 0.7083,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 0
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 0
+    }
+   }
+  },
+  "course|ALDS": {
+   "accepted_listed": 403079,
+   "before_public": 201286,
+   "before_private": 83889,
+   "after_public": 87061,
+   "after_private": 30519,
+   "before_public_users_cpp": 140999,
+   "after_public_users_cpp": 64350,
+   "before_public_users_all": 191232,
+   "after_public_users_all": 83214,
+   "problems": 62,
+   "before_public_share": 0.7058,
+   "after_public_share": 0.7404,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 58,
+     "all_languages": 58
+    },
+    ">=50": {
+     "cpp": 58,
+     "all_languages": 58
+    },
+    ">=100": {
+     "cpp": 53,
+     "all_languages": 55
+    }
+   }
+  },
+  "course|CGL": {
+   "accepted_listed": 26078,
+   "before_public": 12603,
+   "before_private": 4342,
+   "after_public": 6797,
+   "after_private": 2309,
+   "before_public_users_cpp": 10202,
+   "after_public_users_cpp": 5430,
+   "before_public_users_all": 12051,
+   "after_public_users_all": 6385,
+   "problems": 25,
+   "before_public_share": 0.7438,
+   "after_public_share": 0.7464,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 24,
+     "all_languages": 24
+    },
+    ">=50": {
+     "cpp": 24,
+     "all_languages": 24
+    },
+    ">=100": {
+     "cpp": 21,
+     "all_languages": 23
+    }
+   }
+  },
+  "course|DPL": {
+   "accepted_listed": 35447,
+   "before_public": 18699,
+   "before_private": 7471,
+   "after_public": 6262,
+   "after_private": 2982,
+   "before_public_users_cpp": 12308,
+   "after_public_users_cpp": 3635,
+   "before_public_users_all": 17622,
+   "after_public_users_all": 5895,
+   "problems": 29,
+   "before_public_share": 0.7145,
+   "after_public_share": 0.6774,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 28,
+     "all_languages": 29
+    },
+    ">=50": {
+     "cpp": 20,
+     "all_languages": 26
+    },
+    ">=100": {
+     "cpp": 7,
+     "all_languages": 13
+    }
+   }
+  },
+  "course|DSL": {
+   "accepted_listed": 28496,
+   "before_public": 14611,
+   "before_private": 5555,
+   "after_public": 5988,
+   "after_private": 2323,
+   "before_public_users_cpp": 10362,
+   "after_public_users_cpp": 3627,
+   "before_public_users_all": 13287,
+   "after_public_users_all": 5499,
+   "problems": 18,
+   "before_public_share": 0.7245,
+   "after_public_share": 0.7205,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 18,
+     "all_languages": 18
+    },
+    ">=50": {
+     "cpp": 18,
+     "all_languages": 18
+    },
+    ">=100": {
+     "cpp": 14,
+     "all_languages": 18
+    }
+   }
+  },
+  "course|GRL": {
+   "accepted_listed": 30650,
+   "before_public": 16153,
+   "before_private": 6235,
+   "after_public": 5809,
+   "after_private": 2429,
+   "before_public_users_cpp": 11089,
+   "after_public_users_cpp": 3611,
+   "before_public_users_all": 14789,
+   "after_public_users_all": 5438,
+   "problems": 18,
+   "before_public_share": 0.7215,
+   "after_public_share": 0.7051,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 18,
+     "all_languages": 18
+    },
+    ">=50": {
+     "cpp": 16,
+     "all_languages": 17
+    },
+    ">=100": {
+     "cpp": 14,
+     "all_languages": 14
+    }
+   }
+  },
+  "course|INFO": {
+   "accepted_listed": 126453,
+   "before_public": 7051,
+   "before_private": 1510,
+   "after_public": 108384,
+   "after_private": 9508,
+   "before_public_users_cpp": 1121,
+   "after_public_users_cpp": 6974,
+   "before_public_users_all": 6509,
+   "after_public_users_all": 105570,
+   "problems": 94,
+   "before_public_share": 0.8236,
+   "after_public_share": 0.9193,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 28,
+     "all_languages": 54
+    },
+    ">=50": {
+     "cpp": 0,
+     "all_languages": 52
+    },
+    ">=100": {
+     "cpp": 0,
+     "all_languages": 35
+    }
+   }
+  },
+  "course|ITP": {
+   "accepted_listed": 1327795,
+   "before_public": 503746,
+   "before_private": 351943,
+   "after_public": 262771,
+   "after_private": 208255,
+   "before_public_users_cpp": 252972,
+   "after_public_users_cpp": 111355,
+   "before_public_users_all": 468481,
+   "after_public_users_all": 248385,
+   "problems": 88,
+   "before_public_share": 0.5887,
+   "after_public_share": 0.5579,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 88,
+     "all_languages": 88
+    },
+    ">=50": {
+     "cpp": 88,
+     "all_languages": 88
+    },
+    ">=100": {
+     "cpp": 68,
+     "all_languages": 88
+    }
+   }
+  },
+  "course|NTL": {
+   "accepted_listed": 15427,
+   "before_public": 7985,
+   "before_private": 3395,
+   "after_public": 2690,
+   "after_private": 1338,
+   "before_public_users_cpp": 4290,
+   "after_public_users_cpp": 1549,
+   "before_public_users_all": 7585,
+   "after_public_users_all": 2590,
+   "problems": 11,
+   "before_public_share": 0.7017,
+   "after_public_share": 0.6678,
+   "problems_with_public_solvers_both_periods": {
+    ">=20": {
+     "cpp": 11,
+     "all_languages": 11
+    },
+    ">=50": {
+     "cpp": 5,
+     "all_languages": 11
+    },
+    ">=100": {
+     "cpp": 5,
+     "all_languages": 7
+    }
+   }
+  }
+ },
+ "note": "Accepted solutions by policy and period; distinct public solvers per problem. Metadata only, aggregates only."
+}

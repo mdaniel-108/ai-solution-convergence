@@ -1,0 +1,14 @@
+{
+ "set": "course",
+ "problems": 245,
+ "per_side_cap": 25,
+ "before_window": "2019-11-30 to 2022-11-29 UTC",
+ "after_window": "2022-11-30 UTC onwards",
+ "counts": {
+  "before_available_users": 217629,
+  "before_fetched": 6125,
+  "after_available_users": 186681,
+  "after_fetched": 6121
+ },
+ "note": "Public accepted C/C++ first solutions per user; counts only, no code or users."
+}

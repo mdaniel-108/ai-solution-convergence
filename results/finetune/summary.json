@@ -1,0 +1,414 @@
+{
+ "results": {
+  "base|anon": {
+   "validation": {
+    "auc_problem_over_person": 0.5438,
+    "auc_users_unseen_in_training": 0.5438,
+    "map_at_r": 0.1011,
+    "same_problem_other_user": 0.7321,
+    "same_user_other_problem": 0.7098,
+    "pairs": {
+     "sp": 188212,
+     "su": 71368,
+     "sp_unseen": 188212,
+     "su_unseen": 71368
+    }
+   },
+   "placebo": {
+    "none": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0028,
+      "ci95": [
+       -0.0082,
+       0.0038
+      ],
+      "abs_p95": 0.0614
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": -0.001,
+      "ci95": [
+       -0.0074,
+       0.0031
+      ],
+      "abs_p95": 0.062
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": 0.0019,
+      "ci95": [
+       -0.0022,
+       0.0061
+      ],
+      "abs_p95": 0.0576
+     }
+    },
+    "own": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0241,
+      "ci95": [
+       -0.0372,
+       -0.0115
+      ],
+      "abs_p95": 0.128
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": -0.0158,
+      "ci95": [
+       -0.0255,
+       0.0018
+      ],
+      "abs_p95": 0.1217
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": -0.0099,
+      "ci95": [
+       -0.0221,
+       -0.0018
+      ],
+      "abs_p95": 0.1289
+     }
+    }
+   },
+   "c1": {
+    "none": {
+     "pck_median": 0.9229,
+     "codenet_median": 0.7513,
+     "diff": 0.1716,
+     "perm_p": 0.0,
+     "length_adjusted_pck_effect": 0.0984,
+     "length_adjusted_perm_p": 5e-05
+    },
+    "own": {
+     "pck_median": 0.6073,
+     "codenet_median": 0.2486,
+     "diff": 0.3587,
+     "perm_p": 0.0,
+     "length_adjusted_pck_effect": 0.3263,
+     "length_adjusted_perm_p": 5e-05
+    }
+   }
+  },
+  "base|anon_stripped": {
+   "validation": {
+    "auc_problem_over_person": 0.6051,
+    "auc_users_unseen_in_training": 0.6051,
+    "map_at_r": 0.1286,
+    "same_problem_other_user": 0.7369,
+    "same_user_other_problem": 0.6884,
+    "pairs": {
+     "sp": 188212,
+     "su": 71368,
+     "sp_unseen": 188212,
+     "su_unseen": 71368
+    }
+   },
+   "placebo": {
+    "none": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0053,
+      "ci95": [
+       -0.0096,
+       0.0014
+      ],
+      "abs_p95": 0.0609
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": -0.0017,
+      "ci95": [
+       -0.0089,
+       0.0036
+      ],
+      "abs_p95": 0.0569
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": 0.0053,
+      "ci95": [
+       -0.0003,
+       0.009
+      ],
+      "abs_p95": 0.0541
+     }
+    },
+    "own": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0122,
+      "ci95": [
+       -0.0205,
+       -0.0008
+      ],
+      "abs_p95": 0.1286
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": -0.0089,
+      "ci95": [
+       -0.0172,
+       0.0089
+      ],
+      "abs_p95": 0.1114
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": -0.0078,
+      "ci95": [
+       -0.0184,
+       0.0023
+      ],
+      "abs_p95": 0.1158
+     }
+    }
+   },
+   "c1": {
+    "none": {
+     "pck_median": 0.9229,
+     "codenet_median": 0.7534,
+     "diff": 0.1695,
+     "perm_p": 0.0,
+     "length_adjusted_pck_effect": 0.0935,
+     "length_adjusted_perm_p": 5e-05
+    },
+    "own": {
+     "pck_median": 0.6083,
+     "codenet_median": 0.2865,
+     "diff": 0.3219,
+     "perm_p": 0.0,
+     "length_adjusted_pck_effect": 0.3028,
+     "length_adjusted_perm_p": 5e-05
+    }
+   }
+  },
+  "tuned|anon": {
+   "validation": {
+    "auc_problem_over_person": 0.933,
+    "auc_users_unseen_in_training": 0.933,
+    "map_at_r": 0.586,
+    "same_problem_other_user": 0.7361,
+    "same_user_other_problem": 0.4062,
+    "pairs": {
+     "sp": 188212,
+     "su": 71368,
+     "sp_unseen": 188212,
+     "su_unseen": 71368
+    }
+   },
+   "placebo": {
+    "none": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0084,
+      "ci95": [
+       -0.0143,
+       -0.0007
+      ],
+      "abs_p95": 0.0613
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": 0.0026,
+      "ci95": [
+       -0.0048,
+       0.0087
+      ],
+      "abs_p95": 0.0708
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": -0.0088,
+      "ci95": [
+       -0.0118,
+       -0.0041
+      ],
+      "abs_p95": 0.0684
+     }
+    },
+    "own": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0211,
+      "ci95": [
+       -0.0299,
+       -0.0081
+      ],
+      "abs_p95": 0.1095
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": 0.0023,
+      "ci95": [
+       -0.0107,
+       0.012
+      ],
+      "abs_p95": 0.1108
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": -0.0272,
+      "ci95": [
+       -0.0383,
+       -0.0123
+      ],
+      "abs_p95": 0.1279
+     }
+    }
+   },
+   "c1": {
+    "none": {
+     "pck_median": 0.8648,
+     "codenet_median": 0.7444,
+     "diff": 0.1204,
+     "perm_p": 0.0,
+     "length_adjusted_pck_effect": 0.1155,
+     "length_adjusted_perm_p": 5e-05
+    },
+    "own": {
+     "pck_median": 0.7229,
+     "codenet_median": 0.6052,
+     "diff": 0.1177,
+     "perm_p": 0.0013,
+     "length_adjusted_pck_effect": 0.1585,
+     "length_adjusted_perm_p": 5e-05
+    }
+   }
+  },
+  "tuned|anon_stripped": {
+   "validation": {
+    "auc_problem_over_person": 0.9602,
+    "auc_users_unseen_in_training": 0.9602,
+    "map_at_r": 0.6501,
+    "same_problem_other_user": 0.7497,
+    "same_user_other_problem": 0.3809,
+    "pairs": {
+     "sp": 188212,
+     "su": 71368,
+     "sp_unseen": 188212,
+     "su_unseen": 71368
+    }
+   },
+   "placebo": {
+    "none": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.003,
+      "ci95": [
+       -0.0087,
+       0.0029
+      ],
+      "abs_p95": 0.0586
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": -0.0019,
+      "ci95": [
+       -0.0052,
+       0.007
+      ],
+      "abs_p95": 0.0581
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": -0.0051,
+      "ci95": [
+       -0.0088,
+       0.0035
+      ],
+      "abs_p95": 0.0591
+     }
+    },
+    "own": {
+     "2014": {
+      "problems": 150,
+      "median_late_minus_early": -0.0064,
+      "ci95": [
+       -0.016,
+       0.0018
+      ],
+      "abs_p95": 0.0954
+     },
+     "2016": {
+      "problems": 150,
+      "median_late_minus_early": -0.0034,
+      "ci95": [
+       -0.0128,
+       0.0107
+      ],
+      "abs_p95": 0.0926
+     },
+     "2018": {
+      "problems": 150,
+      "median_late_minus_early": -0.0131,
+      "ci95": [
+       -0.0237,
+       0.001
+      ],
+      "abs_p95": 0.1017
+     }
+    }
+   },
+   "c1": {
+    "none": {
+     "pck_median": 0.8643,
+     "codenet_median": 0.766,
+     "diff": 0.0983,
+     "perm_p": 0.0,
+     "length_adjusted_pck_effect": 0.1121,
+     "length_adjusted_perm_p": 5e-05
+    },
+    "own": {
+     "pck_median": 0.7229,
+     "codenet_median": 0.6307,
+     "diff": 0.0922,
+     "perm_p": 0.0065,
+     "length_adjusted_pck_effect": 0.1389,
+     "length_adjusted_perm_p": 0.0001
+    }
+   }
+  }
+ },
+ "stripping": {
+  "PCK2026_AI": {
+   "median_share_kept": 1.0,
+   "mean_share_kept": 0.9988,
+   "files": 217,
+   "main_found": 217
+  },
+  "CodeNet_PCK_origin_preAI": {
+   "median_share_kept": 1.0,
+   "mean_share_kept": 0.9351,
+   "files": 777,
+   "main_found": 776
+  },
+  "VAL": {
+   "median_share_kept": 1.0,
+   "mean_share_kept": 0.883,
+   "files": 5916,
+   "main_found": 5916
+  },
+  "PL": {
+   "median_share_kept": 1.0,
+   "mean_share_kept": 0.9289,
+   "files": 18900,
+   "main_found": 18873
+  }
+ },
+ "training": {
+  "train_problems": 833,
+  "train_solutions": 27908,
+  "train_users": 4623,
+  "steps": 1500,
+  "batch_problems": 16,
+  "max_len": 384,
+  "lr": 2e-05,
+  "tau": 0.05,
+  "seconds": 856
+ },
+ "note": "UniXcoder base vs contrastively fine-tuned on CodeNet AOJ C++ problems disjoint from all evaluation problems (C1, validation, placebo, AOJ before/after sets). Views: anonymised; anonymised after keeping only code reachable from main. Validation AUC = same problem/other user over same user/other problem; also restricted to pairs of users unseen in training. Aggregates only."
+}

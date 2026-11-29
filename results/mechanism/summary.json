@@ -1,0 +1,225 @@
+{
+ "units": {
+  "PCK2026_submission": 217,
+  "PCK2026_AI_answer": 173,
+  "CodeNet_PCK_origin_preAI": 4497
+ },
+ "participants_with_answer_in_hand": 21,
+ "results": {
+  "none": {
+   "submissions_median_cos": 0.9168,
+   "ai_answers_median_cos": 0.8781,
+   "submissions_same_people_median_cos": 0.9203,
+   "answers_minus_submissions_same_people_median": -0.0408,
+   "problems_answers_more_alike": 3,
+   "problems_compared": 13,
+   "codenet_draw_median_cos": 0.7648,
+   "codenet_draw_range": [
+    0.7387,
+    0.7852
+   ],
+   "pck_submissions_above_codenet_in_draws": "200/200",
+   "per_problem": {
+    "795": {
+     "submissions": 21,
+     "answers": 17,
+     "sub_cos": 0.8164,
+     "sub_cos_same_people": 0.8169,
+     "ans_cos": 0.8201
+    },
+    "796": {
+     "submissions": 21,
+     "answers": 16,
+     "sub_cos": 0.9086,
+     "sub_cos_same_people": 0.9152,
+     "ans_cos": 0.9026
+    },
+    "797": {
+     "submissions": 21,
+     "answers": 18,
+     "sub_cos": 0.8524,
+     "sub_cos_same_people": 0.8641,
+     "ans_cos": 0.7865
+    },
+    "798": {
+     "submissions": 21,
+     "answers": 17,
+     "sub_cos": 0.9168,
+     "sub_cos_same_people": 0.9206,
+     "ans_cos": 0.9208
+    },
+    "799": {
+     "submissions": 21,
+     "answers": 16,
+     "sub_cos": 0.8909,
+     "sub_cos_same_people": 0.8923,
+     "ans_cos": 0.851
+    },
+    "800": {
+     "submissions": 13,
+     "answers": 11,
+     "sub_cos": 0.8786,
+     "sub_cos_same_people": 0.8788,
+     "ans_cos": 0.8338
+    },
+    "801": {
+     "submissions": 17,
+     "answers": 12,
+     "sub_cos": 0.879,
+     "sub_cos_same_people": 0.8725,
+     "ans_cos": 0.7468
+    },
+    "802": {
+     "submissions": 16,
+     "answers": 12,
+     "sub_cos": 0.927,
+     "sub_cos_same_people": 0.9381,
+     "ans_cos": 0.9181
+    },
+    "803": {
+     "submissions": 16,
+     "answers": 12,
+     "sub_cos": 0.9254,
+     "sub_cos_same_people": 0.9203,
+     "ans_cos": 0.8071
+    },
+    "804": {
+     "submissions": 14,
+     "answers": 12,
+     "sub_cos": 0.9199,
+     "sub_cos_same_people": 0.9244,
+     "ans_cos": 0.8781
+    },
+    "805": {
+     "submissions": 13,
+     "answers": 11,
+     "sub_cos": 0.9349,
+     "sub_cos_same_people": 0.9382,
+     "ans_cos": 0.9385
+    },
+    "806": {
+     "submissions": 12,
+     "answers": 10,
+     "sub_cos": 0.9365,
+     "sub_cos_same_people": 0.9349,
+     "ans_cos": 0.9077
+    },
+    "807": {
+     "submissions": 11,
+     "answers": 9,
+     "sub_cos": 0.9403,
+     "sub_cos_same_people": 0.9381,
+     "ans_cos": 0.8973
+    }
+   }
+  },
+  "own": {
+   "submissions_median_cos": 0.5753,
+   "ai_answers_median_cos": 0.4924,
+   "submissions_same_people_median_cos": 0.5944,
+   "answers_minus_submissions_same_people_median": -0.1176,
+   "problems_answers_more_alike": 2,
+   "problems_compared": 13,
+   "codenet_draw_median_cos": 0.3184,
+   "codenet_draw_range": [
+    0.2649,
+    0.3589
+   ],
+   "pck_submissions_above_codenet_in_draws": "200/200",
+   "per_problem": {
+    "795": {
+     "submissions": 21,
+     "answers": 17,
+     "sub_cos": 0.5682,
+     "sub_cos_same_people": 0.5534,
+     "ans_cos": 0.5418
+    },
+    "796": {
+     "submissions": 21,
+     "answers": 16,
+     "sub_cos": 0.5145,
+     "sub_cos_same_people": 0.5309,
+     "ans_cos": 0.4776
+    },
+    "797": {
+     "submissions": 21,
+     "answers": 18,
+     "sub_cos": 0.7807,
+     "sub_cos_same_people": 0.8026,
+     "ans_cos": 0.6837
+    },
+    "798": {
+     "submissions": 21,
+     "answers": 17,
+     "sub_cos": 0.5753,
+     "sub_cos_same_people": 0.5841,
+     "ans_cos": 0.5921
+    },
+    "799": {
+     "submissions": 21,
+     "answers": 16,
+     "sub_cos": 0.3937,
+     "sub_cos_same_people": 0.3922,
+     "ans_cos": 0.355
+    },
+    "800": {
+     "submissions": 13,
+     "answers": 11,
+     "sub_cos": 0.3445,
+     "sub_cos_same_people": 0.3443,
+     "ans_cos": 0.2267
+    },
+    "801": {
+     "submissions": 17,
+     "answers": 12,
+     "sub_cos": 0.3991,
+     "sub_cos_same_people": 0.3742,
+     "ans_cos": 0.2006
+    },
+    "802": {
+     "submissions": 16,
+     "answers": 12,
+     "sub_cos": 0.6176,
+     "sub_cos_same_people": 0.6857,
+     "ans_cos": 0.5902
+    },
+    "803": {
+     "submissions": 16,
+     "answers": 12,
+     "sub_cos": 0.6359,
+     "sub_cos_same_people": 0.6354,
+     "ans_cos": 0.4663
+    },
+    "804": {
+     "submissions": 14,
+     "answers": 12,
+     "sub_cos": 0.6297,
+     "sub_cos_same_people": 0.6486,
+     "ans_cos": 0.4376
+    },
+    "805": {
+     "submissions": 13,
+     "answers": 11,
+     "sub_cos": 0.568,
+     "sub_cos_same_people": 0.5944,
+     "ans_cos": 0.6226
+    },
+    "806": {
+     "submissions": 12,
+     "answers": 10,
+     "sub_cos": 0.6574,
+     "sub_cos_same_people": 0.6578,
+     "ans_cos": 0.5257
+    },
+    "807": {
+     "submissions": 11,
+     "answers": 9,
+     "sub_cos": 0.6853,
+     "sub_cos_same_people": 0.6818,
+     "ans_cos": 0.4924
+    }
+   }
+  }
+ },
+ "note": "UniXcoder, anonymised view; same-language mean pairwise cosine per problem; answer in hand = last AI code block of the same language family before the first accepted submission. Aggregates only."
+}
