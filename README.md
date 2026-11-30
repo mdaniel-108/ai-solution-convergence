@@ -44,6 +44,25 @@ Pre-AI fake cuts (2014, 2016, 2018) on the same challenge problems show no rise 
 
 ## Figures
 
+Three method diagrams show the study design, the measurement and validation protocol, and the points of the session
+compared in RQ4.
+
+**Study design.** Pre-AI CodeNet AOJ data are used to develop and validate the measure (RQ1); the measure is then
+applied to the PCK 2026 session against pre-AI CodeNet (RQ2), to the same AOJ problems before and after ChatGPT (RQ3),
+and to the logged session process (RQ4).
+
+![Study design](figures/fig_overview.png)
+
+**Measurement and validation.** (a) Views of the code and the set similarity; (b) author-controlled validation pairs;
+(c) within-problem algorithm pairs.
+
+![Measurement and validation](figures/fig_protocol.png)
+
+**Session contrasts.** Points of the session for one participant on one problem and the five paired contrasts of RQ4,
+with the median per-problem difference of each.
+
+![Session contrasts](figures/fig_session.png)
+
 **Fig. 1.** Validation AUC and length-adjusted field gap (PCK 2026 minus pre-AI CodeNet) for the 15 measures.
 
 ![Validation vs gap](figures/fig1_validation_vs_gap.png)
@@ -114,7 +133,8 @@ python code/revision_checks.py data results
 
 which writes `results/revision/summary.json`.
 
-The figures are rebuilt from `results/` with `python code/figures.py`.
+The figures are rebuilt from `results/` with `python code/figures.py`; the method diagrams, which read no data,
+with `python code/schematics.py`.
 
 ## Pipeline
 
@@ -139,7 +159,7 @@ through the AOJ API. Paths are set with environment variables (`SC_*`); see the 
 | Sensitivity tests of the process contrasts (mean sign-flip, sign test) | `process_sensitivity.py` | `mechanism_paths/sensitivity.json` |
 | Where the session's similarity arises (process contrasts and submission trajectories) | `mechanism_paths.py` | `mechanism_paths/` |
 | Code-free tables in `data/` | `export_release.py` | (`data/`) |
-| Figures | `figures.py` | (`figures/`) |
+| Figures | `figures.py`, `schematics.py` (method diagrams) | (`figures/`) |
 
 No submitted program was executed by this pipeline: programs were parsed, and in `compiled.py` only compiled. The
 correctness of session programs in `mechanism_paths.py` comes from existing scores of a frozen test oracle (not
