@@ -44,19 +44,18 @@ Pre-AI fake cuts (2014, 2016, 2018) on the same challenge problems show no rise 
 
 ## Figures
 
-Three method diagrams show the study design, the measurement and validation protocol, and the points of the session
-compared in RQ4.
+Three method diagrams illustrate the author effect that the validation controls for, place the data sources on a
+time axis, and show the points of the session compared in RQ4.
 
-**Study design.** Pre-AI CodeNet AOJ data are used to develop and validate the measure (RQ1); the measure is then
-applied to the PCK 2026 session against pre-AI CodeNet (RQ2), to the same AOJ problems before and after ChatGPT (RQ3),
-and to the logged session process (RQ4).
+**Author effect.** Invented toy programs: one author's template makes two solutions to different problems look alike;
+stripping removes unreachable definitions, and a valid measure rates the other-author, same-problem pair higher.
 
-![Study design](figures/fig_overview.png)
+![Author effect](figures/fig_author_effect.png)
 
-**Measurement and validation.** (a) Views of the code and the set similarity; (b) author-controlled validation pairs;
-(c) within-problem algorithm pairs.
+**Data timeline.** Pre-AI CodeNet AOJ (to 20 Aug 2020) with the fake cuts, the AOJ before and after windows around the
+ChatGPT release, and the PCK 2026 session.
 
-![Measurement and validation](figures/fig_protocol.png)
+![Data timeline](figures/fig_timeline.png)
 
 **Session contrasts.** Points of the session for one participant on one problem and the five paired contrasts of RQ4,
 with the median per-problem difference of each.
