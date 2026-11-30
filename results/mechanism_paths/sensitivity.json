@@ -1,0 +1,75 @@
+{
+ "contrasts": [
+  {
+   "contrast": "C_first_answer_vs_answer_in_hand",
+   "problems": 13,
+   "mean": 0.1387,
+   "median": 0.1055,
+   "higher": 13,
+   "lower": 0,
+   "zero": 0,
+   "median_flip_p": 0.01562,
+   "mean_flip_p": 0.00024,
+   "sign_test_p": 0.00024,
+   "mean_flip_holm": 0.0012,
+   "sign_test_holm": 0.0012
+  },
+  {
+   "contrast": "D_incorrect_vs_correct_answers",
+   "problems": 11,
+   "mean": 0.0675,
+   "median": 0.0471,
+   "higher": 9,
+   "lower": 2,
+   "zero": 0,
+   "median_flip_p": 0.03125,
+   "mean_flip_p": 0.00977,
+   "sign_test_p": 0.06543,
+   "mean_flip_holm": 0.0195,
+   "sign_test_holm": 0.1963
+  },
+  {
+   "contrast": "D_correct_answers_vs_accepted",
+   "problems": 13,
+   "mean": 0.0023,
+   "median": 0.0,
+   "higher": 4,
+   "lower": 2,
+   "zero": 7,
+   "median_flip_p": 1.0,
+   "mean_flip_p": 0.375,
+   "sign_test_p": 0.6875,
+   "mean_flip_holm": 0.375,
+   "sign_test_holm": 0.6875
+  },
+  {
+   "contrast": "A_first_rejected_vs_accepted",
+   "problems": 13,
+   "mean": 0.0922,
+   "median": 0.0702,
+   "higher": 11,
+   "lower": 2,
+   "zero": 0,
+   "median_flip_p": 0.01562,
+   "mean_flip_p": 0.00122,
+   "sign_test_p": 0.02246,
+   "mean_flip_holm": 0.0049,
+   "sign_test_holm": 0.0898
+  },
+  {
+   "contrast": "B_last_rejected_vs_accepted",
+   "problems": 13,
+   "mean": 0.0757,
+   "median": 0.077,
+   "higher": 10,
+   "lower": 3,
+   "zero": 0,
+   "median_flip_p": 0.01562,
+   "mean_flip_p": 0.00195,
+   "sign_test_p": 0.09229,
+   "mean_flip_holm": 0.0059,
+   "sign_test_holm": 0.1963
+  }
+ ],
+ "note": "Sensitivity analysis; the primary test is the exact median sign-flip test. Per-problem differences as saved (six decimals). Holm over the five contrasts within each test."
+}

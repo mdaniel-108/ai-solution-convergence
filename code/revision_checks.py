@@ -1,4 +1,4 @@
-"""Additional checks on the code-free similarity tables (primary measure #1). Standard library only.
+"""revision checks on the code-free similarity tables (primary measure #1). Standard library only.
 
 Reads the pseudonymised tables written by export_release.py and the aggregate per-problem outputs:
   (a) distribution of per-problem changes at the real cut (challenge, course) next to the pre-AI fake cuts;
@@ -120,6 +120,23 @@ def aoj(res, data, which):
             d3.append(st.mean(acc[(p, "after")]) - st.mean(acc[(p, "before")]))
     out["after_window_to_2025"] = dict(problems=len(d3), median=rd(st.median(d3)), ci95=boot_median(d3),
                                        signflip_p=rd(signflip(d3), 3))
+    # (b') after window of exactly the before window's length (36 months, to 29 Nov 2025; column after_36m)
+    if all(r.get("after_36m") in ("0", "1") for r in sol.values()):
+        keep36 = collections.defaultdict(set)
+        for (p, s), r in sol.items():
+            if r["after_36m"] == "1":
+                keep36[(p, r["side"])].add(s)
+        acc36 = collections.defaultdict(list)
+        with gzip.open(data / f"aoj_{which}_pairs.csv.gz", "rt", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                k = (r["problem"], r["side"])
+                if r["solution_a"] in keep36[k] and r["solution_b"] in keep36[k]:
+                    acc36[k].append(float(r["similarity"]))
+        d36 = [st.mean(acc36[(p, "after")]) - st.mean(acc36[(p, "before")]) for p in sorted({p for p, _ in acc36})
+               if len(keep36[(p, "after")]) >= 15 and acc36.get((p, "after")) and acc36.get((p, "before"))]
+        out["after_window_36_months"] = dict(problems=len(d36), median=rd(st.median(d36)), ci95=boot_median(d36),
+                                             signflip_p=rd(signflip(d36), 3),
+                                             excluded_after_solutions=sum(r["after_36m"] == "0" for r in sol.values()))
     out["yearly"] = yearly(sol, data, which)
     return out, per, sol
 

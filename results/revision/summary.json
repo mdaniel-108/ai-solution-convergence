@@ -97,6 +97,16 @@
    ],
    "signflip_p": 0.956
   },
+  "after_window_36_months": {
+   "problems": 329,
+   "median": -0.0008,
+   "ci95": [
+    -0.0057,
+    0.0046
+   ],
+   "signflip_p": 0.827,
+   "excluded_after_solutions": 1006
+  },
   "yearly": {
    "reference": "2021",
    "min_solutions": 5,
@@ -176,6 +186,16 @@
     0.0054
    ],
    "signflip_p": 0.596
+  },
+  "after_window_36_months": {
+   "problems": 225,
+   "median": -0.003,
+   "ci95": [
+    -0.0076,
+    0.0046
+   ],
+   "signflip_p": 0.454,
+   "excluded_after_solutions": 1244
   },
   "yearly": {
    "reference": "2021",

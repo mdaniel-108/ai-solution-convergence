@@ -230,6 +230,68 @@ def fig6():
     save(fig, "fig6_process")
 
 
+def fig7():
+    """Field gap under alternative comparisons (forest plot)."""
+    rv = json.loads((O / "revision/summary.json").read_text(encoding="utf-8"))
+    ms = json.loads((O / "revision/measure.json").read_text(encoding="utf-8"))["field_truncation_sensitivity"]
+    f = rv["field"]
+    rows = []
+    for lab, k in (("All languages", "all_languages"), ("C/C++ only", "c_cpp_only"), ("C++ only", "cpp_only")):
+        rows.append((lab, f[k]["gap"], f[k]["gap_ci95"], False))
+        rows.append((lab + ", length-adjusted", f[k]["length_adjusted"], f[k]["length_adjusted_ci95"], True))
+    mt = rv["pck_vs_matched_aoj"]
+    rows.append(("Length-matched AOJ challenge (median)", mt["all_challenge"]["length_matched_10nn_median_gap"], None, False))
+    rows.append(("Length-matched PCK-origin AOJ (median)", mt["pck_origin"]["length_matched_10nn_median_gap"], None, False))
+    fw = ms["first_window_only"]
+    rows.append(("First window only", fw["gap"], fw["gap_ci95"], False))
+    rows.append(("First window only, length-adjusted", fw["length_adjusted"], fw["length_adjusted_ci95"], True))
+    fig, ax = plt.subplots(figsize=(W2, 2.9))
+    for i, (lab, v, ci, adj) in enumerate(rows):
+        y = len(rows) - 1 - i
+        col = VAL if adj else "#333333"
+        if ci:
+            ax.plot(ci, [y, y], color=col, lw=1.2)
+        ax.scatter(v, y, color=col, marker="D" if adj else "o", s=16, zorder=3)
+        ax.text(0.205, y, f"{v:+.3f}" + (f"  [{ci[0]:+.3f}, {ci[1]:+.3f}]" if ci else ""), va="center", fontsize=6.5)
+    ax.axvline(0, color="black", lw=0.6)
+    ax.set_yticks(range(len(rows)), [r[0] for r in rows][::-1])
+    ax.set_xlim(-0.07, 0.30)
+    ax.set_xlabel("Field gap in median similarity (PCK 2026 minus pre-AI CodeNet, measure #1)")
+    ax.scatter([], [], color="#333333", s=12, label="unadjusted")
+    ax.scatter([], [], color=VAL, marker="D", s=12, label="length-adjusted")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, frameon=False)
+    save(fig, "fig7_field_robustness")
+
+
+def fig8():
+    """Correspondence of first accepted submissions with the answer in hand."""
+    s = json.loads((O / "mechanism_paths/summary.json").read_text(encoding="utf-8"))["E_token_level"]
+    u = s["units"]
+    ident = s["token_identical"]
+    ge95 = round(s["share_ratio_ge_095"] * u)
+    ge80 = round(s["share_ratio_ge_080"] * u)
+    total = 217
+    fig, ax = plt.subplots(figsize=(W2, 1.6))
+    bars = [("All first accepted\nsubmissions", [(u, f"answer in hand ({u})", VAL), (total - u, f"no answer in hand ({total - u})", "#cccccc")]),
+            ("With answer in hand", [(ident, f"token-identical ({ident})", VAL), (ge95 - ident, f"ratio ≥ 0.95 ({ge95 - ident})", "#6f9bd1"),
+                                     (ge80 - ge95, f"0.80–0.95 ({ge80 - ge95})", "#aec6e6"), (u - ge80, f"< 0.80 ({u - ge80})", "#dddddd")])]
+    for y, (lab, segs) in zip((1, 0), bars):
+        x = 0
+        for n, name, col in segs:
+            ax.barh(y, n, left=x, color=col, edgecolor="white", height=0.6)
+            if n >= 60:
+                ax.text(x + n / 2, y, name, ha="center", va="center", fontsize=6.3,
+                        color="white" if col in (VAL, "#6f9bd1") else "black")
+            x += n
+        small = [name for n, name, _ in segs if n < 60]
+        if small:
+            ax.text(x + 2, y, "; ".join(small), va="center", fontsize=6.3)
+    ax.set_yticks([1, 0], [b[0] for b in bars])
+    ax.set_xlim(0, 330)
+    ax.set_xlabel("Participant–problem units (token similarity ratio after comment removal)")
+    save(fig, "fig8_token_correspondence")
+
+
 if __name__ == "__main__":
     fig1()
     fig2()
@@ -237,4 +299,6 @@ if __name__ == "__main__":
     fig4()
     fig5()
     fig6()
+    fig7()
+    fig8()
     print("figures written to", FIG)
