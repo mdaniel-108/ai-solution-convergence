@@ -1,0 +1,276 @@
+{
+ "aoj_challenge": {
+  "real_cut": {
+   "n": 348,
+   "median": 0.0011,
+   "mean": 0.0002,
+   "trimmed_mean_10": -0.0002,
+   "q05": -0.0644,
+   "q25": -0.0255,
+   "q75": 0.0243,
+   "q95": 0.0674,
+   "abs_q95": 0.0761,
+   "share_above_002": 0.299,
+   "share_below_m002": 0.302,
+   "share_above_005": 0.092,
+   "share_below_m005": 0.095
+  },
+  "by_kind": {
+   "ICPC": {
+    "n": 186,
+    "median": -0.002,
+    "q25": -0.0252,
+    "q75": 0.0178
+   },
+   "JOI": {
+    "n": 48,
+    "median": 0.0244,
+    "q25": -0.002,
+    "q75": 0.0515
+   },
+   "PCK": {
+    "n": 105,
+    "median": 0.0013,
+    "q25": -0.0344,
+    "q75": 0.0278
+   },
+   "university/other contest": {
+    "n": 9,
+    "median": -0.0134,
+    "q25": -0.0225,
+    "q75": 0.0168
+   }
+  },
+  "fake_cuts_same_problems": {
+   "2014": {
+    "n": 134,
+    "median": -0.0115,
+    "mean": -0.0093,
+    "trimmed_mean_10": -0.0101,
+    "q05": -0.0618,
+    "q25": -0.0328,
+    "q75": 0.0113,
+    "q95": 0.0511,
+    "abs_q95": 0.0897,
+    "share_above_002": 0.172,
+    "share_below_m002": 0.366,
+    "share_above_005": 0.06,
+    "share_below_m005": 0.119
+   },
+   "2016": {
+    "n": 136,
+    "median": -0.0064,
+    "mean": -0.0016,
+    "trimmed_mean_10": -0.003,
+    "q05": -0.0488,
+    "q25": -0.0249,
+    "q75": 0.017,
+    "q95": 0.0608,
+    "abs_q95": 0.0683,
+    "share_above_002": 0.213,
+    "share_below_m002": 0.301,
+    "share_above_005": 0.081,
+    "share_below_m005": 0.044
+   },
+   "2018": {
+    "n": 134,
+    "median": -0.0036,
+    "mean": -0.0017,
+    "trimmed_mean_10": -0.0015,
+    "q05": -0.0636,
+    "q25": -0.0239,
+    "q75": 0.0232,
+    "q95": 0.0595,
+    "abs_q95": 0.0675,
+    "share_above_002": 0.269,
+    "share_below_m002": 0.321,
+    "share_above_005": 0.104,
+    "share_below_m005": 0.104
+   }
+  },
+  "after_window_to_2025": {
+   "problems": 329,
+   "median": -0.0005,
+   "ci95": [
+    -0.0057,
+    0.0046
+   ],
+   "signflip_p": 0.956
+  }
+ },
+ "aoj_course": {
+  "real_cut": {
+   "n": 241,
+   "median": 0.0014,
+   "mean": 0.0027,
+   "trimmed_mean_10": 0.0015,
+   "q05": -0.0568,
+   "q25": -0.0214,
+   "q75": 0.0204,
+   "q95": 0.0681,
+   "abs_q95": 0.0734,
+   "share_above_002": 0.266,
+   "share_below_m002": 0.266,
+   "share_above_005": 0.104,
+   "share_below_m005": 0.075
+  },
+  "after_window_to_2025": {
+   "problems": 233,
+   "median": -0.0011,
+   "ci95": [
+    -0.0064,
+    0.0054
+   ],
+   "signflip_p": 0.596
+  }
+ },
+ "field": {
+  "all_languages": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.8643,
+   "median_codenet": 0.766,
+   "gap": 0.0983,
+   "gap_ci95": [
+    0.0718,
+    0.1326
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1121,
+   "length_adjusted_ci95": [
+    0.0808,
+    0.1434
+   ],
+   "freedman_lane_p": 5e-05
+  },
+  "c_cpp_only": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.865,
+   "median_codenet": 0.766,
+   "gap": 0.099,
+   "gap_ci95": [
+    0.0719,
+    0.1358
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1188,
+   "length_adjusted_ci95": [
+    0.0875,
+    0.1498
+   ],
+   "freedman_lane_p": 5e-05
+  },
+  "cpp_only": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.8708,
+   "median_codenet": 0.766,
+   "gap": 0.1048,
+   "gap_ci95": [
+    0.0711,
+    0.1368
+   ],
+   "gap_perm_p": 0.0001,
+   "length_adjusted": 0.117,
+   "length_adjusted_ci95": [
+    0.0878,
+    0.146
+   ],
+   "freedman_lane_p": 5e-05
+  },
+  "java_only_descriptive": {
+   "problems_pck": 13,
+   "problems_codenet": 13,
+   "median_pck": 0.8576,
+   "median_codenet": 0.7445
+  },
+  "language_mix_items": {
+   "PCK2026_submission_C1": {
+    "cpp": 129,
+    "java": 62,
+    "c": 26
+   },
+   "CodeNet": {
+    "cpp": 667,
+    "c": 63,
+    "java": 47
+   }
+  }
+ },
+ "pck_crossed_bootstrap": {
+  "median": 0.8598,
+  "ci95_participants_x_problems": [
+   0.8265,
+   0.8903
+  ],
+  "replicates": 2000,
+  "note": "pairs between copies of the same resampled participant are excluded; weights = multiplicities"
+ },
+ "pck_vs_matched_aoj": {
+  "all_challenge": {
+   "pool": 348,
+   "pck_median_above_share": 0.968,
+   "length_matched_10nn_median_percentile": 1.0,
+   "length_matched_10nn_median_gap": 0.0738,
+   "length_matched_10nn_problems_above_all_10": 9,
+   "pck_problems": 13
+  },
+  "pck_origin": {
+   "pool": 105,
+   "pck_median_above_share": 0.952,
+   "length_matched_10nn_median_percentile": 1.0,
+   "length_matched_10nn_median_gap": 0.0921,
+   "length_matched_10nn_problems_above_all_10": 10,
+   "pck_problems": 13
+  },
+  "note": "AOJ tokens are the anonymised view, PCK 2026 tokens the stripped view (median share kept 1.00); each PCK 2026 problem is matched to the 10 AOJ problems nearest in log median length, before side"
+ },
+ "source": {
+  "provider_items": {
+   "openai": 151,
+   "anthropic": 34,
+   "none": 29,
+   "google": 3
+  },
+  "alias_items": {
+   "A09": 144,
+   "A03": 28,
+   "none": 29,
+   "A05": 4,
+   "A04": 1,
+   "A01": 4,
+   "A07": 1,
+   "A08": 1,
+   "A10": 4,
+   "A06": 1
+  },
+  "provider": {
+   "T": -0.0071,
+   "same_pairs": 383,
+   "different_pairs": 164,
+   "ci95_problem_bootstrap": [
+    -0.0276,
+    0.0212
+   ],
+   "ci95_participant_bootstrap": [
+    -0.0423,
+    0.0275
+   ]
+  },
+  "alias": {
+   "T": -0.0042,
+   "same_pairs": 348,
+   "different_pairs": 199,
+   "ci95_problem_bootstrap": [
+    -0.0263,
+    0.0243
+   ],
+   "ci95_participant_bootstrap": [
+    -0.0376,
+    0.0248
+   ]
+  }
+ },
+ "note": "Primary measure #1 throughout; code-free pseudonymised tables only; see the module docstring"
+}

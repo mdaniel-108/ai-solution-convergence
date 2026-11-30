@@ -9,8 +9,8 @@ The study asks whether accepted programming solutions become more alike when pro
 (2) compares accepted solutions from a four-hour AI-permitted session on the 13 final-round problems of the
 PC Koshien 2026 programming contest (21 participants, every AI request and answer logged) with pre-AI solutions,
 (3) compares accepted public solutions to the same Aizu Online Judge (AOJ) problems before and after the release of
-ChatGPT (cut: 30 November 2022), and (4) relates the session's accepted submissions to the AI answers the
-participants received.
+ChatGPT (cut: 30 November 2022), and (4) locates where in the session's process (AI answers, oracle-correct and
+incorrect answers, rejected and accepted submissions) the similarity arises.
 
 > **No source code from any participant or AOJ user is included.** There is no program text, prompt, assistant
 > answer, timestamp, user name, account ID or judge submission ID in this repository. The session and the AOJ
@@ -34,10 +34,10 @@ reduced to what `main` reaches; cosine similarity over same-language pairs.
 
 | | Question | Result | File |
 |---|---|---|---|
-| RQ1 | Do similarity measures track the solution rather than the author? | Standard measures barely separate the two (AUC 0.52–0.62; Dolos 0.515). The fine-tuned measure on template-stripped code reaches AUC 0.961 and MAP@R 0.653 on held-out problems and users. | `results/finetune/centred_validation.json`, `results/finetune/tfidf_validation.json`, `results/ast_dolos/summary.json` |
-| RQ2 | Are AI-assisted solutions more alike than pre-AI solutions? | PCK 2026 median similarity 0.864 vs 0.766 for pre-AI CodeNet solutions to PCK-origin problems (length-adjusted +0.112, p < 0.0001); higher on all 15 measures. | `results/field_validated/summary.json` |
-| RQ3 | Are AOJ solutions to the same problems more alike after ChatGPT? | No. Challenge problems: median change +0.001 (95% CI −0.004 to +0.005, p = 0.76, 348 problems). Course problems: +0.001 (−0.003 to +0.006, p = 0.50, 241 problems). Unchanged under population-shift, length, duplicate and threshold adjustments and across 168 validated specifications. | `results/aoj_same_problem/` |
-| RQ4 | Do participants converge beyond the AI answers they received? | Accepted submissions are more alike than the answers the same participants received (0.854 vs 0.808; answers more alike on 1 of 13 problems, p = 0.015). Same-provider pairs are not more alike than different-provider pairs (−0.007, p = 0.59). | `results/field_validated/summary.json` |
+| RQ1 | Do similarity measures track the solution rather than the author? | On the author-controlled task (same problem, other author vs. same author, other problem), standard measures reach AUC 0.515–0.625 (Dolos 0.515). The fine-tuned measure on template-stripped code reaches AUC 0.961 (95% CI 0.936–0.976; users × problems cluster bootstrap) and MAP@R 0.653 on held-out problems and users, and AUC 0.958 (0.886–0.990) on a second test pool not used for any earlier decision. Within a problem, it separates different algorithms moderately: AUC 0.681 on DivAlgo labels (524 problems) and 0.800 on 8 language-model-coded AOJ problems, against about 0.60 for the base model. | `results/finetune/centred_validation.json`, `results/finetune/tfidf_validation.json`, `results/ast_dolos/summary.json`, `results/revision/measure.json`, `results/algorithm_discrimination/` |
+| RQ2 | Are AI-assisted solutions more alike than pre-AI solutions? | PCK 2026 median similarity 0.864 vs 0.766 for pre-AI CodeNet solutions to PCK-origin problems (gap +0.098, 95% CI +0.072 to +0.133; length-adjusted +0.112, +0.081 to +0.143); higher on all 15 measures, within C/C++ (+0.099) and C++ (+0.105), and against length-matched AOJ problems. Cut to the first 510-token window, the unadjusted gap is +0.044 (CI includes zero) and the length-adjusted gap +0.098. | `results/field_validated/summary.json`, `results/revision/summary.json`, `results/revision/measure.json` |
+| RQ3 | Are AOJ solutions to the same problems more alike after ChatGPT? | The median within-problem change of public C/C++ solutions is close to zero. Challenge problems: +0.001 (95% CI −0.004 to +0.005, p = 0.76, 348 problems). Course problems: +0.001 (−0.003 to +0.006, p = 0.50, 241 problems). Unchanged under population-shift, length, duplicate and threshold adjustments, with an after window of equal length (to December 2025), and across 168 validated specifications; the per-problem changes are symmetric, with the spread of pre-AI fake cuts. | `results/aoj_same_problem/`, `results/revision/summary.json` |
+| RQ4 | Where in the session does the similarity arise? | Paired over the 13 problems with the same participants: first AI code answer → last answer before acceptance +0.106 (13/13 problems); oracle-incorrect → correct answers +0.047 (9/11); rejected → accepted submissions +0.070 (first) and +0.077 (last); no rise with attempt number. 87% of accepted submissions copy the last AI answer (cosine ≥ 0.98). Same-provider pairs are not more alike than different-provider pairs (−0.007, 95% CI −0.028 to +0.021). | `results/mechanism_paths/summary.json`, `results/field_validated/summary.json`, `results/revision/summary.json` |
 
 Pre-AI fake cuts (2014, 2016, 2018) on the same challenge problems show no rise in similarity
 (`results/codenet_checks/summary.json`).
@@ -84,6 +84,16 @@ The script needs only the Python standard library. It recomputes, from `data/`, 
 effect, the RQ3 primary change, confidence interval, sign-flip p-value, experience reweighting and returning-solver
 results for both AOJ studies, and the RQ4 mechanism and provider results, and compares each with `results/`.
 
+The additional checks on the same tables (bootstrap intervals and Freedman–Lane test for the field gap, within-language
+gaps, a participant × problem bootstrap, length-matched AOJ problems, the distribution of per-problem AOJ changes, the
+equal-duration window, and provider intervals) are recomputed, also with the standard library only, by
+
+```
+python code/revision_checks.py data results
+```
+
+which writes `results/revision/summary.json`.
+
 The figures are rebuilt from `results/` with `python code/figures.py`.
 
 ## Pipeline
@@ -102,10 +112,17 @@ through the AOJ API. Paths are set with environment variables (`SC_*`); see the 
 | Fine-tuned measure and its validation | `finetune.py`, `centred_validation.py`, `tfidf_stripped_validation.py` | `finetune/` |
 | Field study (RQ2, RQ4) | `convergence_feasibility.py`, `mechanism.py`, `compiled.py`, `field_validated.py`, `field_per_problem.py` | `summary.json`, `per_problem.csv`, `mechanism/`, `compiled/`, `field_validated/` |
 | AOJ before/after study (RQ3) | `aoj_analysis.py` (`aoj challenge`, `aoj course`; `test` runs the pipeline on a pre-AI fake cut) | `aoj_same_problem/`, `aoj_same_problem_test/` |
+| Measurement checks: truncation, cluster-bootstrap intervals, second test pool, first-window field gap | `revision_measure.py` | `revision/measure.json` |
+| Algorithm discrimination within a problem (DivAlgo human pools, CC BY 4.0; and a coded AOJ sample) | `algo_discrimination.py` | `algorithm_discrimination/` |
+| Additional checks on the code-free tables | `revision_checks.py` | `revision/summary.json` |
+| Where the session's similarity arises (process contrasts and submission trajectories) | `mechanism_paths.py` | `mechanism_paths/` |
 | Code-free tables in `data/` | `export_release.py` | (`data/`) |
 | Figures | `figures.py` | (`figures/`) |
 
-No submitted program was executed at any stage: programs were parsed, and in `compiled.py` only compiled.
+No submitted program was executed by this pipeline: programs were parsed, and in `compiled.py` only compiled. The
+correctness of session programs in `mechanism_paths.py` comes from existing scores of a frozen test oracle (not
+distributed). The DivAlgo solutions are not redistributed; `algo_discrimination.py` reads the public test file of the
+DivAlgo human pools.
 
 ## Ethics
 

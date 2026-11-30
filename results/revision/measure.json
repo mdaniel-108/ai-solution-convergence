@@ -1,0 +1,295 @@
+{
+ "truncation": {
+  "training": {
+   "anon": {
+    "items": 27908,
+    "over_382": 0.578,
+    "over_510": 0.447,
+    "median_tokens": 454
+   },
+   "anon_stripped": {
+    "items": 27908,
+    "over_382": 0.543,
+    "over_510": 0.409,
+    "median_tokens": 419
+   }
+  },
+  "validation": {
+   "anon": {
+    "items": 5916,
+    "over_382": 0.344,
+    "over_510": 0.239,
+    "median_tokens": 267
+   },
+   "anon_stripped": {
+    "items": 5916,
+    "over_382": 0.271,
+    "over_510": 0.164,
+    "median_tokens": 224
+   }
+  },
+  "placebo": {
+   "anon": {
+    "items": 18900,
+    "over_382": 0.466,
+    "over_510": 0.329,
+    "median_tokens": 359
+   },
+   "anon_stripped": {
+    "items": 18900,
+    "over_382": 0.422,
+    "over_510": 0.283,
+    "median_tokens": 329
+   }
+  },
+  "field_pck2026": {
+   "anon": {
+    "items": 217,
+    "over_382": 0.608,
+    "over_510": 0.521,
+    "median_tokens": 523
+   },
+   "anon_stripped": {
+    "items": 217,
+    "over_382": 0.608,
+    "over_510": 0.521,
+    "median_tokens": 523
+   }
+  },
+  "field_codenet": {
+   "anon": {
+    "items": 777,
+    "over_382": 0.4,
+    "over_510": 0.246,
+    "median_tokens": 314
+   },
+   "anon_stripped": {
+    "items": 777,
+    "over_382": 0.351,
+    "over_510": 0.196,
+    "median_tokens": 292
+   }
+  }
+ },
+ "validation_pool": {
+  "base|anon": {
+   "auc": 0.5438,
+   "auc_ci95": [
+    0.498,
+    0.5896
+   ],
+   "map_at_r": 0.101,
+   "map_at_r_ci95": [
+    0.087,
+    0.1168
+   ]
+  },
+  "base|anon_stripped": {
+   "auc": 0.6051,
+   "auc_ci95": [
+    0.5631,
+    0.6481
+   ],
+   "map_at_r": 0.1286,
+   "map_at_r_ci95": [
+    0.113,
+    0.1469
+   ]
+  },
+  "tuned|anon": {
+   "auc": 0.933,
+   "auc_ci95": [
+    0.8963,
+    0.9571
+   ],
+   "map_at_r": 0.586,
+   "map_at_r_ci95": [
+    0.5397,
+    0.6287
+   ]
+  },
+  "tuned|anon_stripped": {
+   "auc": 0.9602,
+   "auc_ci95": [
+    0.9356,
+    0.9761
+   ],
+   "map_at_r": 0.6501,
+   "map_at_r_ci95": [
+    0.606,
+    0.691
+   ]
+  },
+  "tuned|anon_stripped minus base|anon_stripped": {
+   "auc": 0.3551,
+   "auc_ci95": [
+    0.3116,
+    0.3957
+   ],
+   "map_at_r": 0.5215,
+   "map_at_r_ci95": [
+    0.482,
+    0.5577
+   ]
+  },
+  "tuned|anon_stripped minus tuned|anon": {
+   "auc": 0.0271,
+   "auc_ci95": [
+    0.0131,
+    0.0495
+   ],
+   "map_at_r": 0.064,
+   "map_at_r_ci95": [
+    0.0512,
+    0.0789
+   ]
+  },
+  "pairs": {
+   "same_problem_other_user": 188212,
+   "same_user_other_problem": 71368,
+   "users": 300,
+   "problems": 100,
+   "items": 5916,
+   "bootstrap_replicates": 1000
+  }
+ },
+ "fresh_pool": {
+  "base|anon": {
+   "auc": 0.5627,
+   "auc_ci95": [
+    0.4577,
+    0.664
+   ],
+   "map_at_r": 0.1775,
+   "map_at_r_ci95": [
+    0.1343,
+    0.2292
+   ]
+  },
+  "base|anon_stripped": {
+   "auc": 0.603,
+   "auc_ci95": [
+    0.4939,
+    0.6993
+   ],
+   "map_at_r": 0.1972,
+   "map_at_r_ci95": [
+    0.1555,
+    0.2501
+   ]
+  },
+  "tuned|anon": {
+   "auc": 0.9456,
+   "auc_ci95": [
+    0.8741,
+    0.9834
+   ],
+   "map_at_r": 0.6691,
+   "map_at_r_ci95": [
+    0.6078,
+    0.7255
+   ]
+  },
+  "tuned|anon_stripped": {
+   "auc": 0.9584,
+   "auc_ci95": [
+    0.8857,
+    0.9895
+   ],
+   "map_at_r": 0.7067,
+   "map_at_r_ci95": [
+    0.6534,
+    0.7621
+   ]
+  },
+  "tuned|anon_stripped minus base|anon_stripped": {
+   "auc": 0.3555,
+   "auc_ci95": [
+    0.2745,
+    0.4352
+   ],
+   "map_at_r": 0.5095,
+   "map_at_r_ci95": [
+    0.4548,
+    0.5632
+   ]
+  },
+  "tuned|anon_stripped minus tuned|anon": {
+   "auc": 0.0129,
+   "auc_ci95": [
+    0.0013,
+    0.0409
+   ],
+   "map_at_r": 0.0376,
+   "map_at_r_ci95": [
+    0.0136,
+    0.0703
+   ]
+  },
+  "pairs": {
+   "same_problem_other_user": 1682,
+   "same_user_other_problem": 1294,
+   "users": 203,
+   "problems": 256,
+   "items": 782,
+   "bootstrap_replicates": 1000
+  },
+  "construction": {
+   "min_problems_per_user": 3,
+   "candidate_problems": 646,
+   "problems": 466,
+   "users": 203,
+   "items": 782,
+   "overlap_train_problems": 0,
+   "overlap_val_problems": 0,
+   "overlap_train_or_val_users": 0
+  },
+  "truncation": {
+   "anon": {
+    "items": 782,
+    "over_382": 0.253,
+    "over_510": 0.175,
+    "median_tokens": 223
+   },
+   "anon_stripped": {
+    "items": 782,
+    "over_382": 0.226,
+    "over_510": 0.15,
+    "median_tokens": 208
+   }
+  }
+ },
+ "note": "AUC: same problem/other user over same user/other problem. Two-way cluster bootstrap over users and problems (pair weight = product of the multiplicities of the distinct users and of the distinct problems involved); MAP@R CI from per-query average precision weighted the same way (queries fixed). Inference embeds programs in 510-token windows (length-weighted mean), so no evaluation code is truncated; only training items are cut at 384 tokens.",
+ "field_truncation_sensitivity": {
+  "full_windows": {
+   "pck_median": 0.8643,
+   "codenet_median": 0.766,
+   "gap": 0.0983,
+   "gap_ci95": [
+    0.0712,
+    0.1304
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1121,
+   "length_adjusted_ci95": [
+    0.0805,
+    0.1433
+   ]
+  },
+  "first_window_only": {
+   "pck_median": 0.797,
+   "codenet_median": 0.7534,
+   "gap": 0.0436,
+   "gap_ci95": [
+    -0.054,
+    0.1155
+   ],
+   "gap_perm_p": 0.05165,
+   "length_adjusted": 0.0976,
+   "length_adjusted_ci95": [
+    0.0571,
+    0.1336
+   ]
+  }
+ }
+}

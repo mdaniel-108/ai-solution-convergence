@@ -1,0 +1,12 @@
+{
+ "programs": 300,
+ "missing": 0,
+ "identical_paradigm_technique": 248,
+ "identical_share": 0.827,
+ "pairs": 1350,
+ "pair_class_agreement": 0.938,
+ "pair_class_kappa": 0.886,
+ "same_vs_not_kappa": 0.884,
+ "adjudicated": 52,
+ "final_labels": 300
+}

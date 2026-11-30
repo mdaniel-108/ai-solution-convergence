@@ -1,0 +1,135 @@
+{
+ "counts": {
+  "SUB": 1047,
+  "ANS_FIRST": 173,
+  "ANS_HAND": 173,
+  "ANS_SCORED": 587
+ },
+ "A_attempt_curve": {
+  "1": {
+   "problems": 13,
+   "median": 0.7823,
+   "units": 251
+  },
+  "2": {
+   "problems": 13,
+   "median": 0.7629,
+   "units": 185
+  },
+  "3": {
+   "problems": 13,
+   "median": 0.7949,
+   "units": 144
+  },
+  "4": {
+   "problems": 13,
+   "median": 0.7895,
+   "units": 119
+  },
+  "5": {
+   "problems": 10,
+   "median": 0.7874,
+   "units": 89
+  }
+ },
+ "A_first_rejected_vs_accepted": {
+  "median_first": 0.7996,
+  "median_accepted": 0.8443,
+  "median_accepted_minus_first": 0.0702,
+  "ci95": [
+   0.0281,
+   0.1567
+  ],
+  "signflip_p": 0.0161,
+  "problems_accepted_higher": 11,
+  "problems": 13,
+  "participants_per_problem_median": 11
+ },
+ "B_last_rejected_vs_accepted": {
+  "median_last_rejected": 0.8059,
+  "median_accepted": 0.8443,
+  "median_accepted_minus_last_rejected": 0.077,
+  "ci95": [
+   0.03,
+   0.1136
+  ],
+  "signflip_p": 0.0155,
+  "problems_accepted_higher": 10,
+  "problems": 13,
+  "participants_per_problem_median": 11
+ },
+ "B_rejected_oracle_correct_share": 0.139,
+ "C_first_answer_vs_answer_in_hand": {
+  "median_first_answer": 0.7192,
+  "median_answer_in_hand": 0.8075,
+  "median_answer_in_hand_minus_first_answer": 0.1055,
+  "ci95": [
+   0.0872,
+   0.1713
+  ],
+  "signflip_p": 0.0151,
+  "problems_answer_in_hand_higher": 13,
+  "problems": 13,
+  "participants_per_problem_median": 12
+ },
+ "C_units_first_equals_last": 40,
+ "C_units": 173,
+ "D_counts": {
+  "scored_answers": 587,
+  "correct": 180,
+  "units_with_correct": 103,
+  "units_with_incorrect": 113
+ },
+ "D_incorrect_vs_correct_answers": {
+  "median_incorrect": 0.788,
+  "median_correct": 0.8619,
+  "median_correct_minus_incorrect": 0.0471,
+  "ci95": [
+   0.0022,
+   0.1232
+  ],
+  "signflip_p": 0.0309,
+  "problems_correct_higher": 9,
+  "problems": 11,
+  "participants_per_problem_median": 6
+ },
+ "D_correct_answers_vs_accepted": {
+  "median_correct_answer": 0.8619,
+  "median_accepted": 0.877,
+  "median_accepted_minus_correct_answer": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "signflip_p": 1.0,
+  "problems_accepted_higher": 4,
+  "problems": 13,
+  "participants_per_problem_median": 7
+ },
+ "E_answer_in_hand_to_own_submission": {
+  "units": 173,
+  "median": 1.0,
+  "q25": 1.0,
+  "q75": 1.0,
+  "share_ge_098": 0.867,
+  "share_lt_090": 0.087
+ },
+ "E_near_verbatim_answer_vs_accepted": {
+  "median_answer_in_hand": 0.8655,
+  "median_accepted": 0.8655,
+  "median_accepted_minus_answer_in_hand": 0.0,
+  "ci95": [
+   -0.0,
+   0.0001
+  ],
+  "signflip_p": 1.0,
+  "problems_accepted_higher": 4,
+  "problems": 13,
+  "participants_per_problem_median": 11
+ },
+ "E_edited_answer_vs_accepted": {
+  "problems": 2,
+  "note": "too few problems"
+ },
+ "note": "Measure #1; per problem, mean same-language pairwise cosine over one program per participant; paired over problems with the same participants on both sides (>= 3 per problem). Oracle = frozen oracle v2 of the companion study (scores of logged answers after failures and of all submissions)."
+}
