@@ -206,7 +206,102 @@ def fig_session():
         F.save(fig, "fig_session")
 
 
+# ---------------------------------------------------------------------------------------------------------------
+LTEAL, LPLUM = "#e1f0ee", "#f3e6f0"
+
+
+def sq(ax, x, y, w, h, fc, ec, lw=0.8):
+    ax.add_patch(Rectangle((x, y), w, h, fc=fc, ec=ec, lw=lw))
+
+
+def block(ax, x, y, w, h, title, body, fc, ec, tcol=SLATE, tsize=6.6, bsize=5.7):
+    sq(ax, x, y, w, h, fc, ec)
+    ax.text(x + 0.9, y + h - 1.0, title, ha="left", va="top", fontsize=tsize, fontweight="bold", color=tcol)
+    ax.text(x + 0.9, y + h - 3.9, body, ha="left", va="top", fontsize=bsize, color=SLATE, linespacing=1.32)
+
+
+def fig_architecture():
+    with plt.rc_context(SANS):
+        fig, ax = canvas(F.W2, 4.6, 100, 70)
+        cols = (5.5, 37.3, 69.1)
+        cw = 30.9
+        D0, D1 = 56.0, 70.0      # data lane
+        M0, M1 = 33.0, 53.0      # measure lane
+        A0, A1 = 13.5, 30.0      # analyses lane
+        O0, O1 = 0.0, 11.0       # outputs lane
+        for y0, y1, lab, col in [(D0, D1, "DATA", SLATE), (M0, M1, "MEASURE\n(RQ1)", TEAL),
+                                 (A0, A1, "ANALYSES", PLUM), (O0, O1, "RESULTS", SLATE)]:
+            sq(ax, 0, y0, 4.2, y1 - y0, col, col)
+            ax.text(2.1, (y0 + y1) / 2, lab, rotation=90, ha="center", va="center", fontsize=6.0, color="white",
+                    fontweight="bold", linespacing=1.1)
+        data = [("CodeNet AOJ, pre-AI (to Aug 2020)",
+                 "697,915 accepted C/C++ submissions\n"
+                 "training: 27,908 solutions, 833 problems\n"
+                 "validation: 300 users, 100 problems\n"
+                 "field baseline: 37 problems, 777 solutions"),
+                ("PCK 2026 session (7 Nov 2026)",
+                 "13 problems, 21 participants\n"
+                 "217 first accepted solutions\n"
+                 "every AI request and answer logged\n"
+                 "all submissions with verdicts"),
+                ("AOJ public code (cut 30 Nov 2022)",
+                 "first accepted C/C++ solution per user\n"
+                 "before: 3 years; after: to Nov 2026\n"
+                 "348 challenge, 241 course problems\n"
+                 "user names replaced by salted hashes")]
+        for x, (t, b) in zip(cols, data):
+            block(ax, x, D0 + 0.5, cw, D1 - D0 - 0.5, t, b, SAND, SLATE, tsize=6.0, bsize=5.3)
+        sq(ax, 5.5, M0, 94.5, M1 - M0, LTEAL, TEAL)
+        steps = [("1  Normalize", "remove comments;\nanonymize names\n(whitelist from\nCodeNet training)"),
+                 ("2  Strip templates", "tree-sitter tree;\nkeep code reachable\nfrom main; never\ncompiled or run"),
+                 ("3  Embed", "UniXcoder fine-tuned\n(InfoNCE, same-\nauthor negatives);\n510-token windows"),
+                 ("4  Set similarity", "cosine over same-\nlanguage pairs;\nmean over a set G:\n$S(G)$, Eq. (1)"),
+                 ("5  Validate", "author-controlled\nAUC 0.961, second\npool 0.958; algorithm\nAUC 0.681 / 0.800")]
+        w, gap = 17.0, 1.55
+        for i, (t, b) in enumerate(steps):
+            x = 6.6 + i * (w + gap)
+            block(ax, x, M0 + 5.0, w, 13.2, t, b, "white", TEAL, tcol=TEAL, tsize=5.7, bsize=5.2)
+            if i:
+                link(ax, (x - gap, M0 + 11.6), (x, M0 + 11.6), TEAL, style="-|>", lw=0.9)
+        ax.text(6.6, M0 + 2.4, "measure #1: fine-tuned embedding on the stripped view; 14 comparison measures "
+                "(base UniXcoder, TF-IDF, syntax trees, Dolos)",
+                fontsize=5.1, color=TEAL, va="center", style="italic")
+        link(ax, (cols[0] + cw / 2, D0 + 0.5), (cols[0] + cw / 2, M1), SLATE, style="-|>", lw=0.9)
+        ax.text(cols[0] + cw / 2 + 0.7, (D0 + M1) / 2 + 0.2, "train and validate", fontsize=5.2, color=SLATE,
+                va="center")
+        for x in cols[1:]:
+            link(ax, (x + cw / 2, D0 + 0.5), (x + cw / 2, M1), SLATE, style="-|>", lw=0.9)
+            ax.text(x + cw / 2 + 0.7, (D0 + M1) / 2 + 0.2, "embedded", fontsize=5.2, color=SLATE, va="center")
+        an = [("RQ2  Field convergence",
+               "PCK 2026 vs. CodeNet PCK-origin\n"
+               "per-problem $S_p$; median gap,\n"
+               "permutation test; length-adjusted\n"
+               "model; 15 measures; languages"),
+              ("RQ3  Before/after ChatGPT",
+               "AOJ challenge, course (separate)\n"
+               "per-problem change $\\Delta_p$; sign-flip\n"
+               "test; reweighting; fake cuts;\n"
+               "36-month window; spec. curve"),
+              ("RQ4  Where similarity arises",
+               "PCK 2026 logs and oracle scores\n"
+               "answers in hand vs. submissions;\n"
+               "five contrasts along the session;\n"
+               "same vs. different provider")]
+        for x, (t, b) in zip(cols, an):
+            link(ax, (x + cw / 2, M0), (x + cw / 2, A1), TEAL, style="-|>", lw=0.9)
+            block(ax, x, A0, cw, A1 - A0, t, b, LPLUM, PLUM, tcol=PLUM, tsize=6.0, bsize=5.3)
+            link(ax, (x + cw / 2, A0), (x + cw / 2, O1), PLUM, style="-|>", lw=0.9)
+        out = ["field gap +0.098 (p < 0.0001);\nlength-adjusted +0.112;\npositive on all 15 measures",
+               "median change +0.001 (challenge)\nand +0.001 (course); upper\nlimit about 5% of the field gap",
+               "submissions more alike than answers\n(0.854 vs. 0.808); 82.1% of 173\n"
+               "token-identical; provider \u22120.007"]
+        for x, b in zip(cols, out):
+            sq(ax, x, O0 + 0.3, cw, O1 - O0 - 0.3, "white", SLATE, lw=0.7)
+            ax.text(x + 0.9, O1 - 1.0, b, ha="left", va="top", fontsize=5.3, color=SLATE, linespacing=1.32)
+        F.save(fig, "fig_architecture")
+
 if __name__ == "__main__":
+    fig_architecture()
     fig_author_effect()
     fig_timeline()
     fig_session()

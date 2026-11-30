@@ -44,8 +44,13 @@ Pre-AI fake cuts (2014, 2016, 2018) on the same challenge problems show no rise 
 
 ## Figures
 
-Three method diagrams illustrate the author effect that the validation controls for, place the data sources on a
-time axis, and show the points of the session compared in RQ4.
+Four method diagrams show the architecture of the study, illustrate the author effect that the validation controls
+for, place the data sources on a time axis, and show the points of the session compared in RQ4.
+
+**Architecture.** The three data sources, the five steps of the measure (trained and validated on pre-AI CodeNet only),
+the analyses for RQ2 to RQ4, and the main result of each.
+
+![Architecture](figures/fig_architecture.png)
 
 **Author effect.** Invented toy programs: one author's template makes two solutions to different problems look alike;
 stripping removes unreachable definitions, and a valid measure rates the other-author, same-problem pair higher.
