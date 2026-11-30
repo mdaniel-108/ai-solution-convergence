@@ -140,6 +140,22 @@ def signflip(d, reps=20000, seed=1):
     return (1 + hit) / (1 + reps)
 
 
+def signflip_exact(d):
+    """exact two-sided sign-flip p-value of the median: all 2^n sign assignments (n <= 20)"""
+    import itertools
+    obs = abs(st.median(d))
+    hit = tot = 0
+    for s in itertools.product((1, -1), repeat=len(d)):
+        tot += 1
+        hit += abs(st.median([a * x for a, x in zip(s, d)])) >= obs - 1e-12
+    return hit / tot
+
+
+def tokens(code):
+    import re
+    return re.findall(r"[A-Za-z_]\w*|\d+|\S", code)
+
+
 def boot(d, seed=2):
     rng = random.Random(seed)
     b = sorted(st.median(rng.choices(d, k=len(d))) for _ in range(5000))
@@ -163,7 +179,10 @@ def paired(E, man, pick_a, pick_b, label_a, label_b):
     return {f"median_{label_a}": rd(st.median(a for a, _, _ in per.values())),
             f"median_{label_b}": rd(st.median(b for _, b, _ in per.values())),
             f"median_{label_b}_minus_{label_a}": rd(st.median(d)), "ci95": boot(d), "signflip_p": rd(signflip(d), 4),
-            f"problems_{label_b}_higher": sum(x > 0 for x in d), "problems": len(per),
+            "signflip_p_exact": rd(signflip_exact(d), 5),
+            f"problems_{label_b}_higher": sum(x > 1e-9 for x in d), f"problems_{label_b}_lower": sum(x < -1e-9 for x in d),
+            "problems_exact_zero": sum(abs(x) <= 1e-9 for x in d), "problems": len(per),
+            "per_problem_differences_sorted": [round(x, 6) for x in sorted(d)],
             "participants_per_problem_median": st.median(n for *_, n in per.values())}
 
 
@@ -238,6 +257,44 @@ def main():
     for label, keys in (("near_verbatim", near), ("edited", set(own) - near)):
         res[f"E_{label}_answer_vs_accepted"] = paired(E, man, {k: ah[k] for k in keys}, {k: acc[k] for k in keys},
                                                       "answer_in_hand", "accepted")
+    # (E') token-level correspondence between the answer in hand and the own accepted submission (comments removed)
+    import difflib
+    tok_id, ratios = [], []
+    for k in own:
+        ta = tokens(Path(man[ah[k]]["path"]).read_text(encoding="utf-8"))
+        tb = tokens(Path(man[acc[k]]["path"]).read_text(encoding="utf-8"))
+        tok_id.append(ta == tb)
+        ratios.append(difflib.SequenceMatcher(None, ta, tb, autojunk=False).ratio())
+    rs = sorted(ratios)
+    res["E_token_level"] = dict(units=len(rs), token_identical=sum(tok_id), token_identical_share=rd(sum(tok_id) / len(rs), 3),
+                                ratio_median=rd(st.median(rs)), share_ratio_ge_095=rd(sum(r >= .95 for r in rs) / len(rs), 3),
+                                share_ratio_ge_080=rd(sum(r >= .80 for r in rs) / len(rs), 3),
+                                cos_ge_098_and_ratio_ge_095=sum(own[k] >= .98 and r >= .95 for k, r in zip(own, ratios)),
+                                cos_ge_098=sum(x >= .98 for x in own.values()))
+    # Holm over the five process contrasts (exact sign-flip p)
+    fam = ["C_first_answer_vs_answer_in_hand", "D_incorrect_vs_correct_answers", "D_correct_answers_vs_accepted",
+           "A_first_rejected_vs_accepted", "B_last_rejected_vs_accepted"]
+    ps = sorted((res[f]["signflip_p_exact"], f) for f in fam)
+    m, run = len(ps), 0.0
+    for i, (p, f) in enumerate(ps):
+        run = max(run, min(1.0, (m - i) * p))
+        res[f]["holm_p_exact"] = rd(run, 5)
+    # fixed cohort: the same participant-problem units at attempts 1..K
+    for K in (3, 5):
+        cohort = {k: v for k, v in unit.items() if len(v) >= K}
+        curve_f = {}
+        for kk in range(1, K + 1):
+            vals = []
+            for p in sorted({q for _, q in cohort}):
+                idx = [v[kk - 1] for (u, q), v in cohort.items() if q == p]
+                if len(idx) >= 3:
+                    s = set_sim(E, idx, man)
+                    if s is not None:
+                        vals.append((p, s))
+            curve_f[str(kk)] = dict(problems=len(vals), median=rd(st.median(s for _, s in vals)) if vals else None)
+        first_last = paired(E, man, {k: v[0] for k, v in cohort.items()}, {k: v[K - 1] for k, v in cohort.items()},
+                            "attempt1", f"attempt{K}")
+        res[f"A_fixed_cohort_ge{K}"] = dict(units=len(cohort), curve=curve_f, first_vs_attempt_K=first_last)
     res["note"] = ("Measure #1; per problem, mean same-language pairwise cosine over one program per participant; "
                    "paired over problems with the same participants on both sides (>= 3 per problem). Oracle = frozen "
                    "oracle v2 of the companion study (scores of logged answers after failures and of all submissions).")

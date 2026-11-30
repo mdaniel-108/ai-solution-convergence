@@ -268,6 +268,7 @@ def score(src):
                measures={})
     rng = np.random.default_rng(11)
     boots = [rng.integers(0, len(probs), len(probs)) for _ in range(REPS)]
+    PERP = {}
     for key, M in E.items():
         s = (M[A] * M[Bb]).sum(1)
         out = {}
@@ -279,6 +280,7 @@ def score(src):
                 sel = pm == q
                 if ym[sel].any() and (~ym[sel]).any():
                     per[q] = auc(sm[sel], ym[sel].astype(int))
+            PERP[(key, label)] = per
             per_ids = np.array(sorted(per))
             per_vals = np.array([per[q] for q in per_ids])
             bs_mean = []
@@ -293,8 +295,26 @@ def score(src):
                               mean_sim_same=rd(sm[ym].mean()), mean_sim_different=rd(sm[~ym].mean()))
         res["measures"][f"{num[key]} {key}"] = out
         P.log(src, key, json.dumps(out))
+    # paired differences of the mean per-problem AUC (same problems, same bootstrap resamples)
+    res["paired_differences"] = {}
+    for label in ("strict", "loose"):
+        for a, b in (("tuned|anon_stripped", "base|anon_stripped"), ("tuned|anon_stripped", "tfidf|anon_stripped"),
+                     ("tuned|anon_stripped", "tuned|anon")):
+            pa, pb = PERP[(a, label)], PERP[(b, label)]
+            qs = sorted(set(pa) & set(pb))
+            dv = np.array([pa[q] - pb[q] for q in qs])
+            pos = {q: k for k, q in enumerate(qs)}
+            bs = []
+            for bidx in boots:
+                take = [pos[q] for q in bidx if q in pos]
+                if take:
+                    bs.append(dv[take].mean())
+            res["paired_differences"][f"{label}: {num[a]} minus {num[b]}"] = dict(
+                mean_difference=rd(dv.mean()), ci95=[rd(np.quantile(bs, .025)), rd(np.quantile(bs, .975))],
+                problems=len(qs), problems_positive=int((dv > 0).sum()))
     res["note"] = ("Within-problem pairs only. strict: identical paradigm+technique sets vs no shared paradigm and no "
-                   "shared technique; loose: identical vs not identical. Problem bootstrap of the mean per-problem AUC.")
+                   "shared technique; loose: identical vs not identical. Problem bootstrap of the mean per-problem AUC; "
+                   "paired differences use the same problems and resamples for both measures.")
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{src}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
 

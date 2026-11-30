@@ -41,9 +41,28 @@
    0.1567
   ],
   "signflip_p": 0.0161,
+  "signflip_p_exact": 0.01562,
   "problems_accepted_higher": 11,
+  "problems_accepted_lower": 2,
+  "problems_exact_zero": 0,
   "problems": 13,
-  "participants_per_problem_median": 11
+  "per_problem_differences_sorted": [
+   -0.002948,
+   -0.002254,
+   0.004448,
+   0.028091,
+   0.043815,
+   0.069661,
+   0.070239,
+   0.121607,
+   0.139305,
+   0.15666,
+   0.18235,
+   0.193386,
+   0.194834
+  ],
+  "participants_per_problem_median": 11,
+  "holm_p_exact": 0.0781
  },
  "B_last_rejected_vs_accepted": {
   "median_last_rejected": 0.8059,
@@ -54,9 +73,28 @@
    0.1136
   ],
   "signflip_p": 0.0155,
+  "signflip_p_exact": 0.01562,
   "problems_accepted_higher": 10,
+  "problems_accepted_lower": 3,
+  "problems_exact_zero": 0,
   "problems": 13,
-  "participants_per_problem_median": 11
+  "per_problem_differences_sorted": [
+   -0.012186,
+   -0.005027,
+   -0.000485,
+   0.030038,
+   0.032346,
+   0.04227,
+   0.076964,
+   0.079553,
+   0.081296,
+   0.113605,
+   0.127567,
+   0.182278,
+   0.235804
+  ],
+  "participants_per_problem_median": 11,
+  "holm_p_exact": 0.0781
  },
  "B_rejected_oracle_correct_share": 0.139,
  "C_first_answer_vs_answer_in_hand": {
@@ -68,9 +106,28 @@
    0.1713
   ],
   "signflip_p": 0.0151,
+  "signflip_p_exact": 0.01562,
   "problems_answer_in_hand_higher": 13,
+  "problems_answer_in_hand_lower": 0,
+  "problems_exact_zero": 0,
   "problems": 13,
-  "participants_per_problem_median": 12
+  "per_problem_differences_sorted": [
+   0.046256,
+   0.059319,
+   0.078728,
+   0.087214,
+   0.089111,
+   0.089523,
+   0.105509,
+   0.110458,
+   0.148928,
+   0.17126,
+   0.229552,
+   0.230866,
+   0.355906
+  ],
+  "participants_per_problem_median": 12,
+  "holm_p_exact": 0.0781
  },
  "C_units_first_equals_last": 40,
  "C_units": 173,
@@ -89,9 +146,26 @@
    0.1232
   ],
   "signflip_p": 0.0309,
+  "signflip_p_exact": 0.03125,
   "problems_correct_higher": 9,
+  "problems_correct_lower": 2,
+  "problems_exact_zero": 0,
   "problems": 11,
-  "participants_per_problem_median": 6
+  "per_problem_differences_sorted": [
+   -0.010505,
+   -0.000366,
+   0.002155,
+   0.002832,
+   0.043293,
+   0.047142,
+   0.055587,
+   0.090722,
+   0.123205,
+   0.15848,
+   0.229616
+  ],
+  "participants_per_problem_median": 6,
+  "holm_p_exact": 0.0781
  },
  "D_correct_answers_vs_accepted": {
   "median_correct_answer": 0.8619,
@@ -102,9 +176,28 @@
    0.0
   ],
   "signflip_p": 1.0,
+  "signflip_p_exact": 1.0,
   "problems_accepted_higher": 4,
+  "problems_accepted_lower": 2,
+  "problems_exact_zero": 7,
   "problems": 13,
-  "participants_per_problem_median": 7
+  "per_problem_differences_sorted": [
+   -0.001256,
+   -1.1e-05,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   6e-06,
+   7e-06,
+   0.004231,
+   0.027095
+  ],
+  "participants_per_problem_median": 7,
+  "holm_p_exact": 1.0
  },
  "E_answer_in_hand_to_own_submission": {
   "units": 173,
@@ -123,13 +216,142 @@
    0.0001
   ],
   "signflip_p": 1.0,
+  "signflip_p_exact": 1.0,
   "problems_accepted_higher": 4,
+  "problems_accepted_lower": 4,
+  "problems_exact_zero": 5,
   "problems": 13,
+  "per_problem_differences_sorted": [
+   -0.001195,
+   -0.000729,
+   -0.000649,
+   -1e-06,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.000116,
+   0.000159,
+   0.001525,
+   0.002869
+  ],
   "participants_per_problem_median": 11
  },
  "E_edited_answer_vs_accepted": {
   "problems": 2,
   "note": "too few problems"
+ },
+ "E_token_level": {
+  "units": 173,
+  "token_identical": 142,
+  "token_identical_share": 0.821,
+  "ratio_median": 1.0,
+  "share_ratio_ge_095": 0.867,
+  "share_ratio_ge_080": 0.908,
+  "cos_ge_098_and_ratio_ge_095": 149,
+  "cos_ge_098": 150
+ },
+ "A_fixed_cohort_ge3": {
+  "units": 144,
+  "curve": {
+   "1": {
+    "problems": 13,
+    "median": 0.7713
+   },
+   "2": {
+    "problems": 13,
+    "median": 0.8142
+   },
+   "3": {
+    "problems": 13,
+    "median": 0.7949
+   }
+  },
+  "first_vs_attempt_K": {
+   "median_attempt1": 0.7713,
+   "median_attempt3": 0.7949,
+   "median_attempt3_minus_attempt1": 0.009,
+   "ci95": [
+    -0.0428,
+    0.0326
+   ],
+   "signflip_p": 1.0,
+   "signflip_p_exact": 1.0,
+   "problems_attempt3_higher": 7,
+   "problems_attempt3_lower": 6,
+   "problems_exact_zero": 0,
+   "problems": 13,
+   "per_problem_differences_sorted": [
+    -0.121489,
+    -0.052278,
+    -0.047562,
+    -0.042813,
+    -0.017374,
+    -0.011532,
+    0.008966,
+    0.010911,
+    0.029859,
+    0.032556,
+    0.036802,
+    0.090718,
+    0.117259
+   ],
+   "participants_per_problem_median": 13
+  }
+ },
+ "A_fixed_cohort_ge5": {
+  "units": 89,
+  "curve": {
+   "1": {
+    "problems": 10,
+    "median": 0.7727
+   },
+   "2": {
+    "problems": 10,
+    "median": 0.7932
+   },
+   "3": {
+    "problems": 10,
+    "median": 0.7823
+   },
+   "4": {
+    "problems": 10,
+    "median": 0.7772
+   },
+   "5": {
+    "problems": 10,
+    "median": 0.7874
+   }
+  },
+  "first_vs_attempt_K": {
+   "median_attempt1": 0.7727,
+   "median_attempt5": 0.7874,
+   "median_attempt5_minus_attempt1": 0.001,
+   "ci95": [
+    -0.0377,
+    0.0366
+   ],
+   "signflip_p": 0.8608,
+   "signflip_p_exact": 0.86328,
+   "problems_attempt5_higher": 6,
+   "problems_attempt5_lower": 4,
+   "problems_exact_zero": 0,
+   "problems": 10,
+   "per_problem_differences_sorted": [
+    -0.121126,
+    -0.069447,
+    -0.034912,
+    -0.005884,
+    0.000188,
+    0.001768,
+    0.003183,
+    0.012896,
+    0.070019,
+    0.647084
+   ],
+   "participants_per_problem_median": 8.0
+  }
  },
  "note": "Measure #1; per problem, mean same-language pairwise cosine over one program per participant; paired over problems with the same participants on both sides (>= 3 per problem). Oracle = frozen oracle v2 of the companion study (scores of logged answers after failures and of all submissions)."
 }

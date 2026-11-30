@@ -130,5 +130,61 @@
    }
   }
  },
- "note": "Within-problem pairs only. strict: identical paradigm+technique sets vs no shared paradigm and no shared technique; loose: identical vs not identical. Problem bootstrap of the mean per-problem AUC."
+ "paired_differences": {
+  "strict: #1 minus #5": {
+   "mean_difference": 0.0759,
+   "ci95": [
+    0.062,
+    0.0898
+   ],
+   "problems": 524,
+   "problems_positive": 365
+  },
+  "strict: #1 minus #14": {
+   "mean_difference": 0.0244,
+   "ci95": [
+    0.0117,
+    0.0372
+   ],
+   "problems": 524,
+   "problems_positive": 300
+  },
+  "strict: #1 minus #3": {
+   "mean_difference": 0.0112,
+   "ci95": [
+    0.006,
+    0.016
+   ],
+   "problems": 524,
+   "problems_positive": 311
+  },
+  "loose: #1 minus #5": {
+   "mean_difference": 0.0454,
+   "ci95": [
+    0.0371,
+    0.0537
+   ],
+   "problems": 859,
+   "problems_positive": 552
+  },
+  "loose: #1 minus #14": {
+   "mean_difference": 0.0101,
+   "ci95": [
+    0.0028,
+    0.0173
+   ],
+   "problems": 859,
+   "problems_positive": 454
+  },
+  "loose: #1 minus #3": {
+   "mean_difference": 0.01,
+   "ci95": [
+    0.0071,
+    0.0128
+   ],
+   "problems": 859,
+   "problems_positive": 495
+  }
+ },
+ "note": "Within-problem pairs only. strict: identical paradigm+technique sets vs no shared paradigm and no shared technique; loose: identical vs not identical. Problem bootstrap of the mean per-problem AUC; paired differences use the same problems and resamples for both measures."
 }

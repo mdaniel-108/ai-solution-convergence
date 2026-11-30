@@ -136,9 +136,73 @@ def fig4():
     save(fig, "fig4_mechanism")
 
 
+def fig5():
+    """Validation on four tasks: author-controlled (validation pool, second pool), algorithm (DivAlgo, AOJ sample)."""
+    m = json.loads((O / "revision/measure.json").read_text(encoding="utf-8"))
+    dv = json.loads((O / "algorithm_discrimination/divalgo.json").read_text(encoding="utf-8"))["measures"]
+    cn = json.loads((O / "algorithm_discrimination/codenet.json").read_text(encoding="utf-8"))["measures"]
+    tasks = ["Validation pool\n(author-controlled)", "Second test pool\n(author-controlled)",
+             "DivAlgo\n(algorithm, 524 problems)", "AOJ sample\n(algorithm, 8 problems)"]
+    vals = {}
+    for name, key, alg in (("Fine-tuned (#1)", "tuned|anon_stripped", "#1 tuned|anon_stripped"),
+                           ("Base (#5)", "base|anon_stripped", "#5 base|anon_stripped")):
+        v = [(m["validation_pool"][key]["auc"], m["validation_pool"][key]["auc_ci95"]),
+             (m["fresh_pool"][key]["auc"], m["fresh_pool"][key]["auc_ci95"])]
+        for d in (dv, cn):
+            s = d[alg]["strict"]
+            v.append((s["mean_per_problem_auc"], s["mean_per_problem_auc_ci95"]))
+        vals[name] = v
+    fig, ax = plt.subplots(figsize=(W2, 2.3))
+    for j, (name, col) in enumerate((("Fine-tuned (#1)", VAL), ("Base (#5)", OTHER))):
+        for i, (a, (lo, hi)) in enumerate(vals[name]):
+            x = i + (j - 0.5) * 0.28
+            ax.bar(x, a, width=0.26, color=col, label=name if i == 0 else None)
+            ax.plot([x, x], [lo, hi], color="black", lw=0.8)
+    ax.axhline(0.5, color="black", lw=0.6, ls=":")
+    ax.set_xticks(range(4), tasks)
+    ax.set_ylim(0.4, 1.0)
+    ax.set_ylabel("AUC")
+    ax.legend(loc="upper right", frameon=False)
+    save(fig, "fig5_validation_tasks")
+
+
+def fig6():
+    """Process contrasts (forest plot) and similarity by attempt number."""
+    d = json.loads((O / "mechanism_paths/summary.json").read_text(encoding="utf-8"))
+    rows_ = [("First AI code answer → answer in hand", "C_first_answer_vs_answer_in_hand"),
+             ("Incorrect → correct AI answer", "D_incorrect_vs_correct_answers"),
+             ("Correct AI answer → accepted submission", "D_correct_answers_vs_accepted"),
+             ("First rejected → accepted submission", "A_first_rejected_vs_accepted"),
+             ("Last rejected → accepted submission", "B_last_rejected_vs_accepted")]
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(W2, 2.4), gridspec_kw=dict(width_ratios=[1.6, 1]))
+    for i, (lab, key) in enumerate(rows_):
+        r = d[key]
+        med = next(v for k, v in r.items() if k.startswith("median_") and "_minus_" in k)
+        lo, hi = r["ci95"]
+        y = len(rows_) - 1 - i
+        a1.plot([lo, hi], [y, y], color=VAL, lw=1.2)
+        a1.scatter(med, y, color=VAL, s=16, zorder=3)
+    a1.axvline(0, color="black", lw=0.6, ls=":")
+    a1.set_yticks(range(len(rows_)), [r[0] for r in rows_][::-1])
+    a1.set_xlabel("Median per-problem difference in similarity (95% CI)")
+    for label, curve, col, mk in (("all participants with ≥k attempts", d["A_attempt_curve"], OTHER, "o"),
+                                  ("fixed cohort (≥5 attempts)", d["A_fixed_cohort_ge5"]["curve"], VAL, "s")):
+        ks = sorted(curve, key=int)
+        a2.plot([int(k) for k in ks], [curve[k]["median"] for k in ks], marker=mk, color=col, ms=3.5, lw=1, label=label)
+    a2.set_xlabel("Submission attempt")
+    a2.set_ylabel("Median similarity over problems")
+    a2.set_xticks(range(1, 6))
+    a2.set_ylim(0.70, 0.88)
+    a2.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), frameon=False)
+    fig.tight_layout()
+    save(fig, "fig6_process")
+
+
 if __name__ == "__main__":
     fig1()
     fig2()
     fig3()
     fig4()
+    fig5()
+    fig6()
     print("figures written to", FIG)
