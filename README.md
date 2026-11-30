@@ -1,8 +1,8 @@
 # Solution convergence under AI assistance
 
 Analysis code, pseudonymised code-free data, aggregate results and figures for the manuscript
-*Convergence Where AI Is Used, Not Across the Platform: Validated Measurement of Solution Similarity in a Logged
-AI-Permitted Session and on an Online Judge* (University of Aizu, Japan).
+*Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence*
+(University of Aizu, Japan).
 
 The study asks whether accepted programming solutions become more alike when programmers use AI assistants. It
 (1) validates 15 code-similarity measures on whether they track the solution rather than the author,
