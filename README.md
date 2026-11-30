@@ -36,7 +36,7 @@ reduced to what `main` reaches; cosine similarity over same-language pairs.
 |---|---|---|---|
 | RQ1 | Do similarity measures track the solution rather than the author? | On the author-controlled task (same problem, other author vs. same author, other problem), standard measures reach AUC 0.515–0.625 (Dolos 0.515). The fine-tuned measure on template-stripped code reaches AUC 0.961 (95% CI 0.936–0.976; users × problems cluster bootstrap) and MAP@R 0.653 on held-out problems and users, and AUC 0.958 (0.886–0.990) on a second test pool not used for any earlier decision. Within a problem, it separates different algorithms moderately: AUC 0.681 on DivAlgo labels (524 problems) and 0.800 on 8 language-model-coded AOJ problems, against about 0.60 for the base model; the paired advantage over stripped token TF-IDF is +0.024 on DivAlgo and +0.102 on the AOJ sample. | `results/finetune/centred_validation.json`, `results/finetune/tfidf_validation.json`, `results/ast_dolos/summary.json`, `results/revision/measure.json`, `results/algorithm_discrimination/` |
 | RQ2 | Are AI-assisted solutions more alike than pre-AI solutions? | PCK 2026 median similarity 0.864 vs 0.766 for pre-AI CodeNet solutions to PCK-origin problems (gap +0.098, 95% CI +0.072 to +0.133; length-adjusted +0.112, +0.081 to +0.143); higher on all 15 measures, within C/C++ (+0.099) and C++ (+0.105), and against length-matched AOJ problems. Cut to the first 510-token window, the unadjusted gap is +0.044 (CI includes zero) and the length-adjusted gap +0.098. | `results/field_validated/summary.json`, `results/revision/summary.json`, `results/revision/measure.json` |
-| RQ3 | Are AOJ solutions to the same problems more alike after ChatGPT? | The median within-problem change of public C/C++ solutions is close to zero. Challenge problems: +0.001 (95% CI −0.004 to +0.005, p = 0.76, 348 problems). Course problems: +0.001 (−0.003 to +0.006, p = 0.50, 241 problems). Unchanged under population-shift, length, duplicate and threshold adjustments, with an after window of equal length (to December 2025), and across 168 validated specifications; the per-problem changes are symmetric, with the spread of pre-AI fake cuts. | `results/aoj_same_problem/`, `results/revision/summary.json` |
+| RQ3 | Are AOJ solutions to the same problems more alike after ChatGPT? | The median within-problem change of public C/C++ solutions is close to zero. Challenge problems: +0.001 (95% CI −0.004 to +0.005, p = 0.76, 348 problems). Course problems: +0.001 (−0.003 to +0.006, p = 0.50, 241 problems). Unchanged under population-shift, length, duplicate and threshold adjustments, with an after window of equal length (to December 2025), and across 168 validated specifications; the per-problem changes are symmetric, with the spread of pre-AI fake cuts. By year against 2021, the challenge change is +0.001 (2020) and −0.005 (2022) before the cut and between −0.016 (2024, the only interval excluding zero) and +0.006 (2023) after it; every course interval includes zero. | `results/aoj_same_problem/`, `results/revision/summary.json` |
 | RQ4 | Where in the session does the similarity arise? | Paired over the 13 problems with the same participants: first AI code answer → last answer before acceptance +0.106 (13/13 problems); oracle-incorrect → correct answers +0.047 (9/11); rejected → accepted submissions +0.070 (first) and +0.077 (last); no rise with attempt number. 82% of accepted submissions are token-identical to the last AI code answer (comments removed). Exact sign-flip p = 0.016–0.031 per contrast (Holm 0.078 over the five); a fixed cohort shows no rise over attempts. Same-provider pairs are not more alike than different-provider pairs (−0.007, 95% CI −0.028 to +0.021). | `results/mechanism_paths/summary.json`, `results/field_validated/summary.json`, `results/revision/summary.json` |
 
 Pre-AI fake cuts (2014, 2016, 2018) on the same challenge problems show no rise in similarity
@@ -53,8 +53,9 @@ ordered by effect; the primary specification is circled.
 
 ![Specification curve](figures/fig2_specification_curve.png)
 
-**Fig. 3.** Per-problem change in similarity: pre-AI fake cuts on the same challenge problems and the real cut at the
-release of ChatGPT (AOJ challenge and course problems). The dashed line marks the field gap for scale.
+**Fig. 3.** (a) Median per-problem change in similarity by year against 2021, the last full year before the release of
+ChatGPT, with 95% problem-bootstrap intervals (AOJ challenge and course problems). (b) Per-problem change at pre-AI fake
+cuts on the same challenge problems and at the real cut; the dashed line marks the field gap for scale.
 
 ![Same-problem timeline](figures/fig3_same_problem_timeline.png)
 
@@ -96,7 +97,7 @@ results for both AOJ studies, and the RQ4 mechanism and provider results, and co
 
 The additional checks on the same tables (bootstrap intervals and Freedman–Lane test for the field gap, within-language
 gaps, a participant × problem bootstrap, length-matched AOJ problems, the distribution of per-problem AOJ changes, the
-equal-duration window, and provider intervals) are recomputed, also with the standard library only, by
+equal-duration window, the change by year, and provider intervals) are recomputed, also with the standard library only, by
 
 ```
 python code/revision_checks.py data results

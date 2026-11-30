@@ -2,8 +2,8 @@
 
 Fig. 1  Validation AUC vs field gap (PCK 2026 minus pre-AI CodeNet) for the 15 measures.
 Fig. 2  Specification curve of the AOJ challenge study (validated and unvalidated measures).
-Fig. 3  Per-problem change in similarity: CodeNet placebo cuts (same challenge problems) and AOJ
-        before/after (challenge, course), with the field gap for scale.
+Fig. 3  (a) AOJ change by year against 2021 (challenge, course); (b) per-problem change in similarity:
+        CodeNet placebo cuts (same challenge problems) and AOJ before/after, with the field gap for scale.
 Fig. 4  Mechanism: AI answers in hand vs the same participants' accepted submissions, per problem.
 
   python -I code/figures.py
@@ -100,7 +100,39 @@ def fig3():
         groups.append([float(x["delta"]) for x in rows(O / f"aoj_same_problem/{s}/per_problem_primary.csv")])
         labels.append(lab)
     field = json.loads((O / "field_validated/summary.json").read_text(encoding="utf-8"))["c1_grid"][0]["diff"]
-    fig, ax = plt.subplots(figsize=(W2, 2.4))
+    rev = json.loads((O / "revision/summary.json").read_text(encoding="utf-8"))
+    fig, (ay, ax) = plt.subplots(2, 1, figsize=(W2, 4.9), gridspec_kw=dict(height_ratios=[1, 1.05], hspace=0.55))
+    # (a) change by year relative to 2021, median over problems with 95% problem-bootstrap intervals
+    years = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+    for j, (s, col, mk, lab) in enumerate((("aoj_challenge", VAL, "o", "challenge"), ("aoj_course", OTHER, "s", "course"))):
+        b = rev[s]["yearly"]["bins"]
+        xs, ys, los, his, ns = [], [], [], [], []
+        for i, y in enumerate(years):
+            x = i + (j - 0.5) * 0.22
+            if y == rev[s]["yearly"]["reference"]:
+                xs.append(x); ys.append(0.0); los.append(0.0); his.append(0.0); ns.append(None)
+                continue
+            if b[y]["median"] is None:
+                continue
+            lo, hi = b[y]["ci95"] or (b[y]["median"], b[y]["median"])
+            xs.append(x); ys.append(b[y]["median"]); los.append(lo); his.append(hi); ns.append(b[y]["problems"])
+        ay.plot(xs, ys, color=col, lw=0.8, alpha=0.6)
+        for x, yv, lo, hi, n in zip(xs, ys, los, his, ns):
+            ay.plot([x, x], [lo, hi], color=col, lw=1)
+            ay.scatter(x, yv, color=col, marker=mk, s=14, zorder=3, facecolor="white" if n is None else col)
+            if n is not None:
+                ay.text(x, (0.040 if j == 0 else 0.032), f"{n}", ha="center", fontsize=5.5, color=col)
+        ay.scatter([], [], color=col, marker=mk, s=12, label=f"AOJ {lab}")
+    ay.axhline(0, color="black", lw=0.6)
+    ay.axvline(2.5, color=ACCENT, lw=1, ls="--")
+    ay.text(2.55, -0.034, "ChatGPT\n30 Nov 2022", color=ACCENT, fontsize=6.5, va="bottom")
+    ay.set_xticks(range(len(years)), ["2020", "2021\n(reference)", "2022\n(to 30 Nov)", "2023\n(from 1 Dec 2022)",
+                                       "2024", "2025", "2026\n(to Nov)"], fontsize=6.5)
+    ay.set_ylim(-0.036, 0.046)
+    ay.set_ylabel("Median Δ similarity\nvs. 2021")
+    ay.legend(loc="lower left", frameon=False, ncol=2, fontsize=6.5)
+    ay.set_title("(a) Change by year (problems per point above)", fontsize=7.5, loc="left")
+    ax.set_title("(b) Per-problem change at the cut", fontsize=7.5, loc="left")
     cols = [OTHER] * 3 + [VAL, VAL]
     bp = ax.boxplot(groups, widths=0.5, patch_artist=True, showfliers=False, medianprops=dict(color="black", lw=1))
     for b, c in zip(bp["boxes"], cols):

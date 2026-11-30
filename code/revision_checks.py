@@ -120,7 +120,46 @@ def aoj(res, data, which):
             d3.append(st.mean(acc[(p, "after")]) - st.mean(acc[(p, "before")]))
     out["after_window_to_2025"] = dict(problems=len(d3), median=rd(st.median(d3)), ci95=boot_median(d3),
                                        signflip_p=rd(signflip(d3), 3))
+    out["yearly"] = yearly(sol, data, which)
     return out, per, sol
+
+
+YEAR_BINS = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+YEAR_REF = "2021"
+YEAR_MIN = 5
+
+
+def year_bin(r):
+    """Calendar-year bin; the post-cut weeks of December 2022 join 2023, so no bin spans the cut."""
+    y = r["year"]
+    if y == "2022" and r["side"] == "after":
+        return "2023"
+    return y if y in YEAR_BINS else None
+
+
+def yearly(sol, data, which):
+    """(g) Change by year: per problem, mean similarity of same-year pairs minus that of the reference year
+    (2021, the last full year before the cut); median over problems with at least YEAR_MIN solutions in both bins,
+    problem-bootstrap 95% CI. Pairs exist only within a side, so no pair crosses the cut."""
+    yb = {k: year_bin(r) for k, r in sol.items()}
+    n = collections.Counter((p, yb[(p, s)]) for (p, s) in sol if yb[(p, s)])
+    acc = collections.defaultdict(list)
+    with gzip.open(data / f"aoj_{which}_pairs.csv.gz", "rt", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            p = r["problem"]
+            a, b = yb.get((p, r["solution_a"])), yb.get((p, r["solution_b"]))
+            if a and a == b:
+                acc[(p, a)].append(float(r["similarity"]))
+    probs = sorted({p for p, _ in acc})
+    out = dict(reference=YEAR_REF, min_solutions=YEAR_MIN, bins={})
+    for y in YEAR_BINS:
+        if y == YEAR_REF:
+            continue
+        d = [st.mean(acc[(p, y)]) - st.mean(acc[(p, YEAR_REF)]) for p in probs
+             if n[(p, y)] >= YEAR_MIN and n[(p, YEAR_REF)] >= YEAR_MIN and acc.get((p, y)) and acc.get((p, YEAR_REF))]
+        out["bins"][y] = dict(problems=len(d), median=rd(st.median(d)) if d else None,
+                              ci95=boot_median(d) if len(d) >= 5 else None)
+    return out
 
 
 # ------------------------------------------------------------------ field tables
