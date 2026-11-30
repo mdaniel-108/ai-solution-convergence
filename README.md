@@ -36,8 +36,8 @@ reduced to what `main` reaches; cosine similarity over same-language pairs.
 |---|---|---|---|
 | RQ1 | Do similarity measures track the solution rather than the author? | On the author-controlled task (same problem, other author vs. same author, other problem), standard measures reach AUC 0.515–0.625 (Dolos 0.515). The fine-tuned measure on template-stripped code reaches AUC 0.961 (95% CI 0.936–0.976; users × problems cluster bootstrap) and MAP@R 0.653 on held-out problems and users, and AUC 0.958 (0.886–0.990) on a second test pool not used for any earlier decision. Within a problem, it separates different algorithms moderately: AUC 0.681 on DivAlgo labels (524 problems) and 0.800 on 8 language-model-coded AOJ problems, against about 0.60 for the base model; the paired advantage over stripped token TF-IDF is +0.024 on DivAlgo and +0.102 on the AOJ sample. | `results/finetune/centred_validation.json`, `results/finetune/tfidf_validation.json`, `results/ast_dolos/summary.json`, `results/revision/measure.json`, `results/algorithm_discrimination/` |
 | RQ2 | Are AI-assisted solutions more alike than pre-AI solutions? | PCK 2026 median similarity 0.864 vs 0.766 for pre-AI CodeNet solutions to PCK-origin problems (gap +0.098, 95% CI +0.072 to +0.133; length-adjusted +0.112, +0.081 to +0.143); higher on all 15 measures, within C/C++ (+0.099) and C++ (+0.105), and against length-matched AOJ problems. Cut to the first 510-token window, the unadjusted gap is +0.044 (CI includes zero) and the length-adjusted gap +0.098. | `results/field_validated/summary.json`, `results/revision/summary.json`, `results/revision/measure.json` |
-| RQ3 | Are AOJ solutions to the same problems more alike after ChatGPT? | The median within-problem change of public C/C++ solutions is close to zero. Challenge problems: +0.001 (95% CI −0.004 to +0.005, p = 0.76, 348 problems). Course problems: +0.001 (−0.003 to +0.006, p = 0.50, 241 problems). Unchanged under population-shift, length, duplicate and threshold adjustments, with an after window of equal length (to December 2025), and across 168 validated specifications; the per-problem changes are symmetric, with the spread of pre-AI fake cuts. By year against 2021, the challenge change is +0.001 (2020) and −0.005 (2022) before the cut and between −0.016 (2024, the only interval excluding zero) and +0.006 (2023) after it; every course interval includes zero. | `results/aoj_same_problem/`, `results/revision/summary.json` |
-| RQ4 | Where in the session does the similarity arise? | Paired over the 13 problems with the same participants: first AI code answer → last answer before acceptance +0.106 (13/13 problems); oracle-incorrect → correct answers +0.047 (9/11); rejected → accepted submissions +0.070 (first) and +0.077 (last); no rise with attempt number. 82% of accepted submissions are token-identical to the last AI code answer (comments removed). Exact sign-flip p = 0.016–0.031 per contrast (Holm 0.078 over the five); a fixed cohort shows no rise over attempts. Same-provider pairs are not more alike than different-provider pairs (−0.007, 95% CI −0.028 to +0.021). | `results/mechanism_paths/summary.json`, `results/field_validated/summary.json`, `results/revision/summary.json` |
+| RQ3 | Are AOJ solutions to the same problems more alike after ChatGPT? | The median within-problem change of public C/C++ solutions is close to zero. Challenge problems: +0.001 (95% CI −0.004 to +0.005, p = 0.76, 348 problems). Course problems: +0.001 (−0.003 to +0.006, p = 0.50, 241 problems). Unchanged under population-shift, length, duplicate and threshold adjustments, with an after window of equal length (36 months, to 29 November 2025: challenge −0.001, p = 0.83; course −0.003, p = 0.45), and across 168 validated specifications; the per-problem changes are symmetric, with the spread of pre-AI fake cuts. By year against 2021, the challenge change is +0.001 (2020) and −0.005 (2022) before the cut and between −0.016 (2024, the only interval excluding zero) and +0.006 (2023) after it; every course interval includes zero. | `results/aoj_same_problem/`, `results/revision/summary.json` |
+| RQ4 | Where in the session does the similarity arise? | Paired over the 13 problems with the same participants: first AI code answer → last answer before acceptance +0.106 (13/13 problems); oracle-incorrect → correct answers +0.047 (9/11); rejected → accepted submissions +0.070 (first) and +0.077 (last); no rise with attempt number. Of the 173 participant–problem units with a preceding AI code answer, 82.1% of first accepted submissions are token-identical to it (comments removed). Exact sign-flip test of the median: p = 0.016–0.031 per contrast (Holm 0.078 over the five, the smallest value this test can reach); sensitivity analysis with the mean difference: Holm 0.001–0.020 for the four positive contrasts; a fixed cohort shows no rise over attempts. Same-provider pairs are not more alike than different-provider pairs (−0.007, 95% CI −0.028 to +0.021). | `results/mechanism_paths/summary.json`, `results/mechanism_paths/sensitivity.json`, `results/field_validated/summary.json`, `results/revision/summary.json` |
 
 Pre-AI fake cuts (2014, 2016, 2018) on the same challenge problems show no rise in similarity
 (`results/codenet_checks/summary.json`).
@@ -74,13 +74,22 @@ and a fixed cohort).
 
 ![Process](figures/fig6_process.png)
 
+**Fig. 7.** Field gap (PCK 2026 minus pre-AI CodeNet) under alternative comparisons, with 95% bootstrap intervals.
+
+![Field robustness](figures/fig7_field_robustness.png)
+
+**Fig. 8.** Correspondence of the 217 first accepted PCK 2026 submissions with the last AI code answer received before
+them.
+
+![Token correspondence](figures/fig8_token_correspondence.png)
+
 ## Data
 
 All tables use the primary measure. Similarities are rounded to six decimals.
 
 | File | Rows | Columns |
 |---|---|---|
-| `aoj_challenge_solutions.csv`, `aoj_course_solutions.csv` | one per analysed AOJ solution | `problem` (public AOJ ID), `side` (before / after), `solution` (random ID within the problem), `lang` (c / cpp), `tokens` (anonymised view), `prior_solved` (the solver's earlier first accepted solutions on AOJ), `returning` (solver active before the cut), `year` |
+| `aoj_challenge_solutions.csv`, `aoj_course_solutions.csv` | one per analysed AOJ solution | `problem` (public AOJ ID), `side` (before / after), `solution` (random ID within the problem), `lang` (c / cpp), `tokens` (anonymised view), `prior_solved` (the solver's earlier first accepted solutions on AOJ), `returning` (solver active before the cut), `year`, `after_36m` (1 if before the cut or submitted before 30 November 2025, i.e. within an after window as long as the before window) |
 | `aoj_challenge_pairs.csv.gz`, `aoj_course_pairs.csv.gz` | one per same-language pair within a problem and side | `problem`, `side`, `solution_a`, `solution_b`, `similarity` |
 | `field_items.csv` | one per solution or answer | `item` (random ID), `group` (`PCK2026_submission_C1` and `CodeNet` for RQ2; `PCK2026_submission` and `PCK2026_answer` for RQ4), `problem` (P01–P13 for PCK 2026, public AOJ ID for CodeNet), `participant` (random ID, PCK 2026 only), `lang`, `tokens`, `provider`, `model_alias` (random code; the participant's dominant provider and alias on the problem) |
 | `field_pairs.csv.gz` | one per same-language pair within a group and problem | `item_a`, `item_b`, `similarity` |
@@ -97,7 +106,7 @@ results for both AOJ studies, and the RQ4 mechanism and provider results, and co
 
 The additional checks on the same tables (bootstrap intervals and Freedman–Lane test for the field gap, within-language
 gaps, a participant × problem bootstrap, length-matched AOJ problems, the distribution of per-problem AOJ changes, the
-equal-duration window, the change by year, and provider intervals) are recomputed, also with the standard library only, by
+36-month after window, the change by year, and provider intervals) are recomputed, also with the standard library only, by
 
 ```
 python code/revision_checks.py data results
@@ -126,6 +135,8 @@ through the AOJ API. Paths are set with environment variables (`SC_*`); see the 
 | Measurement checks: truncation, cluster-bootstrap intervals, second test pool, first-window field gap | `revision_measure.py` | `revision/measure.json` |
 | Algorithm discrimination within a problem (DivAlgo human pools, CC BY 4.0; and a coded AOJ sample) | `algo_discrimination.py` | `algorithm_discrimination/` |
 | Additional checks on the code-free tables | `revision_checks.py` | `revision/summary.json` |
+| Flag for the 36-month after window (added to `data/`) | `equal_window.py` | (`data/`) |
+| Sensitivity tests of the process contrasts (mean sign-flip, sign test) | `process_sensitivity.py` | `mechanism_paths/sensitivity.json` |
 | Where the session's similarity arises (process contrasts and submission trajectories) | `mechanism_paths.py` | `mechanism_paths/` |
 | Code-free tables in `data/` | `export_release.py` | (`data/`) |
 | Figures | `figures.py` | (`figures/`) |
