@@ -25,7 +25,7 @@ incorrect answers, rejected and accepted submissions) the similarity arises.
 | [`data/`](data/) | Pseudonymised, code-free similarity tables for the primary measure (see [Data](#data)) |
 | [`results/`](results/) | Aggregate outputs (JSON and per-problem CSV) of every analysis |
 | [`figures/`](figures/) | The manuscript figures (PDF, with PNG copies for viewing) |
-| [`supplement/`](supplement/) | The supplementary material (PDF): AOJ analysis plan and deviations, samples and exclusions, complete specification results, pipeline test on pre-AI data, codebook of the algorithm labels, AOJ data description; its tables are generated from `results/` |
+| [`supplement/`](supplement/) | The supplementary material (PDF): AOJ analysis plan and deviations, samples and exclusions, complete specification results, pipeline test on pre-AI data, codebook of the algorithm labels, AOJ data description; its tables (`code/supplement_tables.py`) and figures (`code/supplement_figures.py`) are generated from `results/` |
 | [`reproduce/`](reproduce/) | A standard-library script that recomputes the main results from `data/` and checks them against `results/` |
 
 ## Research questions and main results
@@ -165,7 +165,7 @@ through the AOJ API. Paths are set with environment variables (`SC_*`); see the 
 | Where the session's similarity arises (process contrasts and submission trajectories) | `mechanism_paths.py` | `mechanism_paths/` |
 | Code-free tables in `data/` | `export_release.py` | (`data/`) |
 | Figures | `figures.py`, `schematics.py` (method diagrams) | (`figures/`) |
-| Tables of the supplementary material | `supplement_tables.py` | (`supplement/tables/`) |
+| Tables and figures of the supplementary material | `supplement_tables.py`, `supplement_figures.py` | (`supplement/tables/`, `supplement/figures/`) |
 
 No submitted program was executed by this pipeline: programs were parsed, and in `compiled.py` only compiled. The
 correctness of session programs in `mechanism_paths.py` comes from existing scores of a frozen test oracle (not
