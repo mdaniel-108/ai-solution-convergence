@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Challenge} & \multicolumn{2}{c}{Course} & \multicolumn{2}{c}{Pipeline test (pre-AI)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Before & After & Before & After & Early & Late \\
+\midrule
+Public C/C++ solvers available & 35,724 & 22,271 & 217,629 & 186,681 & -- & -- \\
+Drawn (up to 25 per side and problem) & 9,267 & 9,227 & 6,125 & 6,121 & -- & -- \\
+Excluded: no \texttt{main} found & 14 & 23 & 20 & 38 & 12 & 5 \\
+Excluded: fewer than 20 tokens & 481 & 604 & 188 & 184 & 122 & 114 \\
+\midrule
+Problems in the set & \multicolumn{2}{c}{376} & \multicolumn{2}{c}{245} & \multicolumn{2}{c}{134} \\
+Problems dropped ($n<15$ per side) & \multicolumn{2}{c}{28} & \multicolumn{2}{c}{3} & \multicolumn{2}{c}{3} \\
+Problems analyzed & \multicolumn{2}{c}{348} & \multicolumn{2}{c}{241} & \multicolumn{2}{c}{131} \\
+Same-side pairs in the fixed-effects model & \multicolumn{2}{c}{168,530} & \multicolumn{2}{c}{106,431} & \multicolumn{2}{c}{58,403} \\
+\bottomrule
+\end{tabular}

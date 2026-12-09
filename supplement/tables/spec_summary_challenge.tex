@@ -1,0 +1,21 @@
+\begin{tabular}{@{}rlrcrrrrr@{}}
+\toprule
+\# & Measure & AUC & Valid. & Runs & Median of runs & Runs $>0$ & Primary set $\hat\Delta$ & $p$ \\
+\midrule
+1 & Fine-tuned, stripped & 0.961 & yes & 28/30 & +0.000 & 50\% & +0.001 & 0.76 \\
+2 & Fine-tuned, stripped, own-centered & 0.960 & yes & 28/30 & $-$0.011 & 18\% & $-$0.007 & 0.12 \\
+3 & Fine-tuned, anonymized & 0.933 & yes & 28/30 & +0.003 & 82\% & +0.001 & 0.71 \\
+4 & Fine-tuned, anonymized, own-centered & 0.931 & yes & 28/30 & +0.005 & 61\% & $-$0.003 & 0.61 \\
+5 & Base, stripped & 0.606 & no & 6/6 & +0.004 & 67\% & $-$0.001 & 0.53 \\
+6 & Base, stripped, own-centered & 0.605 & no & 6/6 & +0.008 & 83\% & +0.010 & 0.002 \\
+7 & Base, anonymized & 0.545 & no & 6/6 & +0.005 & 100\% & +0.002 & 0.12 \\
+8 & Base, anonymized, own-centered & 0.522 & no & 6/6 & +0.017 & 83\% & +0.019 & $<$0.001 \\
+9 & Token TF-IDF, anonymized & 0.601 & no & 6/6 & +0.000 & 50\% & $-$0.003 & 0.53 \\
+10 & Token TF-IDF, anonymized, own-centered & 0.610 & no & 6/6 & $-$0.001 & 50\% & +0.002 & 0.75 \\
+11 & Syntax-tree TF-IDF & 0.552 & no & 6/6 & +0.001 & 50\% & +0.002 & 0.34 \\
+12 & Subtree shapes & 0.625 & no & 6/6 & +0.000 & 50\% & +0.003 & 0.064 \\
+13 & Dolos & 0.515 & no & 6/6 & $-$0.002 & 50\% & +0.000 & 0.84 \\
+14 & Token TF-IDF, stripped & 0.703 & yes & 28/30 & +0.001 & 61\% & $-$0.001 & 0.69 \\
+15 & Token TF-IDF, stripped, own-centered & 0.710 & yes & 28/30 & +0.001 & 75\% & +0.002 & 0.56 \\
+\bottomrule
+\end{tabular}

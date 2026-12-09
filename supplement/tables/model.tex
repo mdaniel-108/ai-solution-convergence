@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& Challenge & Course & Pipeline test (pre-AI) \\
+\midrule
+Problems & 348 & 241 & 131 \\
+Pairs & 168,530 & 106,431 & 58,403 \\
+$\beta$ (after) & $-$0.0012 & $-$0.0024 & +0.0086 \\
+\quad CR1 standard error & 0.0017 & 0.0024 & 0.0028 \\
+\quad $p$ (reported for completeness) & 0.47 & 0.31 & 0.002 \\
+$\gamma_1$ (log length) & $-$0.0574 & $-$0.0358 & $-$0.0393 \\
+$\gamma_2$ (log experience) & $-$0.0056 & $-$0.0014 & $-$0.0042 \\
+\midrule
+\multicolumn{4}{@{}l}{Holm-adjusted $p$, population-shift family} \\
+\quad Experience reweighted & 0.24 & 0.42 & 0.83 \\
+\quad Returning solvers & 0.024 & 0.39 & 0.83 \\
+\multicolumn{4}{@{}l}{Holm-adjusted $p$, other sensitivity family} \\
+\quad Length-adjusted & 1.00 & 1.00 & 0.41 \\
+\quad Duplicates removed & 1.00 & 1.00 & 1.00 \\
+\quad $\geq$50 solvers per side & 1.00 & 1.00 & 1.00 \\
+\bottomrule
+\end{tabular}
