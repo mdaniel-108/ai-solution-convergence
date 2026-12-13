@@ -57,7 +57,7 @@ def flag(which, data):
             stats["ambiguous"] += 1
             r["after_36m"] = ""
     stats["late_after"] = sum(r["after_36m"] == "0" for r in rows)
-    cols = ["problem", "side", "solution", "lang", "tokens", "prior_solved", "returning", "year", "after_36m"]
+    cols = [c for c in rows[0] if c != "after_36m"] + ["after_36m"]  # keep every column of the export
     with open(f, "w", newline="", encoding="utf-8") as fh:
         wr = csv.DictWriter(fh, fieldnames=cols)
         wr.writeheader()

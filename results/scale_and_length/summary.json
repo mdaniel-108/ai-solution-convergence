@@ -1,0 +1,233 @@
+{
+ "scale": {
+  "cut": 0.745,
+  "youden_j": 0.2143,
+  "same_mean": 0.7562,
+  "different_mean": 0.6986,
+  "difference": 0.0576,
+  "per_problem_difference_median": 0.0455,
+  "problems": 524,
+  "field_gap": 0.1005,
+  "field_gap_in_algorithm_units": 1.745,
+  "aoj_upper_limits": {
+   "challenge": 0.0063,
+   "course": 0.0076
+  },
+  "aoj_upper_limits_in_algorithm_units": {
+   "challenge": 0.109,
+   "course": 0.132
+  }
+ },
+ "cluster_validity": {
+  "divalgo": {
+   "k": 7,
+   "problems": 916,
+   "spearman": -0.2315,
+   "p": 0.0,
+   "estimated_median": 2.55,
+   "labelled_median": 3.2
+  },
+  "codenet_sample": {
+   "k": 7,
+   "problems": 30,
+   "spearman": 0.196,
+   "p": 0.299144,
+   "estimated_median": 2.425,
+   "labelled_median": 1.975
+  }
+ },
+ "field_clusters": {
+  "k": 7,
+  "clusters": {
+   "group1_median": 1.0,
+   "group0_median": 2.23,
+   "gap": -1.23,
+   "ci95": [
+    -1.735,
+    -0.825
+   ],
+   "perm_p": 0.0022,
+   "problems": [
+    13,
+    37
+   ]
+  },
+  "largest_cluster_share": {
+   "group1_median": 1.0,
+   "group0_median": 0.7607,
+   "gap": 0.2393,
+   "ci95": [
+    0.1457,
+    0.345
+   ],
+   "perm_p": 0.00105,
+   "problems": [
+    13,
+    37
+   ]
+  }
+ },
+ "field_length": {
+  "multi_window_share": {
+   "pck2026": 0.5207,
+   "codenet": 0.1969
+  },
+  "all_pairs": {
+   "group1_median": 0.8698,
+   "group0_median": 0.7693,
+   "gap": 0.1005,
+   "ci95": [
+    0.0736,
+    0.1282
+   ],
+   "perm_p": 0.0001,
+   "problems": [
+    13,
+    37
+   ]
+  },
+  "single_window_pairs": {
+   "group1_median": 0.8616,
+   "group0_median": 0.7757,
+   "gap": 0.0859,
+   "ci95": [
+    0.0513,
+    0.1215
+   ],
+   "perm_p": 0.0079,
+   "problems": [
+    6,
+    36
+   ]
+  },
+  "codenet_reweighted_to_pck_length": {
+   "group1_median": 0.8698,
+   "group0_median": 0.7597,
+   "gap": 0.1101,
+   "ci95": [
+    0.0753,
+    0.1326
+   ],
+   "perm_p": 0.0001,
+   "problems": [
+    13,
+    37
+   ]
+  },
+  "codenet_pairs_per_pck_length_decile": [
+   1009,
+   837,
+   1602,
+   472,
+   1332,
+   200,
+   354,
+   71,
+   25,
+   10
+  ]
+ },
+ "answers": {
+  "answers_vs_codenet": {
+   "group1_median": 0.8125,
+   "group0_median": 0.7693,
+   "gap": 0.0432,
+   "ci95": [
+    0.0196,
+    0.0884
+   ],
+   "perm_p": 0.04745,
+   "problems": [
+    13,
+    37
+   ]
+  },
+  "submissions_vs_codenet": {
+   "group1_median": 0.8667,
+   "group0_median": 0.7693,
+   "gap": 0.0975,
+   "ci95": [
+    0.0689,
+    0.1273
+   ],
+   "perm_p": 5e-05,
+   "problems": [
+    13,
+    37
+   ]
+  }
+ },
+ "aoj": {
+  "challenge": {
+   "clusters": {
+    "k": 10,
+    "problems": 347,
+    "clusters_change_median": 0.005,
+    "clusters_change_ci95": [
+     -0.065,
+     0.11
+    ],
+    "clusters_change_p": 0.74646,
+    "largest_share_change_median": -0.01,
+    "largest_share_change_ci95": [
+     -0.025,
+     0.002
+    ]
+   },
+   "window_effect_before": {
+    "problems": 349,
+    "pairs": {
+     "one": 18709,
+     "both": 20701,
+     "all": 83108
+    },
+    "one_multi_window": -0.09,
+    "one_multi_window_ci95": [
+     -0.1002,
+     -0.0803
+    ],
+    "both_multi_window": -0.0414,
+    "both_multi_window_ci95": [
+     -0.0521,
+     -0.0309
+    ]
+   }
+  },
+  "course": {
+   "clusters": {
+    "k": 10,
+    "problems": 209,
+    "clusters_change_median": 0.005,
+    "clusters_change_ci95": [
+     0.0,
+     0.1
+    ],
+    "clusters_change_p": 0.18294,
+    "largest_share_change_median": -0.0025,
+    "largest_share_change_ci95": [
+     -0.0205,
+     0.0
+    ]
+   },
+   "window_effect_before": {
+    "problems": 240,
+    "pairs": {
+     "one": 10779,
+     "both": 14206,
+     "all": 51705
+    },
+    "one_multi_window": -0.1037,
+    "one_multi_window_ci95": [
+     -0.1171,
+     -0.09
+    ],
+    "both_multi_window": -0.0275,
+    "both_multi_window_ci95": [
+     -0.0429,
+     -0.012
+    ]
+   }
+  }
+ },
+ "note": "Measure #1 (fine-tuned, template-stripped). Clusters: average linkage, merged while the average similarity is at least the cut that maximises Youden's J for same vs different algorithms (strict) on DivAlgo; counts are means over random subsets of k solutions (C++ only). Field gaps: median over problems, PCK 2026 minus pre-AI CodeNet, within-group problem bootstrap and permutation p. AOJ: per-problem change after minus before, problem bootstrap and sign-flip p. Window effect: before side only, problem fixed effects, quadratic in log pair length."
+}

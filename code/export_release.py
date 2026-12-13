@@ -42,6 +42,11 @@ def model():
     return AutoTokenizer.from_pretrained(A.FT_WORK / "tuned"), AutoModel.from_pretrained(A.FT_WORK / "tuned")
 
 
+def nwin(tok, text, win=510):
+    """number of 510-token windows the embedding averages over (as in finetune.embed)"""
+    return max(1, -(-len(tok(text, add_special_tokens=False)["input_ids"]) // win))
+
+
 def write_gz(path, header, rows):
     with gzip.open(path, "wt", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -72,7 +77,7 @@ def aoj(which, out, tok, mod):
             for i in idx:
                 u = units[man[i]["uid"]]
                 sol_rows.append([p, side, name[i], man[i]["lang"], len(an[i].split()), u["experience"], int(u["returning"]),
-                                 datetime.fromtimestamp(u["date_ms"] / 1000, timezone.utc).year])
+                                 datetime.fromtimestamp(u["date_ms"] / 1000, timezone.utc).year, nwin(tok, ap[i])])
             for x, a in enumerate(idx):
                 for b in idx[x + 1:]:
                     if man[a]["lang"] == man[b]["lang"]:
@@ -81,7 +86,7 @@ def aoj(which, out, tok, mod):
     RNG.shuffle(pair_rows)
     with open(out / f"aoj_{which}_solutions.csv", "w", newline="", encoding="utf-8") as fh:
         wr = csv.writer(fh)
-        wr.writerow(["problem", "side", "solution", "lang", "tokens", "prior_solved", "returning", "year"])
+        wr.writerow(["problem", "side", "solution", "lang", "tokens", "prior_solved", "returning", "year", "windows"])
         wr.writerows(sol_rows)
     write_gz(out / f"aoj_{which}_pairs.csv.gz", ["problem", "side", "solution_a", "solution_b", "similarity"], pair_rows)
     print(which, len(groups), "problems", len(sol_rows), "solutions", len(pair_rows), "pairs")
@@ -124,7 +129,7 @@ def field(out, tok, mod):
         ids1[k] = new_id()
         grp = "PCK2026_submission_C1" if m["source"] == "PCK2026_AI" else "CodeNet"
         items.append([ids1[k], grp, pname.get(m["problem"], m["problem"]) if grp != "CodeNet" else m["problem"], "",
-                      m["lang"], len(ap_ft[m["id"]].split()), "", ""])
+                      m["lang"], len(ap_ft[m["id"]].split()), "", "", nwin(tok, ap_ft[m["id"]])])
     by = collections.defaultdict(list)
     for k, m in enumerate(c1):
         by[(m["source"], m["problem"])].append(k)
@@ -140,7 +145,7 @@ def field(out, tok, mod):
         grp = "PCK2026_submission" if m["source"] == "PCK2026_submission" else "PCK2026_answer"
         key = (m["user"], m["problem"])
         items.append([ids2[k], grp, pname[m["problem"]], uname[m["user"]], m["lang"], len(an_f[m["id"]].split()),
-                      prov.get(key, "none"), aname[alias.get(key, "none")]])
+                      prov.get(key, "none"), aname[alias.get(key, "none")], nwin(tok, ap_f[m["id"]])])
     by = collections.defaultdict(list)
     for k, m in enumerate(fm):
         by[(m["source"], m["problem"])].append(k)
@@ -160,7 +165,7 @@ def field(out, tok, mod):
     RNG.shuffle(pairs)
     with open(out / "field_items.csv", "w", newline="", encoding="utf-8") as fh:
         wr = csv.writer(fh)
-        wr.writerow(["item", "group", "problem", "participant", "lang", "tokens", "provider", "model_alias"])
+        wr.writerow(["item", "group", "problem", "participant", "lang", "tokens", "provider", "model_alias", "windows"])
         wr.writerows(items)
     write_gz(out / "field_pairs.csv.gz", ["item_a", "item_b", "similarity"], pairs)
     print("field", len(items), "items", len(pairs), "pairs")

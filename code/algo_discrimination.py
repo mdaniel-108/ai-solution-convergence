@@ -249,6 +249,14 @@ def score(src):
     num = {"tuned|anon_stripped": "#1", "tuned|anon": "#3", "base|anon_stripped": "#5", "base|anon": "#7",
            "tfidf|anon_stripped": "#14"}
     pairs = pair_classes(man)
+    if os.environ.get("SC_ALGO_DUMP"):  # per-pair similarities of measure #1 for the cluster calibration
+        pa, pb = np.array([a for _, a, _, _ in pairs]), np.array([b for _, _, b, _ in pairs])
+        M1 = E["tuned|anon_stripped"]
+        sig_id = {s: k for k, s in enumerate(sorted({(tuple(m["paradigm"]), tuple(m["technique"])) for m in man}))}
+        np.savez_compressed(w / "pairs_measure1.npz", problem=np.array([p for p, *_ in pairs]), a=pa, b=pb,
+                            cls=np.array([c for *_, c in pairs]), sim=(M1[pa] * M1[pb]).sum(1).astype(np.float32),
+                            item_problem=np.array([m["problem"] for m in man]),
+                            item_sig=np.array([sig_id[(tuple(m["paradigm"]), tuple(m["technique"]))] for m in man]))
     A = np.array([a for _, a, _, _ in pairs])
     Bb = np.array([b for _, _, b, _ in pairs])
     C = np.array([c for *_, c in pairs])
