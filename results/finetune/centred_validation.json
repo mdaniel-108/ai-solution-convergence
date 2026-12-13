@@ -53,11 +53,11 @@
    }
   },
   "tuned|anon|none": {
-   "auc_problem_over_person": 0.9334,
-   "auc_users_unseen_in_training": 0.9334,
-   "map_at_r": 0.59,
-   "same_problem_other_user": 0.7384,
-   "same_user_other_problem": 0.4068,
+   "auc_problem_over_person": 0.9338,
+   "auc_users_unseen_in_training": 0.9338,
+   "map_at_r": 0.5925,
+   "same_problem_other_user": 0.739,
+   "same_user_other_problem": 0.4124,
    "pairs": {
     "sp": 188212,
     "su": 71368,
@@ -66,11 +66,11 @@
    }
   },
   "tuned|anon|own": {
-   "auc_problem_over_person": 0.931,
-   "auc_users_unseen_in_training": 0.931,
-   "map_at_r": 0.5952,
-   "same_problem_other_user": 0.5752,
-   "same_user_other_problem": 0.0635,
+   "auc_problem_over_person": 0.9321,
+   "auc_users_unseen_in_training": 0.9321,
+   "map_at_r": 0.5977,
+   "same_problem_other_user": 0.5722,
+   "same_user_other_problem": 0.063,
    "pairs": {
     "sp": 188212,
     "su": 71368,
@@ -81,9 +81,9 @@
   "tuned|anon_stripped|none": {
    "auc_problem_over_person": 0.9605,
    "auc_users_unseen_in_training": 0.9605,
-   "map_at_r": 0.6534,
-   "same_problem_other_user": 0.752,
-   "same_user_other_problem": 0.3814,
+   "map_at_r": 0.655,
+   "same_problem_other_user": 0.7522,
+   "same_user_other_problem": 0.3875,
    "pairs": {
     "sp": 188212,
     "su": 71368,
@@ -92,11 +92,11 @@
    }
   },
   "tuned|anon_stripped|own": {
-   "auc_problem_over_person": 0.9602,
-   "auc_users_unseen_in_training": 0.9602,
-   "map_at_r": 0.6551,
-   "same_problem_other_user": 0.6125,
-   "same_user_other_problem": 0.0457,
+   "auc_problem_over_person": 0.9607,
+   "auc_users_unseen_in_training": 0.9607,
+   "map_at_r": 0.6563,
+   "same_problem_other_user": 0.609,
+   "same_user_other_problem": 0.0458,
    "pairs": {
     "sp": 188212,
     "su": 71368,

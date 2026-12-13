@@ -141,7 +141,7 @@ def fig_timeline():
         ax.text(b0 - 0.12, 2.2, "AOJ public code", ha="right", va="center", fontsize=6.3, color=SLATE)
         ax.text((b0 + cut) / 2, 2.2, "before", ha="center", va="center", fontsize=6.0, color=TEAL)
         ax.text((cut + e36) / 2, 2.2, "after (36 months)", ha="center", va="center", fontsize=6.0, color="white")
-        ax.text(b0, 1.65, "348 challenge and 241 course problems, C/C++; before: 3 years;\n"
+        ax.text(b0, 1.65, "349 challenge and 240 course problems, C/C++; before: 3 years;\n"
                 "after: to Nov 2026 (hatched: beyond the 36-month window)", ha="left", va="top",
                 fontsize=5.8, color=MUTE, linespacing=1.3)
         # ChatGPT cut
@@ -189,19 +189,19 @@ def fig_session():
         # contrasts as curved arrows with labels
         k = dict(lw=0.8, style="-|>")
         link(ax, (19, ya + 6.0), (62, ya + 6.0), SLATE, rad=-0.12, **k)
-        ax.text(40.5, 40.6, "C1  first code answer \u2192 answer in hand   +0.106", ha="center", va="center",
+        ax.text(40.5, 40.6, "C1  first code answer \u2192 answer in hand   +0.112", ha="center", va="center",
                 fontsize=6.2, color=SLATE)
         link(ax, (35, ya - 1.6), (50, ya - 1.6), SLATE, rad=0.45, **k)
-        ax.text(42.5, 23.2, "C2  incorrect \u2192 correct   +0.047", ha="center", va="center", fontsize=6.2,
+        ax.text(42.5, 23.2, "C2  incorrect \u2192 correct   +0.060", ha="center", va="center", fontsize=6.2,
                 color=SLATE)
         link(ax, (63.6, ya - 0.8), (86.6, ys + 1.6), SLATE, rad=-0.38, **k)
         ax.text(89.5, 24.5, "C3  correct\nanswer \u2192\naccepted\n0.000", ha="left", va="center", fontsize=6.2,
                 color=SLATE, linespacing=1.25)
         link(ax, (42, ys - 5.6), (86, ys - 5.6), SLATE, rad=0.16, **k)
-        ax.text(64, 3.0, "C4  first submission \u2192 accepted   +0.070", ha="center", va="center", fontsize=6.2,
+        ax.text(64, 3.0, "C4  first submission \u2192 accepted   +0.079", ha="center", va="center", fontsize=6.2,
                 color=SLATE)
         link(ax, (71.2, ys + 1.4), (84.8, ys + 1.4), SLATE, rad=-0.5, **k)
-        ax.text(69.5, ys + 3.0, "C5  last rejected \u2192 accepted   +0.077", ha="right", va="center",
+        ax.text(69.5, ys + 3.0, "C5  last rejected \u2192 accepted   +0.078", ha="right", va="center",
                 fontsize=6.2, color=SLATE)
         F.save(fig, "fig_session")
 
@@ -247,7 +247,7 @@ def fig_architecture():
                 ("AOJ public code (cut 30 Nov 2022)",
                  "first accepted C/C++ solution per user\n"
                  "before: 3 years; after: to Nov 2026\n"
-                 "348 challenge, 241 course problems\n"
+                 "349 challenge, 240 course problems\n"
                  "user names replaced by salted hashes")]
         for x, (t, b) in zip(cols, data):
             block(ax, x, D0 + 0.5, cw, D1 - D0 - 0.5, t, b, SAND, SLATE, tsize=6.0, bsize=5.3)
@@ -256,7 +256,7 @@ def fig_architecture():
                  ("2  Strip templates", "tree-sitter tree;\nkeep code reachable\nfrom main; never\ncompiled or run"),
                  ("3  Embed", "UniXcoder fine-tuned\n(InfoNCE, same-\nauthor negatives);\n510-token windows"),
                  ("4  Set similarity", "cosine over same-\nlanguage pairs;\nmean over a set G:\n$S(G)$, Eq. (1)"),
-                 ("5  Validate", "author-controlled\nAUC 0.961, second\npool 0.958; algorithm\nAUC 0.681 / 0.800")]
+                 ("5  Validate", "author-controlled\nAUC 0.961, second\npool 0.962; algorithm\nAUC 0.678 / 0.775")]
         w, gap = 17.0, 1.55
         for i, (t, b) in enumerate(steps):
             x = 6.6 + i * (w + gap)
@@ -291,9 +291,9 @@ def fig_architecture():
             link(ax, (x + cw / 2, M0), (x + cw / 2, A1), TEAL, style="-|>", lw=0.9)
             block(ax, x, A0, cw, A1 - A0, t, b, LPLUM, PLUM, tcol=PLUM, tsize=6.0, bsize=5.3)
             link(ax, (x + cw / 2, A0), (x + cw / 2, O1), PLUM, style="-|>", lw=0.9)
-        out = ["field gap +0.098 (p < 0.0001);\nlength-adjusted +0.112;\npositive on all 15 measures",
-               "median change +0.001 (challenge)\nand +0.001 (course); upper\nlimit about 5% of the field gap",
-               "submissions more alike than answers\n(0.854 vs. 0.808); 82.1% of 173\n"
+        out = ["field gap +0.101 (p < 0.0001);\nlength-adjusted +0.113;\npositive on all 15 measures",
+               "median change +0.001 (challenge)\nand +0.001 (course); upper\nlimit about 6% of the field gap",
+               "submissions more alike than answers\n(0.857 vs. 0.813); 82.1% of 173\n"
                "token-identical; provider \u22120.007"]
         for x, b in zip(cols, out):
             sq(ax, x, O0 + 0.3, cw, O1 - O0 - 0.3, "white", SLATE, lw=0.7)

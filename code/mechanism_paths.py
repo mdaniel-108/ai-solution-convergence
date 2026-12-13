@@ -1,4 +1,4 @@
-"""Where in the session does the similarity arise? Mechanism decomposition and trajectories.
+"""revision: where in the session does the similarity arise? Mechanism decomposition and trajectories.
 
 Primary measure #1 (fine-tuned UniXcoder, anonymised + template-stripped; same-language pairs; per problem the mean
 pairwise cosine over a set with at most one program per participant). Comparisons are paired over problems
@@ -47,7 +47,7 @@ from transformers import AutoModel, AutoTokenizer  # noqa: E402
 FT_WORK = Path(os.environ["SC_FT_WORK"])
 WORK = Path(os.environ.get("SC_WORK", "work/mechanism_paths"))
 OUT = P.ROOT / "results" / "mechanism_paths"
-ORACLE_ANSWERS = Path(os.environ.get("SC_ORACLE_ANSWERS", "private/oracle_answers"))
+STUDY2 = Path(os.environ.get("SC_ORACLE_ANSWERS", "private/oracle_answers"))
 FROZEN = Path(os.environ.get("SC_ORACLE_SUBMISSIONS", "private/oracle_submission_scores.csv"))
 EXT = {"C": "c", "C++": "cpp", "Java": "java"}
 KINDS = ("sample", "random", "edge", "large")
@@ -100,8 +100,8 @@ def collect():
             items.append(dict(role="ANS_FIRST", user=k[0], problem=k[1], lang=cand[0][1], code=cand[0][2]))
             items.append(dict(role="ANS_HAND", user=k[0], problem=k[1], lang=cand[-1][1], code=cand[-1][2]))
     # oracle-scored answers after failures
-    A = pickle.load(open(ORACLE_ANSWERS / "answers.pkl", "rb"))
-    sc = {r["key"]: r for r in csv.DictReader(open(ORACLE_ANSWERS / "answers_scores.csv", encoding="utf-8"))}
+    A = pickle.load(open(STUDY2 / "answers.pkl", "rb"))
+    sc = {r["key"]: r for r in csv.DictReader(open(STUDY2 / "answers_scores.csv", encoding="utf-8"))}
     probs_sub = {it["problem"] for it in items}
     for a in A:
         if a["scorable"] and a["rid"] in sc and a.get("program") and a.get("lang") in EXT:

@@ -97,51 +97,51 @@
    ]
   },
   "tuned|anon": {
-   "auc": 0.933,
+   "auc": 0.9335,
    "auc_ci95": [
-    0.8963,
-    0.9571
+    0.8965,
+    0.9579
    ],
-   "map_at_r": 0.586,
+   "map_at_r": 0.589,
    "map_at_r_ci95": [
-    0.5397,
-    0.6287
+    0.5442,
+    0.6328
    ]
   },
   "tuned|anon_stripped": {
-   "auc": 0.9602,
+   "auc": 0.9601,
    "auc_ci95": [
-    0.9356,
-    0.9761
+    0.9351,
+    0.976
    ],
-   "map_at_r": 0.6501,
+   "map_at_r": 0.6512,
    "map_at_r_ci95": [
-    0.606,
-    0.691
+    0.6058,
+    0.6928
    ]
   },
   "tuned|anon_stripped minus base|anon_stripped": {
-   "auc": 0.3551,
+   "auc": 0.355,
    "auc_ci95": [
-    0.3116,
-    0.3957
+    0.3119,
+    0.3954
    ],
-   "map_at_r": 0.5215,
+   "map_at_r": 0.5226,
    "map_at_r_ci95": [
-    0.482,
-    0.5577
+    0.4818,
+    0.56
    ]
   },
   "tuned|anon_stripped minus tuned|anon": {
-   "auc": 0.0271,
+   "auc": 0.0266,
    "auc_ci95": [
-    0.0131,
-    0.0495
+    0.0126,
+    0.0483
    ],
-   "map_at_r": 0.064,
+   "map_at_r": 0.0622,
    "map_at_r_ci95": [
-    0.0512,
-    0.0789
+    0.0498,
+    0.0765
    ]
   },
   "pairs": {
@@ -179,51 +179,51 @@
    ]
   },
   "tuned|anon": {
-   "auc": 0.9456,
+   "auc": 0.9494,
    "auc_ci95": [
-    0.8741,
-    0.9834
+    0.8814,
+    0.9848
    ],
-   "map_at_r": 0.6691,
+   "map_at_r": 0.674,
    "map_at_r_ci95": [
-    0.6078,
-    0.7255
+    0.6136,
+    0.7298
    ]
   },
   "tuned|anon_stripped": {
-   "auc": 0.9584,
+   "auc": 0.962,
    "auc_ci95": [
-    0.8857,
-    0.9895
+    0.8945,
+    0.991
    ],
-   "map_at_r": 0.7067,
+   "map_at_r": 0.711,
    "map_at_r_ci95": [
-    0.6534,
-    0.7621
+    0.6561,
+    0.7648
    ]
   },
   "tuned|anon_stripped minus base|anon_stripped": {
-   "auc": 0.3555,
+   "auc": 0.359,
    "auc_ci95": [
-    0.2745,
-    0.4352
+    0.2764,
+    0.4392
    ],
-   "map_at_r": 0.5095,
+   "map_at_r": 0.5138,
    "map_at_r_ci95": [
-    0.4548,
-    0.5632
+    0.4583,
+    0.5676
    ]
   },
   "tuned|anon_stripped minus tuned|anon": {
-   "auc": 0.0129,
+   "auc": 0.0126,
    "auc_ci95": [
-    0.0013,
-    0.0409
+    0.001,
+    0.0413
    ],
-   "map_at_r": 0.0376,
+   "map_at_r": 0.037,
    "map_at_r_ci95": [
-    0.0136,
-    0.0703
+    0.0116,
+    0.0685
    ]
   },
   "pairs": {
@@ -262,33 +262,33 @@
  "note": "AUC: same problem/other user over same user/other problem. Two-way cluster bootstrap over users and problems (pair weight = product of the multiplicities of the distinct users and of the distinct problems involved); MAP@R CI from per-query average precision weighted the same way (queries fixed). Inference embeds programs in 510-token windows (length-weighted mean), so no evaluation code is truncated; only training items are cut at 384 tokens.",
  "field_truncation_sensitivity": {
   "full_windows": {
-   "pck_median": 0.8643,
-   "codenet_median": 0.766,
-   "gap": 0.0983,
+   "pck_median": 0.8698,
+   "codenet_median": 0.7693,
+   "gap": 0.1005,
    "gap_ci95": [
-    0.0712,
-    0.1304
+    0.0736,
+    0.1287
    ],
    "gap_perm_p": 5e-05,
-   "length_adjusted": 0.1121,
+   "length_adjusted": 0.1127,
    "length_adjusted_ci95": [
-    0.0805,
-    0.1433
+    0.0831,
+    0.1418
    ]
   },
   "first_window_only": {
-   "pck_median": 0.797,
-   "codenet_median": 0.7534,
-   "gap": 0.0436,
+   "pck_median": 0.8074,
+   "codenet_median": 0.7531,
+   "gap": 0.0544,
    "gap_ci95": [
-    -0.054,
-    0.1155
+    -0.038,
+    0.1217
    ],
-   "gap_perm_p": 0.05165,
-   "length_adjusted": 0.0976,
+   "gap_perm_p": 0.0151,
+   "length_adjusted": 0.1006,
    "length_adjusted_ci95": [
-    0.0571,
-    0.1336
+    0.062,
+    0.1345
    ]
   }
  }

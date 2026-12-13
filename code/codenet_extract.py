@@ -21,7 +21,7 @@ from pathlib import Path
 if sys.platform == "win32":
     ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x40)  # idle
 
-CN = Path(os.environ.get("SC_CODENET", "Project_CodeNet")) / "metadata"
+CN = Path("Project_CodeNet/metadata")
 TAR = Path(os.environ.get("SC_CODENET_TAR", "Project_CodeNet.tar.gz"))
 DB = Path(os.environ.get("SC_CODENET_DB", "work/codenet_aoj_cpp.sqlite"))
 LANGS = {"C", "C++"}

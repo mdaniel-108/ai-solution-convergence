@@ -1,6 +1,6 @@
 """LaTeX tables of the supplementary material, read from the aggregate outputs only.
 
-Every number in supplement/tables/*.tex comes from a file under
+Every number in research/manuscript/tosem/supplement/tables/*.tex comes from a file under
 results/ (no participant data, no code, no user names).
 
   python -I code/supplement_tables.py
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
-OUT = ROOT / "supplement" / "tables"
+OUT = ROOT / "research" / "manuscript" / "tosem" / "supplement" / "tables"
 
 NAMES = {
     1: "Fine-tuned, stripped", 2: "Fine-tuned, stripped, own-centered", 3: "Fine-tuned, anonymized",
@@ -242,7 +242,7 @@ def t_pipeline():
          r"Analysis (measure \#1) & Problems & $\hat\Delta$ & 95\% CI & $p$ & Positive \\", r"\midrule"]
     L.append(res_row("Primary", T["primary"]))
     for k, lab in (("all", "$\\geq$50 solvers per side"), ("PCK", "PCK-origin, $\\geq$50"), ("PCK+JOI", "PCK and JOI, $\\geq$50")):
-        L.append(res_row(lab, T["primary_sets"][k]))
+        L.append(res_row(lab, T["primary_sets"].get(k + "|>=50", T["primary_sets"].get(k))))
     L.append(res_row("Experience reweighted", T["population_shift"]["experience_reweighted"]))
     L.append(res_row("Returning solvers only", T["population_shift"]["returning_solvers"]))
     L.append(res_row("Length-adjusted", T["length"]))
@@ -256,7 +256,7 @@ def t_pipeline():
              f"{pct(sc['validated_same_sign_as_primary'], 0)} with the primary sign}} \\\\")
     L += [r"\bottomrule", r"\end{tabular}"]
     write("pipeline", "\n".join(L))
-    assert C["primary"]["problems"] == 348
+    assert C["primary"]["problems"] == 349
 
 
 # ------------------------------------------------------------------ S6 coding agreement

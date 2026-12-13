@@ -21,7 +21,7 @@
       "median_late_minus_early": -0.0028,
       "ci95": [
        -0.0082,
-       0.0038
+       0.0039
       ],
       "abs_p95": 0.0614
      },
@@ -36,7 +36,7 @@
      },
      "2018": {
       "problems": 150,
-      "median_late_minus_early": 0.0019,
+      "median_late_minus_early": 0.0018,
       "ci95": [
        -0.0022,
        0.0061
@@ -47,46 +47,46 @@
     "own": {
      "2014": {
       "problems": 150,
-      "median_late_minus_early": -0.0241,
+      "median_late_minus_early": -0.0242,
       "ci95": [
-       -0.0372,
+       -0.0373,
        -0.0115
       ],
       "abs_p95": 0.128
      },
      "2016": {
       "problems": 150,
-      "median_late_minus_early": -0.0158,
+      "median_late_minus_early": -0.0157,
       "ci95": [
-       -0.0255,
+       -0.0256,
        0.0018
       ],
-      "abs_p95": 0.1217
+      "abs_p95": 0.1219
      },
      "2018": {
       "problems": 150,
-      "median_late_minus_early": -0.0099,
+      "median_late_minus_early": -0.01,
       "ci95": [
        -0.0221,
-       -0.0018
+       -0.0017
       ],
-      "abs_p95": 0.1289
+      "abs_p95": 0.1288
      }
     }
    },
    "c1": {
     "none": {
-     "pck_median": 0.9229,
+     "pck_median": 0.9228,
      "codenet_median": 0.7513,
-     "diff": 0.1716,
+     "diff": 0.1715,
      "perm_p": 0.0,
      "length_adjusted_pck_effect": 0.0984,
      "length_adjusted_perm_p": 5e-05
     },
     "own": {
      "pck_median": 0.6073,
-     "codenet_median": 0.2486,
-     "diff": 0.3587,
+     "codenet_median": 0.2487,
+     "diff": 0.3585,
      "perm_p": 0.0,
      "length_adjusted_pck_effect": 0.3263,
      "length_adjusted_perm_p": 5e-05
@@ -111,7 +111,7 @@
     "none": {
      "2014": {
       "problems": 150,
-      "median_late_minus_early": -0.0053,
+      "median_late_minus_early": -0.0054,
       "ci95": [
        -0.0096,
        0.0014
@@ -132,9 +132,9 @@
       "median_late_minus_early": 0.0053,
       "ci95": [
        -0.0003,
-       0.009
+       0.0089
       ],
-      "abs_p95": 0.0541
+      "abs_p95": 0.0542
      }
     },
     "own": {
@@ -142,8 +142,8 @@
       "problems": 150,
       "median_late_minus_early": -0.0122,
       "ci95": [
-       -0.0205,
-       -0.0008
+       -0.0206,
+       -0.0007
       ],
       "abs_p95": 0.1286
      },
@@ -152,7 +152,7 @@
       "median_late_minus_early": -0.0089,
       "ci95": [
        -0.0172,
-       0.0089
+       0.009
       ],
       "abs_p95": 0.1114
      },
@@ -161,15 +161,15 @@
       "median_late_minus_early": -0.0078,
       "ci95": [
        -0.0184,
-       0.0023
+       0.0022
       ],
-      "abs_p95": 0.1158
+      "abs_p95": 0.1157
      }
     }
    },
    "c1": {
     "none": {
-     "pck_median": 0.9229,
+     "pck_median": 0.9228,
      "codenet_median": 0.7534,
      "diff": 0.1695,
      "perm_p": 0.0,
@@ -177,9 +177,9 @@
      "length_adjusted_perm_p": 5e-05
     },
     "own": {
-     "pck_median": 0.6083,
+     "pck_median": 0.6082,
      "codenet_median": 0.2865,
-     "diff": 0.3219,
+     "diff": 0.3218,
      "perm_p": 0.0,
      "length_adjusted_pck_effect": 0.3028,
      "length_adjusted_perm_p": 5e-05
@@ -188,11 +188,11 @@
   },
   "tuned|anon": {
    "validation": {
-    "auc_problem_over_person": 0.933,
-    "auc_users_unseen_in_training": 0.933,
-    "map_at_r": 0.586,
-    "same_problem_other_user": 0.7361,
-    "same_user_other_problem": 0.4062,
+    "auc_problem_over_person": 0.9335,
+    "auc_users_unseen_in_training": 0.9335,
+    "map_at_r": 0.589,
+    "same_problem_other_user": 0.7366,
+    "same_user_other_problem": 0.4115,
     "pairs": {
      "sp": 188212,
      "su": 71368,
@@ -204,88 +204,88 @@
     "none": {
      "2014": {
       "problems": 150,
-      "median_late_minus_early": -0.0084,
+      "median_late_minus_early": -0.0071,
       "ci95": [
-       -0.0143,
-       -0.0007
+       -0.0152,
+       0.0002
       ],
-      "abs_p95": 0.0613
+      "abs_p95": 0.061
      },
      "2016": {
       "problems": 150,
-      "median_late_minus_early": 0.0026,
+      "median_late_minus_early": 0.0034,
       "ci95": [
-       -0.0048,
-       0.0087
+       -0.0026,
+       0.0104
       ],
-      "abs_p95": 0.0708
+      "abs_p95": 0.0713
      },
      "2018": {
       "problems": 150,
-      "median_late_minus_early": -0.0088,
+      "median_late_minus_early": -0.0071,
       "ci95": [
-       -0.0118,
-       -0.0041
+       -0.012,
+       -0.0013
       ],
-      "abs_p95": 0.0684
+      "abs_p95": 0.0685
      }
     },
     "own": {
      "2014": {
       "problems": 150,
-      "median_late_minus_early": -0.0211,
+      "median_late_minus_early": -0.021,
       "ci95": [
-       -0.0299,
-       -0.0081
+       -0.0329,
+       -0.008
       ],
-      "abs_p95": 0.1095
+      "abs_p95": 0.1121
      },
      "2016": {
       "problems": 150,
       "median_late_minus_early": 0.0023,
       "ci95": [
-       -0.0107,
-       0.012
+       -0.0076,
+       0.0152
       ],
-      "abs_p95": 0.1108
+      "abs_p95": 0.1086
      },
      "2018": {
       "problems": 150,
-      "median_late_minus_early": -0.0272,
+      "median_late_minus_early": -0.0231,
       "ci95": [
-       -0.0383,
-       -0.0123
+       -0.0346,
+       -0.01
       ],
-      "abs_p95": 0.1279
+      "abs_p95": 0.1321
      }
     }
    },
    "c1": {
     "none": {
-     "pck_median": 0.8648,
-     "codenet_median": 0.7444,
-     "diff": 0.1204,
+     "pck_median": 0.8698,
+     "codenet_median": 0.7577,
+     "diff": 0.1121,
      "perm_p": 0.0,
-     "length_adjusted_pck_effect": 0.1155,
+     "length_adjusted_pck_effect": 0.1153,
      "length_adjusted_perm_p": 5e-05
     },
     "own": {
-     "pck_median": 0.7229,
-     "codenet_median": 0.6052,
-     "diff": 0.1177,
-     "perm_p": 0.0013,
-     "length_adjusted_pck_effect": 0.1585,
+     "pck_median": 0.7192,
+     "codenet_median": 0.6025,
+     "diff": 0.1166,
+     "perm_p": 0.0014,
+     "length_adjusted_pck_effect": 0.1596,
      "length_adjusted_perm_p": 5e-05
     }
    }
   },
   "tuned|anon_stripped": {
    "validation": {
-    "auc_problem_over_person": 0.9602,
-    "auc_users_unseen_in_training": 0.9602,
-    "map_at_r": 0.6501,
+    "auc_problem_over_person": 0.9601,
+    "auc_users_unseen_in_training": 0.9601,
+    "map_at_r": 0.6512,
     "same_problem_other_user": 0.7497,
-    "same_user_other_problem": 0.3809,
+    "same_user_other_problem": 0.3868,
     "pairs": {
      "sp": 188212,
      "su": 71368,
@@ -297,78 +297,78 @@
     "none": {
      "2014": {
       "problems": 150,
-      "median_late_minus_early": -0.003,
+      "median_late_minus_early": -0.0011,
       "ci95": [
-       -0.0087,
-       0.0029
+       -0.0109,
+       0.0028
       ],
-      "abs_p95": 0.0586
+      "abs_p95": 0.0629
      },
      "2016": {
       "problems": 150,
-      "median_late_minus_early": -0.0019,
+      "median_late_minus_early": 0.0009,
       "ci95": [
-       -0.0052,
-       0.007
+       -0.0029,
+       0.0071
       ],
-      "abs_p95": 0.0581
+      "abs_p95": 0.063
      },
      "2018": {
       "problems": 150,
-      "median_late_minus_early": -0.0051,
+      "median_late_minus_early": -0.0004,
       "ci95": [
-       -0.0088,
-       0.0035
+       -0.007,
+       0.0043
       ],
-      "abs_p95": 0.0591
+      "abs_p95": 0.0599
      }
     },
     "own": {
      "2014": {
       "problems": 150,
-      "median_late_minus_early": -0.0064,
+      "median_late_minus_early": -0.005,
       "ci95": [
-       -0.016,
-       0.0018
+       -0.0181,
+       0.0032
       ],
-      "abs_p95": 0.0954
+      "abs_p95": 0.1001
      },
      "2016": {
       "problems": 150,
-      "median_late_minus_early": -0.0034,
+      "median_late_minus_early": 0.0017,
       "ci95": [
-       -0.0128,
-       0.0107
+       -0.0081,
+       0.0117
       ],
-      "abs_p95": 0.0926
+      "abs_p95": 0.0921
      },
      "2018": {
       "problems": 150,
-      "median_late_minus_early": -0.0131,
+      "median_late_minus_early": -0.0107,
       "ci95": [
-       -0.0237,
-       0.001
+       -0.0218,
+       0.0003
       ],
-      "abs_p95": 0.1017
+      "abs_p95": 0.1044
      }
     }
    },
    "c1": {
     "none": {
-     "pck_median": 0.8643,
-     "codenet_median": 0.766,
-     "diff": 0.0983,
+     "pck_median": 0.8698,
+     "codenet_median": 0.7692,
+     "diff": 0.1006,
      "perm_p": 0.0,
-     "length_adjusted_pck_effect": 0.1121,
+     "length_adjusted_pck_effect": 0.1127,
      "length_adjusted_perm_p": 5e-05
     },
     "own": {
-     "pck_median": 0.7229,
-     "codenet_median": 0.6307,
-     "diff": 0.0922,
-     "perm_p": 0.0065,
-     "length_adjusted_pck_effect": 0.1389,
-     "length_adjusted_perm_p": 0.0001
+     "pck_median": 0.7193,
+     "codenet_median": 0.6256,
+     "diff": 0.0937,
+     "perm_p": 0.0084,
+     "length_adjusted_pck_effect": 0.1413,
+     "length_adjusted_perm_p": 5e-05
     }
    }
   }
@@ -408,7 +408,7 @@
   "max_len": 384,
   "lr": 2e-05,
   "tau": 0.05,
-  "seconds": 856
+  "seconds": 582
  },
  "note": "UniXcoder base vs contrastively fine-tuned on CodeNet AOJ C++ problems disjoint from all evaluation problems (C1, validation, placebo, AOJ before/after sets). Views: anonymised; anonymised after keeping only code reachable from main. Validation AUC = same problem/other user over same user/other problem; also restricted to pairs of users unseen in training. Aggregates only."
 }

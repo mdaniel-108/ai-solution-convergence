@@ -3,7 +3,7 @@
 Problem set (argument): `challenge` = the 376 challenge problems, `course` = the 245 course problems
 (INFO excluded), each with >= 21 distinct public C/C++ solvers on each side of 2022-11-30.
 Unit: each user's FIRST accepted solution to the problem (any policy); the user is used only if that
-solution is public and C/C++. Sides: before = [cut - 3 years, cut), after = [cut, now).
+solution is public and C/C++. Sides: before = [cut - 3 years, cut), after = [cut, 2026-11-29).
 Up to PER_SIDE users per side are drawn (seed 2026). Only solutions listed as `public` are requested,
 and a response whose policy is not `public` is discarded unsaved.
 
@@ -34,11 +34,14 @@ from aoj_public_count import CUT, fam  # noqa: E402
 from aoj_public_count_all import API, SIZE, get  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results" / "aoj_code_fetch"
+OUT = Path(os.environ.get("SC_FETCH_OUT", str(ROOT / "results" / "aoj_code_fetch")))
 CACHE = Path(os.environ.get("SC_AOJ_CACHE", "work/aoj_cache"))
 CODE = Path(os.environ.get("SC_AOJ_CODE", str(CACHE / "code")))
 PER_SIDE, MIN_USERS, SEED = 25, 21, 2026
 BEFORE_START = CUT - 3 * 365.25 * 24 * 3600 * 1000
+# End of the after side: the day of the original download (2026-11-29 00:00 UTC), so a later re-download
+# draws the same users. Override with SC_AFTER_END (ms).
+AFTER_END = int(os.environ.get("SC_AFTER_END", "1795910400000"))
 SALT = os.environ.get("SC_SALT", "local-salt")
 
 
@@ -85,7 +88,7 @@ def units(rows, start=None):
             continue
         if (BEFORE_START if start is None else start) <= date < CUT:
             sides["before"].append((jid, date, lang, user))
-        elif date >= CUT:
+        elif CUT <= date < AFTER_END:
             sides["after"].append((jid, date, lang, user))
     return sides
 
@@ -149,7 +152,7 @@ def main():
     (OUT / f"{which}{'_full' if full else ''}.json").write_text(json.dumps(dict(
         set=which, problems=len(probs), per_side_cap=cap,
         before_window=("2020-08-21" if full else "2019-11-30") + " to 2022-11-29 UTC",
-        after_window="2022-11-30 UTC onwards", counts=dict(stats),
+        after_window="2022-11-30 to 2026-11-28 UTC", counts=dict(stats),
         note="Public accepted C/C++ first solutions per user; counts only, no code or users."), indent=1),
         encoding="utf-8")
     print(json.dumps(dict(stats), indent=1))

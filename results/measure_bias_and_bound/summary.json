@@ -1,0 +1,65 @@
+{
+ "direction": {
+  "challenge": {
+   "validated_stripped": {
+    "specifications": 112,
+    "interval_above_zero": 6,
+    "interval_below_zero": 7,
+    "share_above": 0.0536,
+    "share_below": 0.0625
+   },
+   "validated_template_kept": {
+    "specifications": 56,
+    "interval_above_zero": 0,
+    "interval_below_zero": 2,
+    "share_above": 0.0,
+    "share_below": 0.0357
+   },
+   "not_validated": {
+    "specifications": 54,
+    "interval_above_zero": 12,
+    "interval_below_zero": 0,
+    "share_above": 0.2222,
+    "share_below": 0.0
+   }
+  },
+  "course": {
+   "validated_stripped": {
+    "specifications": 40,
+    "interval_above_zero": 0,
+    "interval_below_zero": 0,
+    "share_above": 0.0,
+    "share_below": 0.0
+   },
+   "validated_template_kept": {
+    "specifications": 20,
+    "interval_above_zero": 16,
+    "interval_below_zero": 0,
+    "share_above": 0.8,
+    "share_below": 0.0
+   },
+   "not_validated": {
+    "specifications": 18,
+    "interval_above_zero": 13,
+    "interval_below_zero": 0,
+    "share_above": 0.7222,
+    "share_below": 0.0
+   }
+  }
+ },
+ "dilution_bound": {
+  "challenge": {
+   "field_gap": 0.1006,
+   "upper_limit": 0.0063,
+   "q_max_cross_pairs_unchanged": 0.2502,
+   "q_max_cross_pairs_half_gap": 0.0626
+  },
+  "course": {
+   "field_gap": 0.1006,
+   "upper_limit": 0.0076,
+   "q_max_cross_pairs_unchanged": 0.2749,
+   "q_max_cross_pairs_half_gap": 0.0755
+  }
+ },
+ "note": "Derived from committed aggregates (specification_curve.csv, summary.json); measure #1."
+}

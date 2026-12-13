@@ -1,4 +1,4 @@
-"""Measurement checks for the fine-tuned measure.
+"""revision: measurement checks for the fine-tuned measure.
 
   (1) truncation: share of items longer than the training window (384 tokens incl. special tokens) and than
       one inference window (510 tokens), per set (training, validation, placebo, field), anonymised and stripped;

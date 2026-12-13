@@ -45,7 +45,7 @@ from convergence_feasibility import (CN, GROUP, JUDGE, LANGS, PCK_ORIGIN_RE, SEE
                                          band)
 
 torch.set_num_threads(1)
-torch.cuda.set_per_process_memory_fraction(5 / 8)
+torch.cuda.set_per_process_memory_fraction(float(os.environ.get("SC_GPU_FRACTION", 5 / 8)))
 DEV = "cuda"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results" / "gpu_pilot"

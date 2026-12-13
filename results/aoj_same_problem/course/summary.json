@@ -1,209 +1,209 @@
 {
  "study": "course",
  "exclusions": {
-  "after_no_main": 38,
-  "after_too_short": 184,
-  "before_too_short": 188,
-  "before_no_main": 20,
-  "problems_dropped_n_lt_15": 3
+  "after_no_main": 34,
+  "after_too_short": 177,
+  "before_too_short": 195,
+  "before_no_main": 18,
+  "problems_dropped_n_lt_15": 4
  },
- "problems_analysed": 241,
+ "problems_analysed": 240,
  "primary": {
-  "problems": 241,
-  "median_delta": 0.0014,
+  "problems": 240,
+  "median_delta": 0.0011,
   "ci95": [
-   -0.0028,
-   0.0057
+   -0.0061,
+   0.0076
   ],
-  "p": 0.50302,
-  "share_positive": 0.5187
+  "p": 0.72736,
+  "share_positive": 0.5125
  },
  "primary_sets": {
   "all|>=21": {
-   "problems": 241,
-   "median_delta": 0.0014,
+   "problems": 240,
+   "median_delta": 0.0011,
    "ci95": [
-    -0.0028,
-    0.0057
+    -0.0061,
+    0.0076
    ],
-   "p": 0.50302,
-   "share_positive": 0.5187
+   "p": 0.72736,
+   "share_positive": 0.5125
   },
   "all|>=50": {
-   "problems": 225,
-   "median_delta": 0.0017,
+   "problems": 224,
+   "median_delta": 0.002,
    "ci95": [
-    -0.0024,
-    0.0071
+    -0.0046,
+    0.0085
    ],
-   "p": 0.41263,
-   "share_positive": 0.5289
+   "p": 0.50122,
+   "share_positive": 0.5223
   }
  },
  "population_shift": {
   "experience_reweighted": {
-   "problems": 241,
-   "median_delta": 0.0022,
+   "problems": 240,
+   "median_delta": 0.0011,
    "ci95": [
-    -0.0045,
-    0.0063
+    -0.006,
+    0.0078
    ],
-   "p": 0.41848,
-   "share_positive": 0.5104
+   "p": 0.62132,
+   "share_positive": 0.5125
   },
   "returning_solvers": {
-   "problems": 27,
-   "median_delta": -0.0107,
+   "problems": 28,
+   "median_delta": -0.0075,
    "ci95": [
-    -0.0297,
-    0.0089
+    -0.0276,
+    0.0142
    ],
-   "p": 0.19439,
-   "share_positive": 0.4444
+   "p": 0.46183,
+   "share_positive": 0.3929
   }
  },
  "mixed_model": {
-  "pairs": 106431,
-  "problems": 241,
-  "coef_after": -0.0024,
-  "se_after": 0.0024,
-  "p_after": 0.30535933457035785,
-  "coef_loglen": -0.0358,
-  "coef_logexp": -0.0014,
+  "pairs": 106343,
+  "problems": 240,
+  "coef_after": -0.002,
+  "se_after": 0.0023,
+  "p_after": 0.39137003357059186,
+  "coef_loglen": -0.0342,
+  "coef_logexp": -0.0012,
   "model": "problem fixed effects, CR1 cluster-robust SE by problem"
  },
  "length": {
-  "problems": 241,
-  "median_delta": 0.0009,
+  "problems": 240,
+  "median_delta": 0.0015,
   "ci95": [
-   -0.0035,
-   0.0061
-  ],
-  "p": 0.79116,
-  "share_positive": 0.5145,
-  "intercept": 0.0028
- },
- "duplicates_removed": {
-  "problems": 241,
-  "median_delta": 0.0014,
-  "ci95": [
-   -0.0028,
-   0.006
-  ],
-  "p": 0.59062,
-  "share_positive": 0.5145
- },
- "threshold_ge50": {
-  "problems": 225,
-  "median_delta": 0.0017,
-  "ci95": [
-   -0.0024,
+   -0.0059,
    0.0071
   ],
-  "p": 0.41263,
-  "share_positive": 0.5289
+  "p": 0.77781,
+  "share_positive": 0.5083,
+  "intercept": 0.0029
+ },
+ "duplicates_removed": {
+  "problems": 240,
+  "median_delta": 0.0014,
+  "ci95": [
+   -0.0058,
+   0.0079
+  ],
+  "p": 0.69927,
+  "share_positive": 0.5125
+ },
+ "threshold_ge50": {
+  "problems": 224,
+  "median_delta": 0.002,
+  "ci95": [
+   -0.0046,
+   0.0085
+  ],
+  "p": 0.50122,
+  "share_positive": 0.5223
  },
  "year_since_cut": {
   "per_year": {
    "2023": {
-    "problems": 208,
-    "median_delta": -0.0029,
+    "problems": 207,
+    "median_delta": 0.0008,
     "ci95": [
-     -0.0081,
-     0.0059
+     -0.0068,
+     0.0061
     ],
-    "p": 0.44698,
-    "share_positive": 0.476
+    "p": 0.83451,
+    "share_positive": 0.5072
    },
    "2024": {
-    "problems": 195,
-    "median_delta": 0.0042,
+    "problems": 194,
+    "median_delta": 0.0036,
     "ci95": [
-     -0.0025,
-     0.0111
+     -0.0062,
+     0.012
     ],
-    "p": 0.23529,
-    "share_positive": 0.5538
+    "p": 0.42918,
+    "share_positive": 0.5258
    },
    "2025": {
-    "problems": 137,
-    "median_delta": 0.0084,
+    "problems": 135,
+    "median_delta": 0.0088,
     "ci95": [
-     -0.0007,
-     0.0194
+     -0.0032,
+     0.0138
     ],
-    "p": 0.09805,
-    "share_positive": 0.5766
+    "p": 0.09465,
+    "share_positive": 0.5852
    },
    "2026": {
     "problems": 111,
-    "median_delta": 0.016,
+    "median_delta": 0.0197,
     "ci95": [
-     -0.0039,
-     0.0285
+     0.0049,
+     0.0334
     ],
-    "p": 0.0483,
-    "share_positive": 0.5856
+    "p": 0.0369,
+    "share_positive": 0.6216
    }
   },
-  "spearman_rho": 0.09098275800746161
+  "spearman_rho": 0.09322890029600549
  },
  "vendi": {
-  "problems": 241,
-  "median_delta": 0.0016,
+  "problems": 240,
+  "median_delta": 0.0011,
   "ci95": [
-   -0.0012,
-   0.0034
+   -0.0014,
+   0.0031
   ],
-  "p": 0.22229,
-  "share_positive": 0.5353
+  "p": 0.42003,
+  "share_positive": 0.5375
  },
  "heterogeneity": {
   "kind=course": {
-   "problems": 241,
-   "median_delta": 0.0014,
+   "problems": 240,
+   "median_delta": 0.0011,
    "ci95": [
-    -0.0028,
-    0.0057
+    -0.0061,
+    0.0076
    ],
-   "p": 0.50302,
-   "share_positive": 0.5187
+   "p": 0.72736,
+   "share_positive": 0.5125
   },
   "difficulty=hard": {
    "problems": 80,
-   "median_delta": 0.0021,
+   "median_delta": 0.008,
    "ci95": [
-    -0.0099,
-    0.0142
+    -0.0082,
+    0.0127
    ],
-   "p": 0.54872,
+   "p": 0.32173,
    "share_positive": 0.5375
   },
   "difficulty=medium": {
    "problems": 80,
-   "median_delta": 0.0008,
+   "median_delta": 0.0007,
    "ci95": [
-    -0.0063,
-    0.009
+    -0.0075,
+    0.0076
    ],
-   "p": 0.88441,
+   "p": 0.91505,
    "share_positive": 0.5125
   },
   "difficulty=easy": {
-   "problems": 81,
-   "median_delta": 0.0008,
+   "problems": 80,
+   "median_delta": -0.0004,
    "ci95": [
-    -0.0108,
-    0.01
+    -0.014,
+    0.0098
    ],
-   "p": 0.81706,
-   "share_positive": 0.5062
+   "p": 0.88766,
+   "share_positive": 0.4875
   }
  },
  "holm": {
   "population": {
-   "1|all|>=21|experience_reweighted": 0.41848,
-   "1|all|>=21|returning_solvers": 0.38878
+   "1|all|>=21|experience_reweighted": 0.92366,
+   "1|all|>=21|returning_solvers": 0.92366
   },
   "other": {
    "1|all|>=21|length": 1.0,
@@ -214,15 +214,15 @@
  "specification_curve": {
   "runs": 78,
   "validated_runs": 60,
-  "validated_same_sign_as_primary": 0.8,
-  "validated_median_effect": 0.0033
+  "validated_same_sign_as_primary": 0.7667,
+  "validated_median_effect": 0.002
  },
  "experience_weights": {
-  "0": 0.8366,
-  "1": 0.9902,
-  "2": 0.9677,
-  "3": 1.1156,
-  "4": 1.1405
+  "0": 0.8229,
+  "1": 1.0115,
+  "2": 0.9603,
+  "3": 1.1191,
+  "4": 1.1374
  },
  "note": "Implements the pre-specified analysis plan. Aggregates only."
 }

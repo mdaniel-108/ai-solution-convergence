@@ -1,4 +1,4 @@
-"""Does the similarity measure separate algorithms within a problem?
+"""revision: does the similarity measure separate algorithms within a problem?
 
 Within one problem (so problem identity is constant), pairs of solutions that use the same algorithm should be
 more similar than pairs that use different algorithms. Two labelled sources:

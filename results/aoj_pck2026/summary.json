@@ -1,0 +1,127 @@
+{
+ "queried": "2026-12-09",
+ "source": "AOJ API, GET /solutions/problems/{id} (accepted solutions, metadata only) and GET /problems",
+ "note": "24th PC Koshien Final = PCK 2026 final round; AOJ 4096-4108 = session judge IDs 795-807 (titles checked against the session's problem translations). First accepted AOJ solution 2026-11-26.",
+ "pck2026": [
+  {
+   "aoj_id": 4096,
+   "session_id": 795,
+   "accepted": 9,
+   "public": 7,
+   "public_users_c_cpp_java": 6,
+   "public_users_c_cpp": 6
+  },
+  {
+   "aoj_id": 4097,
+   "session_id": 796,
+   "accepted": 9,
+   "public": 7,
+   "public_users_c_cpp_java": 6,
+   "public_users_c_cpp": 6
+  },
+  {
+   "aoj_id": 4098,
+   "session_id": 797,
+   "accepted": 9,
+   "public": 7,
+   "public_users_c_cpp_java": 6,
+   "public_users_c_cpp": 6
+  },
+  {
+   "aoj_id": 4099,
+   "session_id": 798,
+   "accepted": 7,
+   "public": 6,
+   "public_users_c_cpp_java": 5,
+   "public_users_c_cpp": 5
+  },
+  {
+   "aoj_id": 4100,
+   "session_id": 799,
+   "accepted": 6,
+   "public": 5,
+   "public_users_c_cpp_java": 5,
+   "public_users_c_cpp": 5
+  },
+  {
+   "aoj_id": 4101,
+   "session_id": 800,
+   "accepted": 3,
+   "public": 2,
+   "public_users_c_cpp_java": 2,
+   "public_users_c_cpp": 2
+  },
+  {
+   "aoj_id": 4102,
+   "session_id": 801,
+   "accepted": 2,
+   "public": 1,
+   "public_users_c_cpp_java": 1,
+   "public_users_c_cpp": 1
+  },
+  {
+   "aoj_id": 4103,
+   "session_id": 802,
+   "accepted": 2,
+   "public": 1,
+   "public_users_c_cpp_java": 1,
+   "public_users_c_cpp": 1
+  },
+  {
+   "aoj_id": 4104,
+   "session_id": 803,
+   "accepted": 1,
+   "public": 0,
+   "public_users_c_cpp_java": 0,
+   "public_users_c_cpp": 0
+  },
+  {
+   "aoj_id": 4105,
+   "session_id": 804,
+   "accepted": 1,
+   "public": 0,
+   "public_users_c_cpp_java": 0,
+   "public_users_c_cpp": 0
+  },
+  {
+   "aoj_id": 4106,
+   "session_id": 805,
+   "accepted": 1,
+   "public": 0,
+   "public_users_c_cpp_java": 0,
+   "public_users_c_cpp": 0
+  },
+  {
+   "aoj_id": 4107,
+   "session_id": 806,
+   "accepted": 1,
+   "public": 0,
+   "public_users_c_cpp_java": 0,
+   "public_users_c_cpp": 0
+  },
+  {
+   "aoj_id": 4108,
+   "session_id": 807,
+   "accepted": 1,
+   "public": 0,
+   "public_users_c_cpp_java": 0,
+   "public_users_c_cpp": 0
+  }
+ ],
+ "previous_final_23rd_pck_solved_users_all_languages": {
+  "4071": 67,
+  "4072": 61,
+  "4073": 48,
+  "4074": 45,
+  "4075": 36,
+  "4076": 28,
+  "4077": 20,
+  "4078": 19,
+  "4079": 15,
+  "4080": 12,
+  "4081": 14,
+  "4082": 6,
+  "4083": 10
+ },
+ "rq2_threshold_public_solvers_per_problem": 21
+}

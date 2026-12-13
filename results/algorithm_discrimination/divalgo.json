@@ -11,50 +11,50 @@
  "measures": {
   "#1 tuned|anon_stripped": {
    "strict": {
-    "pooled_auc": 0.6469,
-    "mean_per_problem_auc": 0.681,
+    "pooled_auc": 0.6454,
+    "mean_per_problem_auc": 0.6775,
     "mean_per_problem_auc_ci95": [
-     0.6673,
-     0.695
+     0.6631,
+     0.6914
     ],
     "problems": 524,
-    "mean_sim_same": 0.7539,
-    "mean_sim_different": 0.6944
+    "mean_sim_same": 0.7562,
+    "mean_sim_different": 0.6986
    },
    "loose": {
-    "pooled_auc": 0.5536,
-    "mean_per_problem_auc": 0.612,
+    "pooled_auc": 0.5533,
+    "mean_per_problem_auc": 0.6102,
     "mean_per_problem_auc_ci95": [
-     0.6034,
-     0.6208
+     0.6017,
+     0.6189
     ],
     "problems": 859,
-    "mean_sim_same": 0.7568,
-    "mean_sim_different": 0.7367
+    "mean_sim_same": 0.7586,
+    "mean_sim_different": 0.7392
    }
   },
   "#3 tuned|anon": {
    "strict": {
-    "pooled_auc": 0.6303,
-    "mean_per_problem_auc": 0.6698,
+    "pooled_auc": 0.6293,
+    "mean_per_problem_auc": 0.6659,
     "mean_per_problem_auc_ci95": [
-     0.6562,
-     0.6835
+     0.6516,
+     0.6798
     ],
     "problems": 524,
-    "mean_sim_same": 0.7387,
-    "mean_sim_different": 0.6855
+    "mean_sim_same": 0.7418,
+    "mean_sim_different": 0.6901
    },
    "loose": {
-    "pooled_auc": 0.5363,
-    "mean_per_problem_auc": 0.602,
+    "pooled_auc": 0.5364,
+    "mean_per_problem_auc": 0.6005,
     "mean_per_problem_auc_ci95": [
-     0.5934,
-     0.6104
+     0.5923,
+     0.609
     ],
     "problems": 859,
-    "mean_sim_same": 0.7431,
-    "mean_sim_different": 0.7298
+    "mean_sim_same": 0.7457,
+    "mean_sim_different": 0.7326
    }
   },
   "#5 base|anon_stripped": {
@@ -132,58 +132,58 @@
  },
  "paired_differences": {
   "strict: #1 minus #5": {
-   "mean_difference": 0.0759,
+   "mean_difference": 0.0724,
    "ci95": [
-    0.062,
-    0.0898
+    0.0583,
+    0.0867
    ],
    "problems": 524,
-   "problems_positive": 365
+   "problems_positive": 361
   },
   "strict: #1 minus #14": {
-   "mean_difference": 0.0244,
+   "mean_difference": 0.0209,
    "ci95": [
-    0.0117,
-    0.0372
+    0.0081,
+    0.0335
    ],
    "problems": 524,
-   "problems_positive": 300
+   "problems_positive": 307
   },
   "strict: #1 minus #3": {
-   "mean_difference": 0.0112,
+   "mean_difference": 0.0116,
    "ci95": [
-    0.006,
-    0.016
+    0.0066,
+    0.0166
    ],
    "problems": 524,
-   "problems_positive": 311
+   "problems_positive": 297
   },
   "loose: #1 minus #5": {
-   "mean_difference": 0.0454,
+   "mean_difference": 0.0436,
    "ci95": [
-    0.0371,
-    0.0537
+    0.0354,
+    0.0516
    ],
    "problems": 859,
-   "problems_positive": 552
+   "problems_positive": 548
   },
   "loose: #1 minus #14": {
-   "mean_difference": 0.0101,
+   "mean_difference": 0.0083,
    "ci95": [
-    0.0028,
-    0.0173
+    0.0013,
+    0.0154
    ],
    "problems": 859,
-   "problems_positive": 454
+   "problems_positive": 460
   },
   "loose: #1 minus #3": {
-   "mean_difference": 0.01,
+   "mean_difference": 0.0097,
    "ci95": [
-    0.0071,
-    0.0128
+    0.0069,
+    0.0125
    ],
    "problems": 859,
-   "problems_positive": 495
+   "problems_positive": 486
   }
  },
  "note": "Within-problem pairs only. strict: identical paradigm+technique sets vs no shared paradigm and no shared technique; loose: identical vs not identical. Problem bootstrap of the mean per-problem AUC; paired differences use the same problems and resamples for both measures."

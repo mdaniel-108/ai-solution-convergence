@@ -7,7 +7,7 @@ Fig. S4  Subgroups of the challenge and course studies, and the pipeline test on
 Fig. S5  Solver population before and after the cut: language shares and prior problems solved.
 
   python -I code/supplement_figures.py
-Writes PDF (and PNG previews) to supplement/figures/.
+Writes PDF (and PNG previews) to research/manuscript/tosem/supplement/figures/.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ import figures as F  # noqa: E402  (style, palette, widths)
 from supplement_tables import ADJ, NAMES, load, rows  # noqa: E402
 
 plt = F.plt
-OUT = F.ROOT / "supplement" / "figures"
+OUT = F.ROOT / "research" / "manuscript" / "tosem" / "supplement" / "figures"
 VAL, OTHER, ACCENT = F.VAL, F.OTHER, F.ACCENT
 STUDIES = (("challenge", "Challenge problems"), ("course", "Course problems"))
 

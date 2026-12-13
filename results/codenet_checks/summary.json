@@ -16,69 +16,69 @@
     "problems": 134,
     "median_late_minus_early": -0.0115,
     "ci95": [
-     -0.0159,
-     -0.0049
+     -0.0173,
+     -0.0068
     ],
-    "signflip_p": 0.00025,
-    "share_positive": 0.3657,
-    "abs_p95": 0.0892
+    "signflip_p": 0.0012,
+    "share_positive": 0.3433,
+    "abs_p95": 0.0812
    },
    "2016": {
     "problems": 136,
-    "median_late_minus_early": -0.0064,
+    "median_late_minus_early": -0.0033,
     "ci95": [
-     -0.0127,
-     0.0064
+     -0.0104,
+     0.0047
     ],
-    "signflip_p": 0.33048,
-    "share_positive": 0.4559,
-    "abs_p95": 0.068
+    "signflip_p": 0.44018,
+    "share_positive": 0.4632,
+    "abs_p95": 0.0657
    },
    "2018": {
     "problems": 134,
-    "median_late_minus_early": -0.0036,
+    "median_late_minus_early": -0.0014,
     "ci95": [
-     -0.0092,
-     0.0042
+     -0.0085,
+     0.0044
     ],
-    "signflip_p": 0.34518,
-    "share_positive": 0.4552,
+    "signflip_p": 0.61977,
+    "share_positive": 0.4776,
     "abs_p95": 0.067
    }
   },
   "#3 tuned|anon": {
    "2014": {
     "problems": 134,
-    "median_late_minus_early": -0.0157,
+    "median_late_minus_early": -0.0161,
     "ci95": [
-     -0.0239,
-     -0.0069
+     -0.0236,
+     -0.0082
     ],
-    "signflip_p": 0.00015,
+    "signflip_p": 5e-05,
     "share_positive": 0.3358,
-    "abs_p95": 0.0836
+    "abs_p95": 0.0797
    },
    "2016": {
     "problems": 136,
-    "median_late_minus_early": -0.0031,
+    "median_late_minus_early": -0.0023,
     "ci95": [
-     -0.0113,
-     0.0045
+     -0.009,
+     0.0036
     ],
-    "signflip_p": 0.43343,
+    "signflip_p": 0.52842,
     "share_positive": 0.4779,
-    "abs_p95": 0.0707
+    "abs_p95": 0.0727
    },
    "2018": {
     "problems": 134,
-    "median_late_minus_early": -0.0083,
+    "median_late_minus_early": -0.0097,
     "ci95": [
-     -0.0166,
-     -0.0013
+     -0.0187,
+     -0.0008
     ],
-    "signflip_p": 0.00945,
-    "share_positive": 0.3881,
-    "abs_p95": 0.0775
+    "signflip_p": 0.00985,
+    "share_positive": 0.403,
+    "abs_p95": 0.0739
    }
   },
   "#5 base|anon_stripped": {

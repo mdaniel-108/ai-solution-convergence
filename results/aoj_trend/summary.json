@@ -1,0 +1,244 @@
+{
+ "measure": "#1 fine-tuned UniXcoder, template-stripped, uncentred",
+ "units": {
+  "total": 43383,
+  "before": 23601,
+  "after": 19782,
+  "problems": 376
+ },
+ "n_per_period": 10,
+ "draws": 20,
+ "year": {
+  "per_period": {
+   "Y1": {
+    "problems": 232,
+    "median": 0.00802,
+    "ci95": [
+     0.00362,
+     0.01428
+    ],
+    "signflip_p": 0.0192,
+    "above_zero": 135,
+    "below_zero": 97
+   },
+   "Y2": {
+    "problems": 230,
+    "median": -0.0013,
+    "ci95": [
+     -0.00599,
+     0.00392
+    ],
+    "signflip_p": 0.59927,
+    "above_zero": 110,
+    "below_zero": 120
+   },
+   "Y3": {
+    "problems": 179,
+    "median": 0.00626,
+    "ci95": [
+     0.00091,
+     0.01501
+    ],
+    "signflip_p": 0.01765,
+    "above_zero": 103,
+    "below_zero": 76
+   },
+   "Y4": {
+    "problems": 87,
+    "median": 0.00372,
+    "ci95": [
+     -0.0077,
+     0.01511
+    ],
+    "signflip_p": 0.65592,
+    "above_zero": 45,
+    "below_zero": 42
+   }
+  },
+  "slope_per_year": {
+   "problems": 141,
+   "median": -0.00022,
+   "ci95": [
+    -0.00458,
+    0.00271
+   ],
+   "signflip_p": 0.79901,
+   "above_zero": 68,
+   "below_zero": 73
+  }
+ },
+ "half": {
+  "per_period": {
+   "H1": {
+    "problems": 66,
+    "median": 0.0198,
+    "ci95": [
+     0.00917,
+     0.03589
+    ],
+    "signflip_p": 0.00015,
+    "above_zero": 47,
+    "below_zero": 19
+   },
+   "H2": {
+    "problems": 137,
+    "median": 0.01528,
+    "ci95": [
+     0.00345,
+     0.01933
+    ],
+    "signflip_p": 0.0003,
+    "above_zero": 85,
+    "below_zero": 52
+   },
+   "H3": {
+    "problems": 44,
+    "median": 0.00968,
+    "ci95": [
+     0.00636,
+     0.03686
+    ],
+    "signflip_p": 0.00655,
+    "above_zero": 31,
+    "below_zero": 13
+   },
+   "H4": {
+    "problems": 148,
+    "median": -0.00283,
+    "ci95": [
+     -0.00924,
+     0.00574
+    ],
+    "signflip_p": 0.68257,
+    "above_zero": 72,
+    "below_zero": 76
+   },
+   "H5": {
+    "problems": 17,
+    "median": 0.01874,
+    "ci95": [
+     0.01085,
+     0.02672
+    ],
+    "signflip_p": 0.02255,
+    "above_zero": 14,
+    "below_zero": 3
+   },
+   "H6": {
+    "problems": 115,
+    "median": 0.01088,
+    "ci95": [
+     0.00177,
+     0.0175
+    ],
+    "signflip_p": 0.00525,
+    "above_zero": 72,
+    "below_zero": 43
+   },
+   "H7": {
+    "problems": 21,
+    "median": 0.00248,
+    "ci95": [
+     -0.00688,
+     0.03054
+    ],
+    "signflip_p": 0.64787,
+    "above_zero": 11,
+    "below_zero": 10
+   },
+   "H8": {
+    "problems": 51,
+    "median": 0.00644,
+    "ci95": [
+     -0.00036,
+     0.02649
+    ],
+    "signflip_p": 0.0775,
+    "above_zero": 31,
+    "below_zero": 20
+   }
+  },
+  "slope_per_half_year": {
+   "problems": 98,
+   "median": -0.0021,
+   "ci95": [
+    -0.00473,
+    6e-05
+   ],
+   "signflip_p": 0.0524,
+   "above_zero": 39,
+   "below_zero": 59
+  }
+ },
+ "placebo_half": {
+  "per_period": {
+   "P1": {
+    "problems": 114,
+    "median": 0.00229,
+    "ci95": [
+     -0.00343,
+     0.00933
+    ],
+    "signflip_p": 0.37173,
+    "above_zero": 62,
+    "below_zero": 52
+   },
+   "P2": {
+    "problems": 271,
+    "median": -0.00166,
+    "ci95": [
+     -0.00468,
+     0.00267
+    ],
+    "signflip_p": 0.53877,
+    "above_zero": 130,
+    "below_zero": 141
+   },
+   "P3": {
+    "problems": 92,
+    "median": -0.00873,
+    "ci95": [
+     -0.01641,
+     0.0019
+    ],
+    "signflip_p": 0.091,
+    "above_zero": 39,
+    "below_zero": 53
+   },
+   "P4": {
+    "problems": 147,
+    "median": -0.00577,
+    "ci95": [
+     -0.01023,
+     0.00097
+    ],
+    "signflip_p": 0.03,
+    "above_zero": 63,
+    "below_zero": 84
+   }
+  },
+  "slope_per_half_year": {
+   "problems": 84,
+   "median": -0.00332,
+   "ci95": [
+    -0.00999,
+    0.00151
+   ],
+   "signflip_p": 0.0391,
+   "above_zero": 36,
+   "below_zero": 48
+  }
+ },
+ "after_minus_placebo_slope": {
+  "problems": 53,
+  "median": 0.00147,
+  "ci95": [
+   -0.00142,
+   0.00985
+  ],
+  "signflip_p": 0.30778,
+  "above_zero": 28,
+  "below_zero": 25
+ },
+ "note": "Period value = mean pairwise cosine of 10 random solutions in the period (20 draws averaged) minus the same for the whole before side, per problem. Slopes are OLS on the period index. Aggregates only."
+}

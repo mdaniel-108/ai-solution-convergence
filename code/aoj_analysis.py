@@ -131,6 +131,9 @@ def prepare(units, tag):
         man.append(dict(id=i, uid=str(u), lang=x["lang"], path=str(f).replace("\\", "/"), source="AOJ",
                         group=f"{x['problem']}|{x['side']}"))
     (w / "manifest.json").write_text(json.dumps(man), encoding="utf-8")
+    if os.environ.get("SC_SKIP_NODE") == "1":  # parsing done earlier on another machine (same inputs)
+        assert (w / "pruned" / "prune.jsonl").exists() and (w / "out" / "dolos.csv").exists()
+        return w, man
     flags = 0x40 if sys.platform == "win32" else 0
     subprocess.run(["node", str(Path(__file__).with_name("prune.mjs")), str(w / "manifest.json"), str(w / "pruned")],
                    check=True, creationflags=flags)
