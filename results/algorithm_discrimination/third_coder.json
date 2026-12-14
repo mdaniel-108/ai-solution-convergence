@@ -1,0 +1,67 @@
+{
+ "programs": 52,
+ "coder3_model": "claude-sonnet-5-5",
+ "vs_adjudicated": {
+  "identical": 17,
+  "paradigm": 40,
+  "technique": 22
+ },
+ "vs_coder1": {
+  "identical": 21,
+  "paradigm": 41,
+  "technique": 26
+ },
+ "vs_coder2": {
+  "identical": 9,
+  "paradigm": 38,
+  "technique": 15
+ },
+ "matches_a_coder": 30,
+ "adjudicator_vs_coder1": 31,
+ "adjudicator_vs_coder2": 16,
+ "pairs": {
+  "n": 404,
+  "identical_class": 305,
+  "kappa": 0.63,
+  "same_vs_not_kappa": 0.573
+ },
+ "auc_measure1": {
+  "dump_classes_reproduced": true,
+  "adjudicated": {
+   "strict": {
+    "problems": 8,
+    "mean_auc": 0.7746,
+    "ci95": [
+     0.6813,
+     0.8656
+    ]
+   },
+   "broader": {
+    "problems": 23,
+    "mean_auc": 0.661,
+    "ci95": [
+     0.5935,
+     0.73
+    ]
+   }
+  },
+  "third_coder": {
+   "strict": {
+    "problems": 10,
+    "mean_auc": 0.8199,
+    "ci95": [
+     0.7207,
+     0.9009
+    ]
+   },
+   "broader": {
+    "problems": 21,
+    "mean_auc": 0.6811,
+    "ci95": [
+     0.6069,
+     0.7579
+    ]
+   }
+  }
+ }
+}

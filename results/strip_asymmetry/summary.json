@@ -1,0 +1,87 @@
+{
+ "items": {
+  "CodeNet|ambiguous": 38,
+  "CodeNet|nothing_removed": 520,
+  "CodeNet|some_removed": 219,
+  "PCK2026_submission_C1|nothing_removed": 211,
+  "PCK2026_submission_C1|some_removed": 6
+ },
+ "pairs_full": 6670,
+ "pairs_nothing_removed": 3158,
+ "all_languages": {
+  "full": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.8698,
+   "median_codenet": 0.7693,
+   "gap": 0.1005,
+   "gap_ci95": [
+    0.0736,
+    0.1297
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1127,
+   "length_adjusted_ci95": [
+    0.0835,
+    0.1414
+   ],
+   "freedman_lane_p": 5e-05
+  },
+  "nothing_removed": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.8698,
+   "median_codenet": 0.7668,
+   "gap": 0.1029,
+   "gap_ci95": [
+    0.0669,
+    0.1321
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1081,
+   "length_adjusted_ci95": [
+    0.076,
+    0.1401
+   ],
+   "freedman_lane_p": 5e-05
+  }
+ },
+ "cpp_only": {
+  "full": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.8699,
+   "median_codenet": 0.7693,
+   "gap": 0.1006,
+   "gap_ci95": [
+    0.0735,
+    0.1366
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1176,
+   "length_adjusted_ci95": [
+    0.0906,
+    0.144
+   ],
+   "freedman_lane_p": 5e-05
+  },
+  "nothing_removed": {
+   "problems_pck": 13,
+   "problems_codenet": 37,
+   "median_pck": 0.8699,
+   "median_codenet": 0.7752,
+   "gap": 0.0947,
+   "gap_ci95": [
+    0.063,
+    0.1368
+   ],
+   "gap_perm_p": 5e-05,
+   "length_adjusted": 0.1123,
+   "length_adjusted_ci95": [
+    0.084,
+    0.1415
+   ],
+   "freedman_lane_p": 5e-05
+  }
+ }
+}
