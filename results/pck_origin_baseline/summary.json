@@ -1,0 +1,87 @@
+{
+ "pck_origin|before": {
+  "problems_pck": 13,
+  "problems_codenet": 106,
+  "median_pck": 0.8709,
+  "median_codenet": 0.7633,
+  "gap": 0.1076,
+  "gap_ci95": [
+   0.0799,
+   0.1281
+  ],
+  "gap_perm_p": 5e-05,
+  "length_adjusted": 0.1244,
+  "length_adjusted_ci95": [
+   0.098,
+   0.1569
+  ],
+  "freedman_lane_p": 5e-05,
+  "aoj_problems": 106,
+  "aoj_median": 0.7633,
+  "pck2026_median": 0.8709
+ },
+ "pck_origin|after": {
+  "problems_pck": 13,
+  "problems_codenet": 106,
+  "median_pck": 0.8709,
+  "median_codenet": 0.7572,
+  "gap": 0.1137,
+  "gap_ci95": [
+   0.0854,
+   0.1353
+  ],
+  "gap_perm_p": 5e-05,
+  "length_adjusted": 0.1098,
+  "length_adjusted_ci95": [
+   0.0851,
+   0.1348
+  ],
+  "freedman_lane_p": 5e-05,
+  "aoj_problems": 106,
+  "aoj_median": 0.7572,
+  "pck2026_median": 0.8709
+ },
+ "all_challenge|before": {
+  "problems_pck": 13,
+  "problems_codenet": 349,
+  "median_pck": 0.8709,
+  "median_codenet": 0.761,
+  "gap": 0.1099,
+  "gap_ci95": [
+   0.084,
+   0.1273
+  ],
+  "gap_perm_p": 5e-05,
+  "length_adjusted": 0.1004,
+  "length_adjusted_ci95": [
+   0.0796,
+   0.1176
+  ],
+  "freedman_lane_p": 5e-05,
+  "aoj_problems": 349,
+  "aoj_median": 0.761,
+  "pck2026_median": 0.8709
+ },
+ "all_challenge|after": {
+  "problems_pck": 13,
+  "problems_codenet": 349,
+  "median_pck": 0.8709,
+  "median_codenet": 0.7603,
+  "gap": 0.1106,
+  "gap_ci95": [
+   0.0843,
+   0.1288
+  ],
+  "gap_perm_p": 5e-05,
+  "length_adjusted": 0.1032,
+  "length_adjusted_ci95": [
+   0.083,
+   0.1203
+  ],
+  "freedman_lane_p": 5e-05,
+  "aoj_problems": 349,
+  "aoj_median": 0.7603,
+  "pck2026_median": 0.8709
+ },
+ "note": "Measure #1, problem-level set similarity, first 21 C/C++ solutions per AOJ problem and side, same-language pairs; PCK 2026 C/C++ field submissions. Different problems, so a descriptive baseline; AOJ tokens are the anonymised view, PCK 2026 tokens the stripped view."
+}

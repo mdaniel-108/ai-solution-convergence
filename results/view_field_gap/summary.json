@@ -1,0 +1,38 @@
+{
+ "raw": {
+  "validation_auc": 0.9279,
+  "pck_median": 0.85,
+  "codenet_median": 0.7608,
+  "diff": 0.0892,
+  "perm_p": 0.0,
+  "length_adjusted_pck_effect": 0.108,
+  "length_adjusted_perm_p": 5e-05
+ },
+ "raw_stripped": {
+  "validation_auc": 0.9599,
+  "pck_median": 0.85,
+  "codenet_median": 0.7711,
+  "diff": 0.0789,
+  "perm_p": 0.0001,
+  "length_adjusted_pck_effect": 0.1043,
+  "length_adjusted_perm_p": 5e-05
+ },
+ "anon": {
+  "validation_auc": 0.9335,
+  "pck_median": 0.8698,
+  "codenet_median": 0.7577,
+  "diff": 0.1121,
+  "perm_p": 0.0,
+  "length_adjusted_pck_effect": 0.1153,
+  "length_adjusted_perm_p": 5e-05
+ },
+ "anon_stripped": {
+  "validation_auc": 0.9601,
+  "pck_median": 0.8698,
+  "codenet_median": 0.7692,
+  "diff": 0.1006,
+  "perm_p": 0.0,
+  "length_adjusted_pck_effect": 0.1127,
+  "length_adjusted_perm_p": 5e-05
+ }
+}

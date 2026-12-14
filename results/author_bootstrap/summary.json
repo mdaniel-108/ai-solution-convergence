@@ -1,0 +1,53 @@
+{
+ "challenge": {
+  "problems": 349,
+  "median_delta": 0.0012,
+  "problem_bootstrap_ci95": [
+   -0.0036,
+   0.0063
+  ],
+  "two_way_user_problem_bootstrap_ci95": [
+   -0.0115,
+   0.0111
+  ],
+  "two_way_share_above_zero": 0.469,
+  "solvers": {
+   "users": 3179,
+   "solutions": 16342,
+   "median_problems_per_user": 2.0,
+   "max_problems_per_user": 139,
+   "share_solutions_top_1pct_users": 0.14,
+   "share_users_single_problem": 0.422
+  },
+  "prior_solved_median": {
+   "before": 88.0,
+   "after": 55.0
+  }
+ },
+ "course": {
+  "problems": 240,
+  "median_delta": 0.0011,
+  "problem_bootstrap_ci95": [
+   -0.0061,
+   0.0076
+  ],
+  "two_way_user_problem_bootstrap_ci95": [
+   -0.0094,
+   0.0097
+  ],
+  "two_way_share_above_zero": 0.501,
+  "solvers": {
+   "users": 5165,
+   "solutions": 11648,
+   "median_problems_per_user": 1.0,
+   "max_problems_per_user": 51,
+   "share_solutions_top_1pct_users": 0.113,
+   "share_users_single_problem": 0.623
+  },
+  "prior_solved_median": {
+   "before": 40.0,
+   "after": 36.0
+  }
+ },
+ "note": "2000 replicates. Two-way bootstrap: problems resampled with replacement, users with Poisson(1) multiplicities, pair weight = product of its users' multiplicities. Measure #1, release tables."
+}

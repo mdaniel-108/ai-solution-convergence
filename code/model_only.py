@@ -120,12 +120,20 @@ def analyze():
     import scale_and_length as SL
     import style_check as S
     # model-only answers -> work dir with the field pipeline's preprocessing
-    work = MO / "work"
+    verd = os.environ.get("SC_MO_VERDICTS")  # set: only answers that passed the AOJ tests (model_only_judge.py)
+    verd = json.loads(Path(verd).read_text(encoding="utf-8")) if verd else None
+    SUBSET = [s for s in os.environ.get("SC_MO_PROBLEMS", "").split(",") if s]  # e.g. the problems with correct answers
+    tag = ("_correct" if verd else "") + ("_subset" if SUBSET else "")
+    work = MO / ("work" + tag)
     (work / "in").mkdir(parents=True, exist_ok=True)
     man, nocode = [], collections.Counter()
     for f in sorted((MO / "raw").glob("*/*.json")):
         r = json.loads(f.read_text(encoding="utf-8"))
         code = code_of(r["text"])
+        if verd is not None and verd[f"{f.parent.name}/{f.name}"]["verdict"] != "AC":
+            continue
+        if SUBSET and r["problem"] not in SUBSET:
+            continue
         if not code:
             nocode[r["alias"]] += 1
             continue
@@ -171,6 +179,8 @@ def analyze():
         """pairwise mean over all model-only answers of a problem, pair weight = product of the answers' weights"""
         out = {}
         for p, ws in wt.items():
+            if len(ws) < 2:
+                continue
             X, w = np.stack(by[("model_only:all", p)]), np.array(ws)
             M, Wm = X @ X.T, np.outer(w, w)
             iu = np.triu_indices(len(w), 1)
@@ -187,7 +197,7 @@ def analyze():
 
     def cross(a, b):
         out = {}
-        for p in {p for s, p in by if s == a} & {p for s, p in by if s == b}:
+        for p in {p for (s, p), es in by.items() if s == a and es} & {p for (s, p), es in by.items() if s == b and es}:
             out[p] = float((np.stack(by[(a, p)]) @ np.stack(by[(b, p)]).T).mean())
         return out
     # pre-AI CodeNet, C++ pairs of the release table (same measure, same preprocessing)
@@ -233,8 +243,13 @@ def analyze():
                    "(gpt-4o 162, Haiku 4.5 32, Gemini Flash-Lite 8; renormalized over the models sampled). Problem mean = mean pairwise cosine within a group and problem. vs_codenet: "
                    "median over problems minus the CodeNet median (C++ pairs of the release table), problem bootstrap and "
                    "permutation p. paired: per-problem differences on the 13 session problems, sign-flip p.")
+    if verd is not None:
+        res["note"] += " Correct answers only (AOJ tests passed)."
+        res["answers_per_model"] = dict(collections.Counter(m["source"] for m in man))
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "summary.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
+    if SUBSET:
+        res["note"] += " Problems restricted to " + ",".join(SUBSET) + "."
+    (OUT / f"summary{tag}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print(json.dumps(res, indent=1))
 
 

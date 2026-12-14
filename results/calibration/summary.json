@@ -1,0 +1,146 @@
+{
+ "results": {
+  "#3 UniXcoder tuned | anon": {
+   "copy": {
+    "k5": -0.0073,
+    "k10": 0.0289,
+    "k16": 0.1213,
+    "k21": 0.2591
+   },
+   "copy_template": {
+    "k5": -0.0062,
+    "k10": 0.0134,
+    "k16": 0.0655,
+    "k21": 0.155
+   },
+   "template": {
+    "k5": -0.0207,
+    "k10": -0.0177,
+    "k16": 0.0121,
+    "k21": 0.0492
+   },
+   "S0_median": 0.7409,
+   "template_over_copy_at_k21": 0.19
+  },
+  "#1 UniXcoder tuned | anon_stripped": {
+   "copy": {
+    "k5": -0.0075,
+    "k10": 0.0263,
+    "k16": 0.1129,
+    "k21": 0.2443
+   },
+   "copy_template": {
+    "k5": -0.0099,
+    "k10": 0.0134,
+    "k16": 0.0795,
+    "k21": 0.1722
+   },
+   "template": {
+    "k5": 0.0006,
+    "k10": 0.0017,
+    "k16": 0.0049,
+    "k21": 0.008
+   },
+   "S0_median": 0.7557,
+   "template_over_copy_at_k21": 0.033
+  },
+  "#7 UniXcoder base | anon": {
+   "copy": {
+    "k5": 0.0059,
+    "k10": 0.0425,
+    "k16": 0.1384,
+    "k21": 0.2556
+   },
+   "copy_template": {
+    "k5": 0.0063,
+    "k10": 0.0265,
+    "k16": 0.0727,
+    "k21": 0.1378
+   },
+   "template": {
+    "k5": 0.0006,
+    "k10": 0.0258,
+    "k16": 0.0924,
+    "k21": 0.1879
+   },
+   "S0_median": 0.7414,
+   "template_over_copy_at_k21": 0.735
+  },
+  "#5 UniXcoder base | anon_stripped": {
+   "copy": {
+    "k5": 0.0033,
+    "k10": 0.0391,
+    "k16": 0.1331,
+    "k21": 0.2486
+   },
+   "copy_template": {
+    "k5": -0.0006,
+    "k10": 0.0211,
+    "k16": 0.0775,
+    "k21": 0.1627
+   },
+   "template": {
+    "k5": 0.0037,
+    "k10": 0.0157,
+    "k16": 0.0519,
+    "k21": 0.0944
+   },
+   "S0_median": 0.7488,
+   "template_over_copy_at_k21": 0.38
+  },
+  "#9 token TF-IDF | anon": {
+   "copy": {
+    "k5": -0.0742,
+    "k10": -0.0159,
+    "k16": 0.2248,
+    "k21": 0.5756
+   },
+   "copy_template": {
+    "k5": -0.0542,
+    "k10": -0.054,
+    "k16": 0.0297,
+    "k21": 0.1617
+   },
+   "template": {
+    "k5": -0.0146,
+    "k10": 0.0221,
+    "k16": 0.1215,
+    "k21": 0.2905
+   },
+   "S0_median": 0.4244,
+   "template_over_copy_at_k21": 0.505
+  },
+  "#14 token TF-IDF | anon_stripped": {
+   "copy": {
+    "k5": -0.08,
+    "k10": -0.0355,
+    "k16": 0.2058,
+    "k21": 0.5502
+   },
+   "copy_template": {
+    "k5": -0.0801,
+    "k10": -0.0695,
+    "k16": 0.0521,
+    "k21": 0.2546
+   },
+   "template": {
+    "k5": -0.0009,
+    "k10": 0.0043,
+    "k16": 0.0215,
+    "k21": 0.0422
+   },
+   "S0_median": 0.4488,
+   "template_over_copy_at_k21": 0.077
+  }
+ },
+ "problems": 100,
+ "group_size": 21,
+ "levels": [
+  0,
+  5,
+  10,
+  16,
+  21
+ ],
+ "note": "median over problems of S(k) - S(0); copy = shared answer renamed and reformatted; copy_template = copy below the slot owner's own pre-main code; template = owner's program with one shared unused contest template on top. No centring. Aggregates only."
+}

@@ -23,7 +23,8 @@ import sys
 import time
 from pathlib import Path
 
-SEED = 2026
+SEED = int(os.environ.get("SC_SEED", "2026"))  # 2026: the reported model; others: seed-variance runs
+OUT_NAME = "tuned" if SEED == 2026 else f"tuned_seed{SEED}"
 STEPS, BATCH_P, MAX_LEN, LR, TAU = int(os.environ.get("SC_STEPS", "1500")), 16, 384, 2e-5, 0.05
 
 
@@ -90,6 +91,8 @@ def train(bundle):
     sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1, (s + 1) / 100) * max(0.0, 1 - s / STEPS))
     scaler = torch.amp.GradScaler("cuda")
     rng = random.Random(SEED)
+    if SEED != 2026:  # seed-variance runs also seed torch (dropout); the reported run's code path is unchanged
+        torch.manual_seed(SEED)
     text = lambda m: (ap if rng.random() < 0.5 else an)[m["id"]]  # noqa: E731
     t0 = time.time()
     for step in range(STEPS):
@@ -117,9 +120,9 @@ def train(bundle):
         if step % 50 == 0:
             print(time.strftime("%H:%M:%S"), f"step {step}/{STEPS} loss {loss.item():.4f} {time.time() - t0:.0f}s",
                   flush=True)
-    model.save_pretrained(bundle / "tuned")
-    tok.save_pretrained(bundle / "tuned")
-    (bundle / "train_info.json").write_text(json.dumps(dict(
+    model.save_pretrained(bundle / OUT_NAME)
+    tok.save_pretrained(bundle / OUT_NAME)
+    (bundle / f"train_info_{SEED}.json" if SEED != 2026 else bundle / "train_info.json").write_text(json.dumps(dict(
         train_problems=len(probs), train_solutions=len(tr), train_users=len(by_u), steps=STEPS,
         batch_problems=BATCH_P, max_len=MAX_LEN, lr=LR, tau=TAU, seconds=round(time.time() - t0))), encoding="utf-8")
     print("done", flush=True)

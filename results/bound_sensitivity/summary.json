@@ -1,0 +1,86 @@
+{
+ "challenge": {
+  "problem_bootstrap": {
+   "point": {
+    "U": 0.0063,
+    "G": 0.1006,
+    "q_linear": 0.063,
+    "q_square": 0.25
+   },
+   "ci_low": {
+    "U": 0.0063,
+    "G": 0.074,
+    "q_linear": 0.085,
+    "q_square": 0.292
+   },
+   "ci_high": {
+    "U": 0.0063,
+    "G": 0.13,
+    "q_linear": 0.048,
+    "q_square": 0.22
+   }
+  },
+  "two_way_bootstrap": {
+   "point": {
+    "U": 0.0111,
+    "G": 0.1006,
+    "q_linear": 0.11,
+    "q_square": 0.332
+   },
+   "ci_low": {
+    "U": 0.0111,
+    "G": 0.074,
+    "q_linear": 0.15,
+    "q_square": 0.387
+   },
+   "ci_high": {
+    "U": 0.0111,
+    "G": 0.13,
+    "q_linear": 0.085,
+    "q_square": 0.292
+   }
+  }
+ },
+ "course": {
+  "problem_bootstrap": {
+   "point": {
+    "U": 0.0076,
+    "G": 0.1006,
+    "q_linear": 0.076,
+    "q_square": 0.275
+   },
+   "ci_low": {
+    "U": 0.0076,
+    "G": 0.074,
+    "q_linear": 0.103,
+    "q_square": 0.32
+   },
+   "ci_high": {
+    "U": 0.0076,
+    "G": 0.13,
+    "q_linear": 0.058,
+    "q_square": 0.242
+   }
+  },
+  "two_way_bootstrap": {
+   "point": {
+    "U": 0.0097,
+    "G": 0.1006,
+    "q_linear": 0.096,
+    "q_square": 0.311
+   },
+   "ci_low": {
+    "U": 0.0097,
+    "G": 0.074,
+    "q_linear": 0.131,
+    "q_square": 0.362
+   },
+   "ci_high": {
+    "U": 0.0097,
+    "G": 0.13,
+    "q_linear": 0.075,
+    "q_square": 0.273
+   }
+  }
+ }
+}

@@ -326,12 +326,12 @@ def t_process():
            "D_correct_answers_vs_accepted": ("C3", "Correct answer", "Accepted submission"),
            "A_first_rejected_vs_accepted": ("C4", "First submission (rejected)", "Accepted submission"),
            "B_last_rejected_vs_accepted": ("C5", "Last rejected submission", "Accepted submission")}
-    L = [r"\begin{tabular}{@{}lllrrrrrrr@{}}", r"\toprule",
-         r"& $X$ & $Y$ & Problems & Mean $d_p$ & H/L/Z & $p$ (median) & $p$ (mean) & $p$ (sign) & Holm (sign) \\", r"\midrule"]
+    L = [r"\begin{tabular}{@{}lllrrrrrrrr@{}}", r"\toprule",
+         r"& $X$ & $Y$ & Problems & Mean $d_p$ & H/L/Z & $p$ (median) & $p$ (mean) & Holm (mean) & $p$ (sign) & Holm (sign) \\", r"\midrule"]
     for c in sorted(S, key=lambda c: lab[c["contrast"]][0]):
         k, x, y = lab[c["contrast"]]
         L.append(f"{k} & {x} & {y} & {c['problems']} & {d(c['mean'])} & {c['higher']}/{c['lower']}/{c['zero']} & "
-                 f"{p(c['median_flip_p'])} & {p(c['mean_flip_p'])} & {p(c['sign_test_p'])} & {p(c['sign_test_holm'])} \\\\")
+                 f"{p(c['median_flip_p'])} & {p(c['mean_flip_p'])} & {p(c['mean_flip_holm'])} & {p(c['sign_test_p'])} & {p(c['sign_test_holm'])} \\\\")
     L += [r"\bottomrule", r"\end{tabular}"]
     write("process", "\n".join(L))
 

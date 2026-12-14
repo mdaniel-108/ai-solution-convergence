@@ -1,0 +1,75 @@
+{
+ "answers": 819,
+ "verdicts": {
+  "claude-haiku-4.5-low": {
+   "AC": 72,
+   "CE": 35,
+   "WA": 62,
+   "TLE": 83,
+   "RE": 14,
+   "MLE": 7
+  },
+  "gemini-3.1-flash-lite-low": {
+   "AC": 109,
+   "WA": 92,
+   "CE": 3,
+   "TLE": 68,
+   "RE": 1
+  },
+  "gpt-4o": {
+   "AC": 42,
+   "CE": 31,
+   "WA": 125,
+   "RE": 16,
+   "MLE": 11,
+   "TLE": 48
+  }
+ },
+ "accepted_share": {
+  "claude-haiku-4.5-low": 0.264,
+  "gemini-3.1-flash-lite-low": 0.399,
+  "gpt-4o": 0.154
+ },
+ "accepted_per_problem": {
+  "claude-haiku-4.5-low|p01": 9,
+  "claude-haiku-4.5-low|p02": 21,
+  "claude-haiku-4.5-low|p03": 1,
+  "claude-haiku-4.5-low|p04": 21,
+  "claude-haiku-4.5-low|p05": 20,
+  "claude-haiku-4.5-low|p06": 0,
+  "claude-haiku-4.5-low|p07": 0,
+  "claude-haiku-4.5-low|p08": 0,
+  "claude-haiku-4.5-low|p09": 0,
+  "claude-haiku-4.5-low|p10": 0,
+  "claude-haiku-4.5-low|p11": 0,
+  "claude-haiku-4.5-low|p12": 0,
+  "claude-haiku-4.5-low|p13": 0,
+  "gemini-3.1-flash-lite-low|p01": 21,
+  "gemini-3.1-flash-lite-low|p02": 21,
+  "gemini-3.1-flash-lite-low|p03": 11,
+  "gemini-3.1-flash-lite-low|p04": 21,
+  "gemini-3.1-flash-lite-low|p05": 20,
+  "gemini-3.1-flash-lite-low|p06": 1,
+  "gemini-3.1-flash-lite-low|p07": 8,
+  "gemini-3.1-flash-lite-low|p08": 6,
+  "gemini-3.1-flash-lite-low|p09": 0,
+  "gemini-3.1-flash-lite-low|p10": 0,
+  "gemini-3.1-flash-lite-low|p11": 0,
+  "gemini-3.1-flash-lite-low|p12": 0,
+  "gemini-3.1-flash-lite-low|p13": 0,
+  "gpt-4o|p01": 13,
+  "gpt-4o|p02": 15,
+  "gpt-4o|p03": 0,
+  "gpt-4o|p04": 4,
+  "gpt-4o|p05": 10,
+  "gpt-4o|p06": 0,
+  "gpt-4o|p07": 0,
+  "gpt-4o|p08": 0,
+  "gpt-4o|p09": 0,
+  "gpt-4o|p10": 0,
+  "gpt-4o|p11": 0,
+  "gpt-4o|p12": 0,
+  "gpt-4o|p13": 0
+ },
+ "note": "AOJ public judge data and limits; judge sandbox (WSL Ubuntu-22.04, g++ -O2); float tolerance 1e-6 absolute or relative; all cases until the first failure. Aggregates only."
+}

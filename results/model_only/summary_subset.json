@@ -1,0 +1,217 @@
+{
+ "answers_without_code": {},
+ "items": {
+  "model_only:mix": 504,
+  "model_only:all": 504,
+  "model_only:claude-haiku-4.5-low": 168,
+  "model_only:gpt-4o": 168,
+  "model_only:gemini-3.1-flash-lite-low": 168,
+  "PCK2026_AI_answer": 109,
+  "PCK2026_submission": 129
+ },
+ "problem_means": {
+  "model_only:mix": {
+   "problems": 8,
+   "median": 0.8504
+  },
+  "model_only:all": {
+   "problems": 8,
+   "median": 0.8526
+  },
+  "model_only:claude-haiku-4.5-low": {
+   "problems": 8,
+   "median": 0.9042
+  },
+  "model_only:gpt-4o": {
+   "problems": 8,
+   "median": 0.8459
+  },
+  "model_only:gemini-3.1-flash-lite-low": {
+   "problems": 8,
+   "median": 0.9148
+  },
+  "PCK2026_AI_answer": {
+   "problems": 13,
+   "median": 0.8081
+  },
+  "PCK2026_submission": {
+   "problems": 13,
+   "median": 0.8671
+  }
+ },
+ "vs_codenet": {
+  "model_only:mix": {
+   "group1_median": 0.8504,
+   "group0_median": 0.7693,
+   "gap": 0.0811,
+   "ci95": [
+    0.0106,
+    0.1122
+   ],
+   "perm_p": 0.00145,
+   "problems": [
+    8,
+    37
+   ]
+  },
+  "model_only:all": {
+   "group1_median": 0.8526,
+   "group0_median": 0.7693,
+   "gap": 0.0833,
+   "ci95": [
+    0.0165,
+    0.12
+   ],
+   "perm_p": 0.0019,
+   "problems": [
+    8,
+    37
+   ]
+  },
+  "model_only:claude-haiku-4.5-low": {
+   "group1_median": 0.9042,
+   "group0_median": 0.7693,
+   "gap": 0.1349,
+   "ci95": [
+    0.0973,
+    0.2063
+   ],
+   "perm_p": 0.00015,
+   "problems": [
+    8,
+    37
+   ]
+  },
+  "model_only:gpt-4o": {
+   "group1_median": 0.8459,
+   "group0_median": 0.7693,
+   "gap": 0.0767,
+   "ci95": [
+    0.0183,
+    0.1141
+   ],
+   "perm_p": 0.0018,
+   "problems": [
+    8,
+    37
+   ]
+  },
+  "model_only:gemini-3.1-flash-lite-low": {
+   "group1_median": 0.9148,
+   "group0_median": 0.7693,
+   "gap": 0.1456,
+   "ci95": [
+    0.0926,
+    0.1774
+   ],
+   "perm_p": 5e-05,
+   "problems": [
+    8,
+    37
+   ]
+  },
+  "PCK2026_AI_answer": {
+   "group1_median": 0.8081,
+   "group0_median": 0.7693,
+   "gap": 0.0388,
+   "ci95": [
+    0.0048,
+    0.097
+   ],
+   "perm_p": 0.0819,
+   "problems": [
+    13,
+    37
+   ]
+  },
+  "PCK2026_submission": {
+   "group1_median": 0.8671,
+   "group0_median": 0.7693,
+   "gap": 0.0978,
+   "ci95": [
+    0.0679,
+    0.1326
+   ],
+   "perm_p": 5e-05,
+   "problems": [
+    13,
+    37
+   ]
+  }
+ },
+ "paired": {
+  "submissions_minus_model_only": {
+   "problems": 8,
+   "median_difference": 0.0213,
+   "ci95": [
+    -0.0052,
+    0.0763
+   ],
+   "signflip_p": 0.25239,
+   "higher": 6
+  },
+  "answers_in_hand_minus_model_only": {
+   "problems": 8,
+   "median_difference": -0.0137,
+   "ci95": [
+    -0.0744,
+    0.0648
+   ],
+   "signflip_p": 0.76771,
+   "higher": 3
+  },
+  "submission_to_model_only_minus_submission_to_submission": {
+   "problems": 8,
+   "median_difference": -0.0319,
+   "ci95": [
+    -0.1383,
+    -0.0044
+   ],
+   "signflip_p": 0.0643,
+   "higher": 1
+  },
+  "submission_to_gpt-4o_minus_submission_to_submission": {
+   "problems": 8,
+   "median_difference": -0.046,
+   "ci95": [
+    -0.1627,
+    -0.0112
+   ],
+   "signflip_p": 0.0643,
+   "higher": 1
+  },
+  "submission_to_claude-haiku-4.5-low_minus_submission_to_submission": {
+   "problems": 8,
+   "median_difference": 0.0096,
+   "ci95": [
+    -0.121,
+    0.0441
+   ],
+   "signflip_p": 0.76781,
+   "higher": 5
+  },
+  "submission_to_gemini-3.1-flash-lite-low_minus_submission_to_submission": {
+   "problems": 8,
+   "median_difference": 0.0038,
+   "ci95": [
+    -0.0314,
+    0.0135
+   ],
+   "signflip_p": 0.49798,
+   "higher": 6
+  }
+ },
+ "session_weights": {
+  "claude-haiku-4.5-low": 0.15841584158415842,
+  "gemini-3.1-flash-lite-low": 0.039603960396039604,
+  "gpt-4o": 0.801980198019802
+ },
+ "cross_means": {
+  "submission_x_model_only_mix": 0.7999,
+  "answer_x_model_only_mix": 0.7853,
+  "submission_x_gpt-4o": 0.79,
+  "submission_x_claude-haiku-4.5-low": 0.8263,
+  "submission_x_gemini-3.1-flash-lite-low": 0.8615
+ },
+ "note": "Measure #1, C++ only. model_only:mix weights each model by its share of the session's dominant-alias units (gpt-4o 162, Haiku 4.5 32, Gemini Flash-Lite 8; renormalized over the models sampled). Problem mean = mean pairwise cosine within a group and problem. vs_codenet: median over problems minus the CodeNet median (C++ pairs of the release table), problem bootstrap and permutation p. paired: per-problem differences on the 13 session problems, sign-flip p. Problems restricted to p01,p02,p03,p04,p05,p06,p07,p08."
+}
