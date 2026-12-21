@@ -1,5 +1,4 @@
-"""Author-aware uncertainty for the AOJ before/after comparison (TOSEM v11; review: "the same solvers appear
-across problems, so problem-level deltas are not independent").
+"""Author-aware uncertainty for the AOJ before/after comparison.
 
 Inputs: the release tables (measure #1 pair similarities) and a local map from release solution codes to hashed
 AOJ user ids (rebuilt by replaying the release export's random codes; never committed). Statistic as in the

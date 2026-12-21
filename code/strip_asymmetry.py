@@ -1,4 +1,4 @@
-"""Field gap on programs from which template stripping removed nothing (TOSEM v9; mock review minor 5).
+"""Field gap on programs from which template stripping removed nothing.
 
 Stripping keeps a mean share of 0.999 of the PCK 2026 code and 0.935 of the CodeNet code. This check restricts the
 RQ2 field comparison (PCK 2026 first accepted submissions vs pre-AI CodeNet, measure #1) to pairs in which neither

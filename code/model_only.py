@@ -1,5 +1,4 @@
-"""Model-only baseline: AI answers to the 13 PCK 2026 problems sampled without participants (TOSEM v10; mock
-review question 2).
+"""Model-only baseline: AI answers to the 13 PCK 2026 problems sampled without participants.
 
 The session's dominant aliases were gpt-4o (162 of 216 participant-problem units), claude-haiku-4.5-low (32) and
 gemini-3.1-flash-lite-low (8). Each model receives the session's problem PDF as a native file attachment (as the

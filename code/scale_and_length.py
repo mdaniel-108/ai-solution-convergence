@@ -1,4 +1,4 @@
-"""Scale, algorithm clusters and length checks for measure #1 (TOSEM v8; mock review M3 and M4).
+"""Scale, algorithm clusters and length checks for measure #1.
 
 Runs on the released code-free tables (data/ of the release repository, with the `windows` column) and on the
 per-pair similarities of the algorithm-labelled samples (pairs_measure1.npz written by
@@ -8,7 +8,7 @@ algo_discrimination.py score with SC_ALGO_DUMP=1). No code and no model are need
       strict contrast), and the field gap and the AOJ upper confidence limits in units of that difference.
   (2) algorithm clusters: average-linkage clusters of the solutions to a problem, cut at the similarity that best
       separates same-algorithm from different-algorithm pairs on DivAlgo; validity against the number of distinct
-      algorithm labels (DivAlgo, agent-coded CodeNet sample); clusters per k solutions (rarefied) in the session
+      algorithm labels (DivAlgo, LLM-coded CodeNet sample); clusters per k solutions (rarefied) in the session
       vs pre-AI CodeNet and on AOJ before vs after.
   (3) length: field gap on single-window programs only and with CodeNet pairs reweighted to the length
       distribution of the PCK 2026 pairs; on pre-AI AOJ solutions (before side), whether pairs of multi-window

@@ -1,5 +1,4 @@
-"""Conditional bound on the converged share (eq:dilution) with its inputs varied (TOSEM v11; reviews: "the
-bound is a conditional sensitivity analysis; carry the field gap's interval through").
+"""Conditional bound on the converged share (eq:dilution) with its inputs varied.
 
 q2 case: converged solvers' similarity to the others unchanged -> q = sqrt(U/G); linear case: raised by G/2 ->
 q = U/G. G: field gap (point and 95% CI, measure #1); U: upper 95% limit of the AOJ median change, from the

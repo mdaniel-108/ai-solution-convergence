@@ -1,4 +1,4 @@
-"""figures for the TOSEM draft, from aggregate outputs only (no participant or AOJ code).
+"""Figures of the paper, from aggregate outputs only (no participant or AOJ code).
 
 Fig. 1  Validation AUC vs field gap (PCK 2026 minus pre-AI CodeNet) for the 15 measures.
 Fig. 2  Specification curve of the AOJ challenge study (validated and unvalidated measures).

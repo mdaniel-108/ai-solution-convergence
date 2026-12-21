@@ -1,5 +1,4 @@
-"""Correctness of the model-only answers (TOSEM v11; review 2: "the model-only design does not condition on
-correctness").
+"""Correctness of the model-only answers.
 
   fetch  (Windows): judge test data and limits of AOJ problems 4096-4108 (the 13 PCK 2026 problems)
                     GET https://judgedat.u-aizu.ac.jp/testcases/{id}/header, .../{serial}/in, .../{serial}/out

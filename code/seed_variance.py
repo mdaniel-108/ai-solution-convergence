@@ -1,4 +1,4 @@
-"""Seed variance of the fine-tuned measure (TOSEM v11; reviews: "single fine-tuning run").
+"""Seed variance of the fine-tuned measure.
 
 The reported model (seed 2026) and three more training runs (seeds 1, 2, 3; finetune_remote.py with SC_SEED,
 which also seeds torch) are evaluated on the stripped view with the same code as finetune.evaluate:

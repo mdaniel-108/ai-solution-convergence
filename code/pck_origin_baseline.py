@@ -1,5 +1,4 @@
-"""PCK 2026 against the pre-cut AOJ challenge problems of PCK origin (TOSEM v11; review: "earlier PCK
-problems as baseline").
+"""PCK 2026 against the pre-cut AOJ challenge problems of PCK origin.
 
 Measure #1 pair similarities from the release tables. AOJ side: the before (pre-cut) and after sides of the
 challenge problems whose source is PC Koshien (kind PCK), 21 C/C++ solutions per side (the field comparison caps

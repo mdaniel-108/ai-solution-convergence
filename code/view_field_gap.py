@@ -1,5 +1,4 @@
-"""Field gap of the fine-tuned model under each code view (TOSEM v11; review: "style is invisible to the
-measure: report the gap under the raw view").
+"""Field gap of the fine-tuned model under each code view.
 
 Views (finetune.views): raw (identifiers, comments and layout kept), raw_stripped (code reachable from main,
 identifiers kept), anon, anon_stripped (measure #1). For each view: the RQ2 field gap (PCK 2026 vs pre-AI

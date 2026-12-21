@@ -1,4 +1,4 @@
-"""Independent third coder on the 52 adjudicated programs of the AOJ algorithm sample (TOSEM v9; minor 4).
+"""Independent third coder on the 52 adjudicated programs of the AOJ algorithm sample.
 
 The two LLM coders and the adjudicator share one model (Claude Opus 5.5). The 52 programs on which the coders
 disagreed were labelled again, blind, by a coder of a different model (Claude Sonnet 5.5) from the code and the

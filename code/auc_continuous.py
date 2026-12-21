@@ -1,4 +1,4 @@
-"""AOJ before/after change as a function of validation AUC, without the 0.7 label (TOSEM v9; mock review minor 2).
+"""AOJ before/after change as a function of validation AUC, without the 0.7 label.
 
 Reads the specification curves of the AOJ same-problem study. Per measure (15): validation AUC, median change of the
 primary specification (all problems, >= 21 solvers, no adjustment), and the share of that measure's specifications

@@ -1,5 +1,4 @@
-"""Controlled calibration of the similarity measures (TOSEM v11; review: "within-problem validation is weak;
-show how the measures respond to known convergence and to known non-convergence").
+"""Controlled calibration of the similarity measures.
 
 Material: the 100 validation-pool problems (pre-AI CodeNet AOJ C++, disjoint from training). Per problem, 21
 solutions of distinct users form a group; one further solution of another user is the "shared answer". For

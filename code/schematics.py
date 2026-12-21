@@ -1,4 +1,4 @@
-"""schematic figures for the TOSEM draft (method diagrams; no data are read).
+"""Schematic figures of the paper (method diagrams; no data are read).
 
 fig_author_effect  Why the measure is validated against the author: three invented toy programs (one author's
                    solutions to two problems, another author's solution to one of them), the template code that
